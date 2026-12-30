@@ -1,3 +1,2 @@
-# ESPNcricinfo scorecard downloader
+# ESPN Core API downloader and data pipeline
 requests
-python-espncricinfo

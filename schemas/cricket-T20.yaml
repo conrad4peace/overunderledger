@@ -1,0 +1,254 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://overunderledger.com/schemas/cricket-T20.yaml
+title: Over Under Ledger - Cricket T20 Match Data
+$comment: >-
+  Canonical, provider-independent match data produced by extractors. This is
+  not a schema for raw ESPN or Cricsheet downloads. Integer ball counts are the
+  authoritative representation of overs; display notation is supplementary.
+type: object
+additionalProperties: false
+required:
+  - schema_version
+  - sport
+  - game_type
+  - competition
+  - season
+  - match
+  - teams
+  - innings
+  - sources
+properties:
+  schema_version:
+    type: string
+    const: "1.0.0"
+  sport:
+    type: string
+    const: cricket
+  game_type:
+    type: string
+    const: T20
+  competition:
+    type: object
+    additionalProperties: false
+    required: [code, name]
+    properties:
+      code: { type: string, minLength: 1, examples: [BBL] }
+      name: { type: string, minLength: 1, examples: [Big Bash League] }
+      gender: { type: [string, "null"], enum: [male, female, mixed, null] }
+  season:
+    type: string
+    pattern: "^[0-9]{4}/[0-9]{2}$"
+    examples: ["2026/27"]
+  match:
+    type: object
+    additionalProperties: false
+    required: [match_id, date_utc, status, venue]
+    properties:
+      match_id:
+        type: string
+        minLength: 1
+        description: Over Under Ledger fixture identifier; not a provider-specific ID.
+      date_utc:
+        type: string
+        format: date
+      start_time_utc:
+        type: [string, "null"]
+        format: date-time
+      match_number: { type: [string, "null"] }
+      match_type: { type: [string, "null"], examples: [League, Qualifier, Final] }
+      status:
+        type: string
+        enum: [completed, no_result, abandoned, tied, awarded]
+      result:
+        type: [object, "null"]
+        additionalProperties: false
+        required: [description]
+        properties:
+          description: { type: string }
+          winner_team_id: { type: [string, "null"] }
+          margin_runs: { type: [integer, "null"], minimum: 0 }
+          margin_wickets: { type: [integer, "null"], minimum: 0 }
+          method: { type: [string, "null"] }
+      toss:
+        type: [object, "null"]
+        additionalProperties: false
+        required: [winner_team_id, decision]
+        properties:
+          winner_team_id: { type: [string, "null"] }
+          decision: { type: [string, "null"], enum: [bat, field, null] }
+      venue:
+        type: object
+        additionalProperties: false
+        required: [name]
+        properties:
+          venue_id: { type: [string, "null"] }
+          name: { type: string, minLength: 1 }
+          city: { type: [string, "null"] }
+          country: { type: [string, "null"] }
+  teams:
+    type: array
+    minItems: 2
+    maxItems: 2
+    items:
+      type: object
+      additionalProperties: false
+      required: [team_id, name]
+      properties:
+        team_id:
+          type: string
+          minLength: 1
+          description: Canonical Over Under Ledger team reference ID.
+        name: { type: string, minLength: 1 }
+        short_name: { type: [string, "null"] }
+        source_ids:
+          type: array
+          items:
+            $ref: "#/$defs/sourceIdentifier"
+  innings:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required:
+        - innings_number
+        - batting_team_id
+        - bowling_team_id
+        - runs
+        - wickets
+        - legal_balls
+        - extras
+        - batting
+        - bowling
+      properties:
+        innings_number: { type: integer, minimum: 1 }
+        innings_label: { type: [string, "null"] }
+        batting_team_id: { type: string }
+        bowling_team_id: { type: string }
+        runs: { type: integer, minimum: 0 }
+        wickets: { type: integer, minimum: 0, maximum: 10 }
+        legal_balls:
+          type: integer
+          minimum: 0
+          description: Authoritative number of legal deliveries; never store overs as a decimal.
+        overs_display:
+          type: [string, "null"]
+          pattern: "^[0-9]+\\.[0-5]$"
+          description: Cricket notation derived from legal_balls, e.g. 19.2 means 19 overs and 2 balls.
+        run_rate: { type: [number, "null"], minimum: 0 }
+        target_runs: { type: [integer, "null"], minimum: 0 }
+        extras:
+          $ref: "#/$defs/extras"
+        batting:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [player_id, player_name, batting_position, runs, balls_faced, fours, sixes, status]
+            properties:
+              player_id: { type: [string, "null"] }
+              player_name: { type: string, minLength: 1 }
+              source_player_ids:
+                type: array
+                items: { $ref: "#/$defs/sourceIdentifier" }
+              batting_position: { type: [integer, "null"], minimum: 1 }
+              runs: { type: integer, minimum: 0 }
+              balls_faced: { type: integer, minimum: 0 }
+              fours: { type: integer, minimum: 0 }
+              sixes: { type: integer, minimum: 0 }
+              strike_rate: { type: [number, "null"], minimum: 0 }
+              status:
+                type: string
+                enum: [out, not_out, retired_hurt, retired_out, did_not_bat]
+              dismissal:
+                type: [object, "null"]
+                additionalProperties: false
+                required: [kind, description]
+                properties:
+                  kind: { type: [string, "null"] }
+                  description: { type: string }
+                  bowler_id: { type: [string, "null"] }
+                  fielder_ids:
+                    type: array
+                    items: { type: string }
+        bowling:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [player_id, player_name, legal_balls, maidens, runs_conceded, wickets]
+            properties:
+              player_id: { type: [string, "null"] }
+              player_name: { type: string, minLength: 1 }
+              source_player_ids:
+                type: array
+                items: { $ref: "#/$defs/sourceIdentifier" }
+              legal_balls: { type: integer, minimum: 0 }
+              overs_display:
+                type: [string, "null"]
+                pattern: "^[0-9]+\\.[0-5]$"
+              maidens: { type: integer, minimum: 0 }
+              runs_conceded: { type: integer, minimum: 0 }
+              wickets: { type: integer, minimum: 0 }
+              wides: { type: integer, minimum: 0 }
+              no_balls: { type: integer, minimum: 0 }
+              economy: { type: [number, "null"], minimum: 0 }
+        fall_of_wickets:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [wicket_number, team_score, batter_id]
+            properties:
+              wicket_number: { type: integer, minimum: 1, maximum: 10 }
+              team_score: { type: integer, minimum: 0 }
+              legal_balls: { type: [integer, "null"], minimum: 0 }
+              batter_id: { type: [string, "null"] }
+              batter_name: { type: [string, "null"] }
+        partnerships:
+          type: array
+          items:
+            type: object
+            additionalProperties: false
+            required: [wicket_number, runs, balls]
+            properties:
+              wicket_number: { type: integer, minimum: 0, maximum: 10 }
+              batter1_id: { type: [string, "null"] }
+              batter2_id: { type: [string, "null"] }
+              runs: { type: integer, minimum: 0 }
+              balls: { type: integer, minimum: 0 }
+  sources:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required: [provider, provider_match_id, retrieved_at_utc]
+      properties:
+        provider: { type: string, minLength: 1, examples: [espncricinfo, cricsheet] }
+        provider_match_id: { type: string, minLength: 1 }
+        retrieved_at_utc: { type: string, format: date-time }
+        source_url: { type: [string, "null"], format: uri }
+        source_file: { type: [string, "null"] }
+  notes:
+    type: array
+    items: { type: string }
+$defs:
+  sourceIdentifier:
+    type: object
+    additionalProperties: false
+    required: [provider, id]
+    properties:
+      provider: { type: string, minLength: 1 }
+      id: { type: string, minLength: 1 }
+  extras:
+    type: object
+    additionalProperties: false
+    required: [total, byes, leg_byes, wides, no_balls, penalty]
+    properties:
+      total: { type: integer, minimum: 0 }
+      byes: { type: integer, minimum: 0 }
+      leg_byes: { type: integer, minimum: 0 }
+      wides: { type: integer, minimum: 0 }
+      no_balls: { type: integer, minimum: 0 }
+      penalty: { type: integer, minimum: 0 }

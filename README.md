@@ -8,24 +8,22 @@ Over Under Ledger is a sports statistics project focused on presenting match dat
 
 - `assets/` — website stylesheets, JavaScript and images.
 - `data/fixtures/` — competition fixture definitions and match identifiers.
-- `data/published/` — processed datasets intended for website consumption.
-- `data/working/` — local/intermediate downloads and verification stages; contents are excluded from Git.
+- `data/published/` — verified datasets intended for website consumption.
+- `data/working/` — raw downloads and intermediate data; contents are excluded from Git.
 - `reference/` — supporting venue, team and player reference data.
-- `scripts/` — fixture creators, source-specific downloaders, competition verifiers and shared utilities.
+- `schemas/` — canonical provider-independent schemas for extractor output.
+- `scripts/` — fixture creators, source-specific downloaders, extractors, verifiers and shared utilities.
 - `tests/` — automated tests for the data pipeline.
-- `.github/workflows/` — GitHub Actions workflow definitions.
+- `.github/workflows/` — pipeline automation.
 - `docs/` — architecture, pipeline and data dictionary documentation.
-
-## Website
-
-The site is published using GitHub Pages from the `main` branch and repository root.
 
 ## Data principles
 
 - Use UTC consistently for pipeline timestamps and date comparisons.
-- Keep provider downloads and intermediate working files separate from published website data.
+- Preserve provider-native downloads unchanged in the working area.
+- Extractors produce canonical data conforming to the appropriate schema in `schemas/`.
+- Download flags record provider retrieval only; they do not imply extraction or verification.
 - Publish only data that has passed the relevant verification and licensing checks.
-- Preserve source-specific downloads and verification outcomes during processing.
 
 ## Development
 
