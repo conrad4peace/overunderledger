@@ -148,6 +148,7 @@ def fetch_match(match_id: str, series_id: str, session: requests.Session,
         page += 1
 
     if not ref_entries:
+        raise RuntimeError(f"ESPN Core API returned no detail references for match {match_id}")
     expected_count = pages[0].get("count")
     if expected_count is not None and int(expected_count) != len(ref_entries):
         raise RuntimeError(f"Core collection count mismatch for {match_id}: expected {expected_count}, found {len(ref_entries)} references")
