@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545501/competitions/1545501/details/219020",
+  "id": "219020",
+  "uid": "s:200~e:1545501~c:1545501~d:55415181",
+  "clock": "00:00",
+  "date": "2026-12-18T19:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Full and overpitched ball from Webster. Bryant follows the line of the ball and lofts it casually over the mid-off infield, couple of bounces and reaches the ropes. Heat stun the home crowd with a thumping victory!",
+  "postText": "That wraps up all the action from Hobart. We hope you enjoyed our coverage here on Cricinfo - goodbye for now, and we'll see you all again soon!\n\n<strong>Player of the Match, Marnus Labuschagne:</strong> \"The last three balls left a bit of a taste in my mouth - especially when I said I'll just knock around, give you the strike, and you wrap this up. Not the ideal finish, but it was one of those ones: you lose four wickets, manage the game towards the end. We did it well, and the power that we have and the combination we've got seems to be working.\n\n<strong>[Did you feel a bit behind in the game?]</strong> I think once we got the wicket, I felt like that was the big point of the game because all of a sudden, you get someone in on a fresh wicket. They felt like they were building to do it, and then we just sort of stopped that momentum. <strong>[Bowling figures]</strong> I think competing, just trying to read the game and read what they're going to do, and trying to do my bit for the team, you know.\n\n<strong>[Partnership with Jacobs]</strong> Yeah, I think it's just knowing what your role is at the moment. You know, I think you come to that technical period. I want to take the game on, and tonight, I don't know what I ended up getting, 40 or 44 or 41 or whatever it is, it's that type of innings with the combination of the power that we've got in the shed, Max Bryant and Jacobs, to get us over the line in that tricky one.\"\n\n<strong>10:40 pm</strong> Despite all the chaos, the Heat pulled off a cool and calm run chase in the end. Taking the field without the injured Mitch Owen and Riley Meredith, the Hurricanes struck early when Stanlake cleaned up Weibgen with a raw paced, fuller length delivery, then both openers were sent back to the hut inside the powerplay. McSweeney was handed an early reprieve when substitute fielder Ward put him down on nought, only to be stumped off Rishad for 13 - sparking back to back dismissals as Robinson was run out on the very next delivery. From there, Jacobs and Labuschagne steadily rebuilt the innings, aided by far too many extras from the Hurricanes' attack. A productive Power Surge yielded 30 runs for the Heat and effectively sealed the contest. Stanlake eventually broke the 98-run partnership in the penultimate over by bowling Labuschagne for 44, leaving Jacobs unbeaten on 50 off 35 balls to guide them home. But it was a bit too late for the Canes, who suffered a defeat in their tournament opener.\n\n<b>What connects Brian Lara, Smriti Mandhana, Virat Kohli and Shafali Verma? Is there a connection at all? Play <a href=\"/game/match-up\">MATCH UP</a> and find out!</b>\n\n\n<b>Six letters, West Indian flair. Can you crack today's <a href=\"/game/wordplay\">WORD PLAY</a>?</b>\n\n\n<b>Do you know who scored India's first Test century? And the answers to the rest of today's <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>?</b>\n\n\n<b>Brisbane Heat won by 5 wickets</b>",
+  "shortText": "Webster to Bryant, FOUR",
+  "homeScore": "0",
+  "awayScore": "158/5",
+  "scoreValue": 4,
+  "sequence": 201902,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 20,
+    "wickets": 1,
+    "overs": 3.2,
+    "conceded": 36
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 39
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 7,
+    "faced": 3,
+    "fours": 1,
+    "runs": 4,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1410577"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 50,
+    "faced": 35,
+    "fours": 5,
+    "runs": 0,
+    "sixes": 2
+  },
+  "innings": {
+    "id": "299308",
+    "runRate": 8.17,
+    "remainingBalls": 4,
+    "byes": 0,
+    "number": 2,
+    "balls": 116,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 158,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.4,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 158
+  },
+  "over": {
+    "ball": 2,
+    "balls": 2,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 6,
+    "wickets": 0,
+    "overs": 19.2,
+    "actual": 19.2,
+    "unique": 19.02
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797507509000
+}

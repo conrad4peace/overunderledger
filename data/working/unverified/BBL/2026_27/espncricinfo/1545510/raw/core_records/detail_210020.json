@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/210020",
+  "id": "210020",
+  "uid": "s:200~e:1545510~c:1545510~d:55534083",
+  "clock": "00:00",
+  "date": "2026-12-27T18:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>Marsh falls the first Surge ball he faces!</strong> Crowd silenced, Overton runs and yells in delight. Marsh made room but got followed, he shaped for a vertical-bat shot but got a short ball. Pre-meditation did him in. Went through with an aerial drive on the rise, aimed for cover, got it to short third",
+  "postText": "",
+  "shortText": "J Overton to Marsh, OUT",
+  "homeScore": "0",
+  "awayScore": "84/4",
+  "scoreValue": 0,
+  "sequence": 201002,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 8,
+    "wickets": 1,
+    "overs": 1.2,
+    "conceded": 13
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 5
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 46,
+    "faced": 32,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 6,
+    "faced": 7,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299692",
+    "runRate": 8.12,
+    "remainingBalls": 58,
+    "byes": 0,
+    "number": 2,
+    "balls": 62,
+    "noBalls": 0,
+    "requiredRunRate": 9.93,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 180,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 4,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 96,
+    "remainingOvers": 9.4,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 84
+  },
+  "over": {
+    "ball": 2,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 11,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 10.2,
+    "actual": 10.2,
+    "unique": 10.02
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+      },
+      "isKeeper": false
+    },
+    "text": "MR Marsh c Hatcher b J Overton 46 (47m 32b 4x4 3x6) SR: 143.75",
+    "minutes": 47,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798290583000
+}

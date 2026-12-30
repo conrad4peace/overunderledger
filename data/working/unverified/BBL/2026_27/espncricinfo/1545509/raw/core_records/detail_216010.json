@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545509/competitions/1545509/details/216010",
+  "id": "216010",
+  "uid": "s:200~e:1545509~c:1545509~d:55532780",
+  "clock": "00:00",
+  "date": "2026-12-27T18:05Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Oliver Davies is off the ground due to a hamstring injury. Hayden Kerr is the substitute fielder in.",
+  "text": "Short-pitched delivery in the stumps channel. Bryant plays the swivel pull and heaves it away behind square, catching a leading edge that doesn't quite get the distance. Chohan and Shaw converge from deep square leg and deep midwicket, colliding heavily just after Shaw completes the catch and goes over the ground due to the collision, leaving both players on the turf near the ropes. Shaw is back on his feet, but Chohan remains down with blood pouring from his nose. The physio is out tending to Chohan, with the players gathering around him as the stretcher is brought out. The ambulance has driven onto the ground and pulled up alongside him, with the medical team staying close by - everything is on standby as they get him assessed. Chohan is now walking to the ambulance with assistance from the medical team and staff, and climbs aboard. Meanwhile, Shaw has been assessed for a concussion and looks okay to continue.",
+  "postText": "M.Mahad: \"that's a terrible collision. the blood pouring from his face was looking horrible. hope he's ok\"",
+  "shortText": "Dwarshuis to Bryant, SIX",
+  "homeScore": "0",
+  "awayScore": "114/5",
+  "scoreValue": 6,
+  "sequence": 201601,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 13,
+    "wickets": 1,
+    "overs": 2.1,
+    "conceded": 15
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 17
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 11,
+    "faced": 5,
+    "fours": 1,
+    "runs": 6,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1410577"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 13,
+    "faced": 15,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299688",
+    "runRate": 7.05,
+    "remainingBalls": 23,
+    "byes": 0,
+    "number": 2,
+    "balls": 97,
+    "noBalls": 0,
+    "requiredRunRate": 14.6,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 170,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 56,
+    "remainingOvers": 3.5,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 114
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 17,
+    "runs": 19,
+    "wickets": 0,
+    "overs": 16.1,
+    "actual": 16.1,
+    "unique": 16.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798279916000
+}

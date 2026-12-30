@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545506/competitions/1545506/details/219070",
+  "id": "219070",
+  "uid": "s:200~e:1545506~c:1545506~d:55514100",
+  "clock": "00:00",
+  "date": "2026-12-23T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Over-rate penalty and an extra fielder is pushed inside the circle now. Surge Time for Joel Davies!",
+  "text": "Slower bouncer ball pulled away to deep square leg, clips it to the sweeper fielder. Finally, the Melbourne Renegades snap their losing streak in the Big Bash League and break the Sydney Sixers' hoodoo too!",
+  "postText": "That wraps up all the action from today's game, folks. See you tomorrow! Cheers!\n\n<strong>Player of the Match, Jake Fraser-McGurk:</strong> \"<strong>[Well played]</strong> Thanks, mate. Yeah, no, thanks to the Sydney crowd. It was awesome. Great to get our first win on the board as well. Hopefully that puts us in a good spot to move forward and keep going in this competition.\n\n<strong>[What does this do for the group?]</strong> Definitely puts us in good stead, and that belief's always been there. I think on paper this is our most put-together squad in a few years, so can't wait to see how deep we can go. I think I'm going to take it one game at a time, and don't think I'm going to just keep going from this innings. But it's going to be a nice one to look back on, and it just gives you that belief. So yeah, I'm pretty happy, and pretty happy for the boys as well to get our first win.\n\n<strong>[It's not a bad launching pad]</strong> Yeah, no, it is. You're right. It is a good launching pad, and hopefully that puts us in good stead for the rest of the comp. <strong>[What do you think you guys can achieve now?]</strong> 100%. Yeah, you want to ride it as long as you can, and hopefully we do that. We've got a few games that are pretty much back to back to back, so hopefully we keep going with that momentum, and you never know where we can end up.\"\n\n<strong>10:50 pm</strong> A strong start with the bat, thanks to Ollie Davies, matching JFM's first-innings aggression with boundaries and sixes, saw the Sixers race to 57 in the four-over powerplay. Davies brought up his fifty off just 20 balls before departing for 56 off 23, setting a solid platform for the chase. Philippe added 40 off 27 then got caught at deep midwicket. The Sixers needed an innings or two to mirror JFM's earlier knock, but no one could stick around long enough or keep pace with the required run rate. Silk, dropped by JFM on 13, fell to the same fielder in the very next over for 21. Once Ollie departed, the Sixers never truly looked in the hunt as the boundaries dried up. Sutherland and Elliott led the attack with three wickets apiece, while Stow and Rogers chipped in with one each. Joel Davies finished unbeaten on 26 and Jordan added 22, but it wasn't enough for the home side today.\n\n<b>There are a lot of wickets and centuries in our <a href=\"/game/match-up\">MATCHUP</a> today... give it a shot.</b>\n\n<b>Who's the six-letter player in today's <a href=\"/game/wordplay\">WORDPLAY</a>?</b>\n\n<b>Rohit Sharma, Asa Tribe, captains that win tosses and much else - see if you <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<strong>Melbourne Renegades won by 25 runs</strong>",
+  "shortText": "Elliott to JD Davies, 2 runs",
+  "homeScore": "0",
+  "awayScore": "203/8",
+  "scoreValue": 2,
+  "sequence": 201907,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1219974"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1219974"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 3,
+    "overs": 3.0,
+    "conceded": 36
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 0,
+    "overs": 4.0,
+    "conceded": 36
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 26,
+    "faced": 15,
+    "fours": 0,
+    "runs": 2,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/398666"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299574",
+    "runRate": 10.15,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 8,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 229,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 26,
+    "remainingOvers": 0.0,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 203
+  },
+  "over": {
+    "ball": 7,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 12,
+    "wickets": 1,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.07
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1219974"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797940124000
+}

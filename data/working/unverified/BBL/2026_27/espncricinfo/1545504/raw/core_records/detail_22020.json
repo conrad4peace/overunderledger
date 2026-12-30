@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545504/competitions/1545504/details/22020",
+  "id": "22020",
+  "uid": "s:200~e:1545504~c:1545504~d:55501330",
+  "clock": "00:00",
+  "date": "2026-12-21T16:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Back of a length and jagged back at middle-stump, makes some room and tries to swat it over third man and finds Rishad who takes a sharp catch in the ring, much-needed breakthrough for Hurricanes! Should gee them up",
+  "postText": "",
+  "shortText": "Stanlake to Donald, OUT",
+  "homeScore": "0",
+  "awayScore": "21/1",
+  "scoreValue": 0,
+  "sequence": 200202,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/562281"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 8,
+    "wickets": 1,
+    "overs": 1.2,
+    "conceded": 16
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1469223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 5
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/562281"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 10,
+    "faced": 4,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 11,
+    "faced": 10,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299477",
+    "runRate": 9,
+    "remainingBalls": 106,
+    "byes": 0,
+    "number": 2,
+    "balls": 14,
+    "noBalls": 0,
+    "requiredRunRate": 6.22,
+    "wickets": 1,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 131,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 1,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 110,
+    "remainingOvers": 17.4,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 21
+  },
+  "over": {
+    "ball": 2,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 3,
+    "runs": 7,
+    "wickets": 1,
+    "overs": 2.2,
+    "actual": 2.2,
+    "unique": 2.02
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/562281"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+      },
+      "isKeeper": false
+    },
+    "text": "AHT Donald c Rishad Hossain b Stanlake 10 (11m 4b 0x4 1x6) SR: 250",
+    "minutes": 11,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797761842000
+}

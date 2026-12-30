@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545512/competitions/1545512/details/219040",
+  "id": "219040",
+  "uid": "s:200~e:1545512~c:1545512~d:55563416",
+  "clock": "00:00",
+  "date": "2026-12-29T18:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Full and straight in the slot. Chapman steps forward and hammers an on-drive straight of long-on. Robinson rushes across to his right trying to gather cleanly and quickly, <strong>but he overruns it slightly and lets it slip past his hands!</strong> My oh my, he stands there with his hands on his hips in disbelief.",
+  "postText": "Jack: \"Tale of 2 Kiwis today. Maybe 3..\"",
+  "shortText": "Curran to Chapman, FOUR",
+  "homeScore": "0",
+  "awayScore": "195/6",
+  "scoreValue": 4,
+  "sequence": 201904,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 22,
+    "wickets": 0,
+    "overs": 3.4,
+    "conceded": 50
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1050545"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 39
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 79,
+    "faced": 46,
+    "fours": 7,
+    "runs": 4,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 13,
+    "faced": 8,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299783",
+    "runRate": 9.91,
+    "remainingBalls": 2,
+    "byes": 0,
+    "number": 2,
+    "balls": 118,
+    "noBalls": 0,
+    "requiredRunRate": 12,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 199,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 4,
+    "remainingOvers": 0.2,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 195
+  },
+  "over": {
+    "ball": 4,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 8,
+    "wickets": 0,
+    "overs": 19.4,
+    "actual": 19.4,
+    "unique": 19.04
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798458086000
+}

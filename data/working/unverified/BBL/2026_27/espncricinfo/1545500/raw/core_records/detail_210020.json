@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545500/competitions/1545500/details/210020",
+  "id": "210020",
+  "uid": "s:200~e:1545500~c:1545500~d:55384677",
+  "clock": "00:00",
+  "date": "2026-12-17T19:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Yorker ball turns it into a low full toss, gets underneath the line of the ball and flicks it away towards in front of square, beats the sweeper fielders there! 141.5 kph",
+  "postText": "",
+  "shortText": "Haris Rauf to Warner, FOUR",
+  "homeScore": "0",
+  "awayScore": "104/1",
+  "scoreValue": 4,
+  "sequence": 201002,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 8,
+    "wickets": 0,
+    "overs": 1.2,
+    "conceded": 17
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 0,
+    "overs": 2.0,
+    "conceded": 18
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 67,
+    "faced": 39,
+    "fours": 8,
+    "runs": 4,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/501011"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 12,
+    "faced": 11,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299263",
+    "runRate": 10.06,
+    "remainingBalls": 58,
+    "byes": 0,
+    "number": 2,
+    "balls": 62,
+    "noBalls": 0,
+    "requiredRunRate": 12.41,
+    "wickets": 1,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 224,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 120,
+    "remainingOvers": 9.4,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 104
+  },
+  "over": {
+    "ball": 2,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 11,
+    "runs": 11,
+    "wickets": 0,
+    "overs": 10.2,
+    "actual": 10.2,
+    "unique": 10.02
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797417794000
+}

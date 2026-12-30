@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545513/competitions/1545513/details/29050",
+  "id": "29050",
+  "uid": "s:200~e:1545513~c:1545513~d:55578548",
+  "clock": "00:00",
+  "date": "2026-12-30T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Full and darted into the stumps, clipped to long-on",
+  "postText": "",
+  "shortText": "Maxwell to Prestwidge, 1 run",
+  "homeScore": "0",
+  "awayScore": "86/2",
+  "scoreValue": 1,
+  "sequence": 200905,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/325026"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/325026"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 11,
+    "wickets": 0,
+    "overs": 1.5,
+    "conceded": 19
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 1,
+    "overs": 1.0,
+    "conceded": 3
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 43,
+    "faced": 29,
+    "fours": 4,
+    "runs": 1,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/603410"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 1,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299843",
+    "runRate": 8.74,
+    "remainingBalls": 61,
+    "byes": 0,
+    "number": 2,
+    "balls": 59,
+    "noBalls": 0,
+    "requiredRunRate": 11.7,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 205,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 119,
+    "remainingOvers": 10.1,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 86
+  },
+  "over": {
+    "ball": 5,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 10,
+    "runs": 11,
+    "wickets": 1,
+    "overs": 9.5,
+    "actual": 9.5,
+    "unique": 9.05
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/325026"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798541469000
+}

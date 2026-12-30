@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/119030",
+  "id": "119030",
+  "uid": "s:200~e:1545510~c:1545510~d:55533493",
+  "clock": "00:00",
+  "date": "2026-12-27T18:15Z",
+  "playType": {
+    "id": "8",
+    "description": "leg bye"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Slot ball, Overton not up for it though. Showed all stumps and aimed to drive over mid-on with an almost languid bat swing. Loses his bottom hand, ball goes off the pad to the off side",
+  "postText": "",
+  "shortText": "Richardson to C Overton, 1 leg bye",
+  "homeScore": "174/7",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 101903,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 21,
+    "wickets": 0,
+    "overs": 3.3,
+    "conceded": 30
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 4,
+    "overs": 4.0,
+    "conceded": 42
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 2,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 1,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299691",
+    "runRate": 8.92,
+    "remainingBalls": 3,
+    "byes": 0,
+    "number": 1,
+    "balls": 117,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 7,
+    "legByes": 1,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.3,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 174
+  },
+  "over": {
+    "ball": 3,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 1,
+    "byes": 0,
+    "number": 20,
+    "runs": 9,
+    "wickets": 2,
+    "overs": 19.3,
+    "actual": 19.3,
+    "unique": 19.03
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798286624000
+}

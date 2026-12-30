@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545500/competitions/1545500/details/219060",
+  "id": "219060",
+  "uid": "s:200~e:1545500~c:1545500~d:55385033",
+  "clock": "00:00",
+  "date": "2026-12-17T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "around the wicket",
+  "text": "<strong>Five-wicket haul for Haris Rauf!</strong> Bouncer ball with good carry off the pitch outside off, moves away from the wicket to create room. Gilkes tries to ride on top of the bounce and splices this one to deep backward point, and the sweeper fielder completes the catch.",
+  "postText": "That wraps up all the action from Manuka Oval! Thank you for tuning in, folks - see you all soon!\n\n<strong>Player of the Match, Matthew Short:</strong> \"Oh look, to be honest, I think Haris Rauf deserves this. It's not very often someone takes a fiver in a T20 match, but yeah, look, it was nice to get the first one out of the way. It's always a pretty big build-up, a few nerves and stuff like that, and a new squad, and yeah, we had a few nerves early in the run chase there, but the boys stuck to it, and it was a really good performance all round. I mean, Haris' coming off, I think, a couple of red-ball games back at home in Pakistan. So for him to nail a few yorkers there at the end will really give him confidence. It gives us confidence, and it's just a really good way to start the tournament.\n\n<strong>[How you've gelled over the last week or so?]</strong> I think it's a credit to Painey <strong>[Tim Paine]</strong> and the guys in the background there. They've put a really good squad together in terms of a local core group from South Australia, and we sort of just make up the numbers in the background. But look, they've looked after us, as I mentioned earlier. Stokesy <strong>[Ben Stokes]</strong> has been around in Adelaide for a couple of weeks. Chappie's <strong>[Mark Chapman]</strong> been floating back and forth from New Zealand, so it's not like we've all just rocked up and here we are. You know, there's been a lot of work done in the last month in the lead-up, so I think that's really helped us tonight.\n\n<strong>[Any learnings from this evening that you want to take to Melbourne?]</strong> Oh, not really. I mean, it's only fresh after the game. But look, I think we had a lot of players stand up. It wasn't just one or two, which was really handy. Conditions are going to be a lot different at the MCG - sorry, the boundaries are going to be different. It's almost the opposite to here. So game plans can change, field placings, all that kind of thing. So we'll review tonight, and then we'll get onto the Stars tomorrow.\"\n\n<strong>10:33 pm</strong> Chasing a daunting target of 224, Sydney Thunder got the fast start they needed through a 63-run opening stand between Konstas and Warner. Warner looked fluent and rock-solid from the outset, bringing up his half-century off just 27 deliveries before Bancroft joined him to keep the scoreboard ticking. Thunder opted for the Power Surge immediately after the drinks break and plundered 25 runs from the two-over window. However, Short struck right after the Surge, claiming the massive wicket of Warner caught and bowled for a 46-ball 76. Bancroft carried the momentum forward by launching back to back sixes to reach his fifty off 24 balls, only for Bangs to dismiss him for 54 off 29 - blowing the contest wide open once again. With both set batters back in the pavilion, incoming batters struggled to maintain the scoring rate as the required run rate continued to climb. Green and Gilkes injected late drama with some clean hitting in the death overs, though the mountain ultimately proved too steep to climb. Rauf held his nerve brilliantly at the death to ensure the late flurry wasn't enough to snatch victory away, finishing with a superb five-wicket haul while Short, Pope, and Bangs chipped in with one wicket apiece.\n\nAsh: \"Chapman is the difference? I think its bowlers from Thunders who cannot contain runs.\"\n\nDean: \"Rauf MOTM for me. Tight over when the game was on the line and toom wickets to make sure of it, all on a very batsman friendly deck\"\n\n<b>Sourav Ganguly and Nasser Hussain, Kapil Dev and Imran Khan, all in one place. Connect them in today's <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Who's our player in today's <a href=\"/game/wordplay\">WORDPLAY</a>? Hint: Don't think IPL auction.</b>\n\n<b>Take the six questions we have for you today and see if you <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<strong>Adelaide Strikes won by 18 runs</strong>",
+  "shortText": "Haris Rauf to Gilkes, OUT",
+  "homeScore": "0",
+  "awayScore": "205/8",
+  "scoreValue": 0,
+  "sequence": 201906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 5,
+    "overs": 4.0,
+    "conceded": 32
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 0,
+    "overs": 3.0,
+    "conceded": 33
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 19,
+    "faced": 13,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299263",
+    "runRate": 10.25,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 8,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 224,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 8,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 19,
+    "remainingOvers": 0.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 205
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 7,
+    "wickets": 3,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+      },
+      "isKeeper": false
+    },
+    "text": "M Gilkes c Wadia b Haris Rauf 19 (35m 13b 1x4 1x6) SR: 146.15",
+    "minutes": 35,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797420623000
+}

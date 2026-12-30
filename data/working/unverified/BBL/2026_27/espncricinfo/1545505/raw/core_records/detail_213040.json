@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545505/competitions/1545505/details/213040",
+  "id": "213040",
+  "uid": "s:200~e:1545505~c:1545505~d:55512103",
+  "clock": "00:00",
+  "date": "2026-12-22T19:15Z",
+  "playType": {
+    "id": "6",
+    "description": "wide"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Banged in short outside off and this sails over the batter's head. Called a wide",
+  "postText": "",
+  "shortText": "J Overton to McSweeney, 1 wide",
+  "homeScore": "0",
+  "awayScore": "113/5",
+  "scoreValue": 1,
+  "sequence": 201304,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124290"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 15,
+    "wickets": 1,
+    "overs": 2.3,
+    "conceded": 12
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 32
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124290"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 27,
+    "faced": 26,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 2,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299555",
+    "runRate": 8.37,
+    "remainingBalls": 39,
+    "byes": 0,
+    "number": 2,
+    "balls": 81,
+    "noBalls": 0,
+    "requiredRunRate": 5.69,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 150,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 37,
+    "remainingOvers": 6.3,
+    "totalRuns": 1,
+    "wides": 1,
+    "runs": 113
+  },
+  "over": {
+    "ball": 4,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 1,
+    "legByes": 0,
+    "byes": 0,
+    "number": 14,
+    "runs": 7,
+    "wickets": 0,
+    "overs": 13.3,
+    "actual": 13.4,
+    "unique": 13.04
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124290"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797850844000
+}

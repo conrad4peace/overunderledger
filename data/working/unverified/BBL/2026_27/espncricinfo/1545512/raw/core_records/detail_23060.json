@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545512/competitions/1545512/details/23060",
+  "id": "23060",
+  "uid": "s:200~e:1545512~c:1545512~d:55561855",
+  "clock": "00:00",
+  "date": "2026-12-29T18:15Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Length ball on middle-leg, swipes it away aerially and dumps it behind square over the square leg ropes. 50 up for Adelaide Strikers!",
+  "postText": "",
+  "shortText": "Curran to Harvey, SIX",
+  "homeScore": "0",
+  "awayScore": "52/1",
+  "scoreValue": 6,
+  "sequence": 200306,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076382"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 13
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1357426"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 20
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076382"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 27,
+    "faced": 12,
+    "fours": 3,
+    "runs": 6,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 15,
+    "faced": 10,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299783",
+    "runRate": 13,
+    "remainingBalls": 96,
+    "byes": 0,
+    "number": 2,
+    "balls": 24,
+    "noBalls": 0,
+    "requiredRunRate": 9.18,
+    "wickets": 1,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 199,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 147,
+    "remainingOvers": 16.0,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 52
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 4,
+    "runs": 13,
+    "wickets": 0,
+    "overs": 3.6,
+    "actual": 3.6,
+    "unique": 3.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076382"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798453805000
+}

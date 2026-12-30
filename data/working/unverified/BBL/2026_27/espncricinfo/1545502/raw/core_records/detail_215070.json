@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545502/competitions/1545502/details/215070",
+  "id": "215070",
+  "uid": "s:200~e:1545502~c:1545502~d:55445652",
+  "clock": "00:00",
+  "date": "2026-12-19T19:15Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Matthew Spoors is in at number 7",
+  "text": "good length ball on the stumps, defends on the track",
+  "postText": "Imtiaz: \"BBL has the history of producing mid scoring competitive games which makes it distinct among the other leages around the world. There is always a healthy competition between bat and ball followed by excellent fielding show and all above that the broadcast has always been the top notch..\"",
+  "shortText": "Haris Rauf to Spoors, no run",
+  "homeScore": "0",
+  "awayScore": "132/5",
+  "scoreValue": 0,
+  "sequence": 201507,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 3,
+    "overs": 4.0,
+    "conceded": 25
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 12
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 0,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/557295"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 1,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299354",
+    "runRate": 8.25,
+    "remainingBalls": 24,
+    "byes": 0,
+    "number": 2,
+    "balls": 96,
+    "noBalls": 0,
+    "requiredRunRate": 6,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 156,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 24,
+    "remainingOvers": 4.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 132
+  },
+  "over": {
+    "ball": 7,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 16,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 15.6,
+    "actual": 15.6,
+    "unique": 15.07
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797592123000
+}

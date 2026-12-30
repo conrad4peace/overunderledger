@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545507/competitions/1545507/details/217040",
+  "id": "217040",
+  "uid": "s:200~e:1545507~c:1545507~d:55516410",
+  "clock": "00:00",
+  "date": "2026-12-24T18:45Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "He's absolutely nailed that! Pulls his length back and offers bit of room to break free, slices it up and over third man and it just got enough legs to get acquainted with the rope, first win for Adelaide at home",
+  "postText": "<strong>Liam Scott, Player of the Match:</strong> Well, as you mentioned, I think the wicket was pretty tough at stages. You know, Shorty and Stokesy couldn't really get going in the powerplay, and they're two of the best T20 players going around. So, it was a tricky wicket, but Chappie came in and he's a quality batter. It was good to be out there with him for a fair chunk of that partnership, and again, happy with the win. Yeah, he's an absolute mate. He adds plenty of value off the field as well, helping all our players out in and around the group. So, he's a legend, and it's great to have him in and around the group. Yeah, definitely. I think we've got a really strong squad this year. We've got a lot of roles that I think we've got covered. So, we've had two good wins and a tough loss, but it's a long tournament and we're heading in the right direction.\n\nSydney Thunder were rocked back in the powerplay, with their top three departing for single figures. Half the side was back in the hut at 26-5 at the end of the seventh over and had Sams and Green not forged that rearguard effort, things could have been completely one-sided. They managed to give Adelaide a tough time, but eventually, that modest total meant Adelaide just needed a few cameos to hunt it down. A brilliant stand by Scott and Chapman helped break the back of the chase, but both batting sides had an off day and won't be particularly pleased with their performances. Boult picked up the early wickets, Ferguson was a little wayward, and Sams made some late inroads. However, with such a low total to defend, Thunder were always playing catch-up.",
+  "shortText": "Sams to Bangs, FOUR",
+  "homeScore": "0",
+  "awayScore": "135/6",
+  "scoreValue": 4,
+  "sequence": 201704,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 16,
+    "wickets": 2,
+    "overs": 2.4,
+    "conceded": 24
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 1,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 22
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 4,
+    "faced": 2,
+    "fours": 1,
+    "runs": 4,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/959827"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 6,
+    "faced": 4,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299598",
+    "runRate": 7.64,
+    "remainingBalls": 14,
+    "byes": 0,
+    "number": 2,
+    "balls": 106,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 134,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 2.2,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 135
+  },
+  "over": {
+    "ball": 4,
+    "balls": 4,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 18,
+    "runs": 4,
+    "wickets": 2,
+    "overs": 17.4,
+    "actual": 17.4,
+    "unique": 17.04
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798025146000
+}

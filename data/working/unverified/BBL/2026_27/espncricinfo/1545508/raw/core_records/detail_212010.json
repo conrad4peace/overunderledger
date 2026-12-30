@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545508/competitions/1545508/details/212010",
+  "id": "212010",
+  "uid": "s:200~e:1545508~c:1545508~d:55528141",
+  "clock": "00:00",
+  "date": "2026-12-25T19:15Z",
+  "playType": {
+    "id": "6",
+    "description": "wide"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "DLS par score, after 12 overs with four wickets down, is 93. Renegades slightly ahead of that at this point. But a wicket will change things. 32 off 24",
+  "text": "hung up well outside off. Sutherland swishes at it and misses. Umpire thinks about it and eventually stretches out his arms",
+  "postText": "",
+  "shortText": "Chaudhary to Sutherland, 1 wide",
+  "homeScore": "0",
+  "awayScore": "100/4",
+  "scoreValue": 1,
+  "sequence": 201201,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1079380"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1079380"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 1,
+    "overs": 1.0,
+    "conceded": 5
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/379504"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 20
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 5,
+    "faced": 8,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/297433"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 23,
+    "faced": 19,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299656",
+    "runRate": 8.33,
+    "remainingBalls": 24,
+    "byes": 0,
+    "number": 2,
+    "balls": 72,
+    "noBalls": 0,
+    "requiredRunRate": 7.75,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 96,
+    "target": 131,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 31,
+    "remainingOvers": 4.0,
+    "totalRuns": 1,
+    "wides": 1,
+    "runs": 100
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 16.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 1,
+    "legByes": 0,
+    "byes": 0,
+    "number": 13,
+    "runs": 15,
+    "wickets": 0,
+    "overs": 12.0,
+    "actual": 12.1,
+    "unique": 12.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1079380"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798110993000
+}

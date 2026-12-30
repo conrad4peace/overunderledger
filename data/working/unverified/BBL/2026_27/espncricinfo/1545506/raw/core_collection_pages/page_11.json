@@ -1,0 +1,11 @@
+{
+  "count": 251,
+  "pageIndex": 11,
+  "pageSize": 25,
+  "pageCount": 11,
+  "items": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545506/competitions/1545506/details/219070"
+    }
+  ]
+}

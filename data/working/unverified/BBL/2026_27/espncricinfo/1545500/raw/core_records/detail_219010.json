@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545500/competitions/1545500/details/219010",
+  "id": "219010",
+  "uid": "s:200~e:1545500~c:1545500~d:55384958",
+  "clock": "00:00",
+  "date": "2026-12-17T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "26 runs off 6 balls now. No <a href=\"https://www.cricinfo.com/series/big-bash-league-2024-25-1443056/adelaide-strikers-vs-sydney-thunder-3rd-match-1443059/match-report\">Sams-Pope show</a> tonight. Haris Rauf to bowl the last over.",
+  "text": "<strong>Full-toss ball and heaves it to the long on fielder!</strong> Pace on delivery and Green fails to time the slog stroke cleanly, miscues it for a flat dipping catch to Chapman at long on. Tough to connect those if you play with the straight bat!",
+  "postText": "",
+  "shortText": "Haris Rauf to Green, OUT",
+  "homeScore": "0",
+  "awayScore": "198/6",
+  "scoreValue": 0,
+  "sequence": 201901,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 19,
+    "wickets": 3,
+    "overs": 3.1,
+    "conceded": 25
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 0,
+    "overs": 3.0,
+    "conceded": 33
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 19,
+    "faced": 9,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 19,
+    "faced": 12,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299263",
+    "runRate": 10.33,
+    "remainingBalls": 5,
+    "byes": 0,
+    "number": 2,
+    "balls": 115,
+    "noBalls": 0,
+    "requiredRunRate": 31.2,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 224,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 6,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 26,
+    "remainingOvers": 0.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 198
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 7,
+    "wickets": 3,
+    "overs": 19.1,
+    "actual": 19.1,
+    "unique": 19.01
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+      },
+      "isKeeper": false
+    },
+    "text": "CJ Green c Chapman b Haris Rauf 19 (9m 9b 2x4 1x6) SR: 211.11",
+    "minutes": 9,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797420277000
+}

@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545501/competitions/1545501/details/22010",
+  "id": "22010",
+  "uid": "s:200~e:1545501~c:1545501~d:55410556",
+  "clock": "00:00",
+  "date": "2026-12-18T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Beau Webster now. He will bowl off-spin. Around the wicket",
+  "text": "<b>And Webster strikes rightaway!</b> Fuller length ball around off. Khawaja gets down on one knee to play the reverse sweep, connects it cleanly but fails to keep it down, chips it low towards backward point. Rishad at point crouches low and pouches it with safe hands. The on-field umpires check if the catch is taken cleanly or not. Looks clean to me from here; Rishad managed to put both his hands underneath the ball.",
+  "postText": "",
+  "shortText": "Webster to Khawaja, OUT",
+  "homeScore": "0",
+  "awayScore": "14/2",
+  "scoreValue": 0,
+  "sequence": 200201,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/215155"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 1,
+    "overs": 0.1,
+    "conceded": 0
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 1,
+    "overs": 1.0,
+    "conceded": 10
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/215155"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 5,
+    "faced": 4,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 4,
+    "faced": 2,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299308",
+    "runRate": 6.46,
+    "remainingBalls": 107,
+    "byes": 0,
+    "number": 2,
+    "balls": 13,
+    "noBalls": 0,
+    "requiredRunRate": 8.07,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 158,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 2,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 144,
+    "remainingOvers": 17.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 14
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 3,
+    "runs": 5,
+    "wickets": 1,
+    "overs": 2.1,
+    "actual": 2.1,
+    "unique": 2.01
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/215155"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+      },
+      "isKeeper": false
+    },
+    "text": "UT Khawaja c Rishad Hossain b Webster 5 (11m 4b 1x4 0x6) SR: 125",
+    "minutes": 11,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797502841000
+}

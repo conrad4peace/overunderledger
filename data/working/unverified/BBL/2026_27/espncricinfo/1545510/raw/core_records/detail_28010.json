@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/28010",
+  "id": "28010",
+  "uid": "s:200~e:1545510~c:1545510~d:55534056",
+  "clock": "00:00",
+  "date": "2026-12-27T18:15Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Hatcher back.",
+  "text": "there comes the lofted straight drive again. It has been unmissable tonight. It's a length ball with mid-off and mid-on inside, and Marsh goes down the ground again. Replays show the ball just cleared the boundary, so that gives him six",
+  "postText": "",
+  "shortText": "Hatcher to Marsh, SIX",
+  "homeScore": "0",
+  "awayScore": "73/2",
+  "scoreValue": 6,
+  "sequence": 200801,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 13,
+    "wickets": 1,
+    "overs": 2.1,
+    "conceded": 24
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/7898"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 1,
+    "overs": 1.0,
+    "conceded": 6
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 42,
+    "faced": 27,
+    "fours": 4,
+    "runs": 6,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/665053"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299692",
+    "runRate": 8.93,
+    "remainingBalls": 71,
+    "byes": 0,
+    "number": 2,
+    "balls": 49,
+    "noBalls": 0,
+    "requiredRunRate": 9.04,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 180,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 107,
+    "remainingOvers": 11.5,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 73
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 9,
+    "runs": 11,
+    "wickets": 1,
+    "overs": 8.1,
+    "actual": 8.1,
+    "unique": 8.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798289990000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545508/competitions/1545508/details/214010",
+  "id": "214010",
+  "uid": "s:200~e:1545508~c:1545508~d:55528442",
+  "clock": "00:00",
+  "date": "2026-12-25T19:15Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<b>2nd T20I in Cuttack: India look for more of the same, Sri Lanka need much more. <a href=\"/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-preview\">Sidharth Monga's preview</a>.</b>\n\nPower Surge taken. Academic, at this point",
+  "text": "into the blockhole outside off. Sutherland gets his bat down in time and clinks it out towards point",
+  "postText": "",
+  "shortText": "Bean to Sutherland, no run",
+  "homeScore": "0",
+  "awayScore": "128/4",
+  "scoreValue": 0,
+  "sequence": 201401,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1469223"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1469223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 7,
+    "wickets": 0,
+    "overs": 1.1,
+    "conceded": 21
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 0,
+    "overs": 2.0,
+    "conceded": 34
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 19,
+    "faced": 15,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/297433"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 37,
+    "faced": 25,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299656",
+    "runRate": 9.03,
+    "remainingBalls": 11,
+    "byes": 0,
+    "number": 2,
+    "balls": 85,
+    "noBalls": 0,
+    "requiredRunRate": 1.63,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 96,
+    "target": 131,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 3,
+    "remainingOvers": 1.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 128
+  },
+  "over": {
+    "ball": 1,
+    "balls": 3,
+    "complete": false,
+    "limit": 16.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 15,
+    "runs": 6,
+    "wickets": 0,
+    "overs": 14.1,
+    "actual": 14.1,
+    "unique": 14.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1469223"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798111647000
+}

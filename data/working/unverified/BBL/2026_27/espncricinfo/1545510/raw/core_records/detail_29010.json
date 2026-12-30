@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/29010",
+  "id": "29010",
+  "uid": "s:200~e:1545510~c:1545510~d:55534063",
+  "clock": "00:00",
+  "date": "2026-12-27T18:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Spoors replaces Siddle.\n\nManit: \"Is it just me, or is \"that\" Mitch Marsh lofted straight drive for 4/6 becoming one of those iconic shots that \"belong\" to a batsman for a time? You know, like the Ponting pull shot, or the Kohli cover drive, or the Travis Head cut shot...\"",
+  "text": "shorter side of a length on the stumps. No turn. Whipped to deep midwicket",
+  "postText": "",
+  "shortText": "Spoors to Hardie, 1 run",
+  "homeScore": "0",
+  "awayScore": "79/3",
+  "scoreValue": 1,
+  "sequence": 200901,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 2,
+    "overs": 3.0,
+    "conceded": 29
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 3,
+    "faced": 3,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 44,
+    "faced": 29,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 3
+  },
+  "innings": {
+    "id": "299692",
+    "runRate": 8.61,
+    "remainingBalls": 65,
+    "byes": 0,
+    "number": 2,
+    "balls": 55,
+    "noBalls": 0,
+    "requiredRunRate": 9.32,
+    "wickets": 3,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 180,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 101,
+    "remainingOvers": 10.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 79
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 10,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 9.1,
+    "actual": 9.1,
+    "unique": 9.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798290250000
+}

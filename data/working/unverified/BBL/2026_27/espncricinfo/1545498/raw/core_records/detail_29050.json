@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545498/competitions/1545498/details/29050",
+  "id": "29050",
+  "uid": "s:200~e:1545498~c:1545498~d:55348283",
+  "clock": "00:00",
+  "date": "2026-12-13T15:20Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Karthik: \"This innings shows why PS are a serial title winners. Not first time they collapse and recover. I remember this in one BBL finals also when they collapsed in finals but won the title\"",
+  "text": "<strong>Maiden BBL wicket for Hennig and he finds the crucial breakthrough!</strong> Shortish length ball and gets too big for him, tries to heave it away and mistimes the stroke, strikes it flat and hard straight to Sutherland, who is stationed at long on. 147.2 clicks",
+  "postText": "<b>Every career has two halves. Some have equal halves, some unequal. Which players had the most even careers, and which ones the most uneven? <a href=\"/story/which-players-had-the-most-balanced-and-consistent-careers-1566108\">Anantha Narayan dives deep</a> to answer that question.</b>",
+  "shortText": "Hennig to Hardie, OUT",
+  "homeScore": "0",
+  "awayScore": "101/5",
+  "scoreValue": 0,
+  "sequence": 200905,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 10,
+    "wickets": 1,
+    "overs": 1.4,
+    "conceded": 27
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/931603"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 22
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 33,
+    "faced": 23,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 40,
+    "faced": 17,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 3
+  },
+  "innings": {
+    "id": "299038",
+    "runRate": 10.44,
+    "remainingBalls": 62,
+    "byes": 0,
+    "number": 2,
+    "balls": 58,
+    "noBalls": 0,
+    "requiredRunRate": 6.09,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 164,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 5,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 63,
+    "remainingOvers": 10.2,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 101
+  },
+  "over": {
+    "ball": 5,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 10,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 9.4,
+    "actual": 9.4,
+    "unique": 9.05
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+      },
+      "isKeeper": false
+    },
+    "text": "AM Hardie c Sutherland b Hennig 33 (31m 23b 4x4 1x6) SR: 143.47",
+    "minutes": 31,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797078390000
+}

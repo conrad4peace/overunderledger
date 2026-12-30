@@ -11,7 +11,7 @@
       "match_date_utc": "2026-12-12",
       "start_time_utc": "2026-12-12T09:50:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -32,7 +32,7 @@
       "match_date_utc": "2026-12-15",
       "start_time_utc": "2026-12-15T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -53,7 +53,7 @@
       "match_date_utc": "2026-12-16",
       "start_time_utc": "2026-12-16T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -74,7 +74,7 @@
       "match_date_utc": "2026-12-17",
       "start_time_utc": "2026-12-17T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -95,7 +95,7 @@
       "match_date_utc": "2026-12-18",
       "start_time_utc": "2026-12-18T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -116,7 +116,7 @@
       "match_date_utc": "2026-12-19",
       "start_time_utc": "2026-12-19T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -137,7 +137,7 @@
       "match_date_utc": "2026-12-20",
       "start_time_utc": "2026-12-20T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -179,7 +179,7 @@
       "match_date_utc": "2026-12-22",
       "start_time_utc": "2026-12-22T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -200,7 +200,7 @@
       "match_date_utc": "2026-12-23",
       "start_time_utc": "2026-12-23T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -221,7 +221,7 @@
       "match_date_utc": "2026-12-24",
       "start_time_utc": "2026-12-24T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -242,7 +242,7 @@
       "match_date_utc": "2026-12-26",
       "start_time_utc": "2026-12-26T07:05:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -263,7 +263,7 @@
       "match_date_utc": "2026-12-26",
       "start_time_utc": "2026-12-26T10:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -284,7 +284,7 @@
       "match_date_utc": "2026-12-27",
       "start_time_utc": "2026-12-27T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -305,7 +305,7 @@
       "match_date_utc": "2026-12-28",
       "start_time_utc": "2026-12-28T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",
@@ -326,7 +326,7 @@
       "match_date_utc": "2026-12-29",
       "start_time_utc": "2026-12-29T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",

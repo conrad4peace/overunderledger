@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545513/competitions/1545513/details/215010",
+  "id": "215010",
+  "uid": "s:200~e:1545513~c:1545513~d:55579425",
+  "clock": "00:00",
+  "date": "2026-12-30T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Overt the wicket, thumps hard into the deck and gets it to rise steeply off the deck, shoulder height as he looked to pull it across, gets a rop-edge and Wright takes a wonderful catch at third man",
+  "postText": "<b><a href=\"/story/test-cricket-s-biggest-smackdown-is-the-border-gavaskar-trophy-better-than-the-ashes-1567869\">Test cricket's biggest smackdown</a> - Alan Gardner and Andrew Fidel Fernando wonder if the Border-Gavaskar Trophy is better than the Ashes.</b>",
+  "shortText": "J Overton to Hobson, OUT",
+  "homeScore": "0",
+  "awayScore": "124/7",
+  "scoreValue": 0,
+  "sequence": 201501,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/779929"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/816627"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 7,
+    "wickets": 1,
+    "overs": 1.1,
+    "conceded": 5
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 3,
+    "overs": 4.0,
+    "conceded": 19
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/779929"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 7,
+    "faced": 7,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 1,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299843",
+    "runRate": 8.17,
+    "remainingBalls": 29,
+    "byes": 0,
+    "number": 2,
+    "balls": 91,
+    "noBalls": 0,
+    "requiredRunRate": 16.75,
+    "wickets": 7,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 205,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 7,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 81,
+    "remainingOvers": 4.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 124
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 16,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 15.1,
+    "actual": 15.1,
+    "unique": 15.01
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/779929"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/816627"
+      },
+      "isKeeper": false
+    },
+    "text": "NR Hobson c Wright b J Overton 7 (15m 7b 1x4 0x6) SR: 100",
+    "minutes": 15,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798543011000
+}

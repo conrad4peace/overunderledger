@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545506/competitions/1545506/details/14060",
+  "id": "14060",
+  "uid": "s:200~e:1545506~c:1545506~d:55513388",
+  "clock": "00:00",
+  "date": "2026-12-23T19:15Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>Swipes it over fine leg now!</strong> Length ball hung up in the air on the stumps, moves across early and creates room, whips it away behind square and gets enough on it to clear the advertisement boards!",
+  "postText": "<strong>Chris Lynn:</strong> \"Up in the nets, shoulder out, then back in pretty quickly. So fingers crossed, it's just a short turnaround. As you know, I've had a bad run of shoulder injuries in the past, so hopefully I do know if it is a bad one or not. I think in a couple of days, we'll see how we go. Christmas Eve, that's the hope. Let's not rule out the next game first. We'll see what happens. Obviously, getting some ice on it tonight, some painkillers, and hopefully wake up better than what I am now.\n\n<strong>[Have you ever put the ball on the roof here?]</strong> I actually haven't here. Yeah, no, look, I'm happy for Jake. He's been hitting the ball so well in domestic cricket and obviously in the nets. So to see him come out now and play that fearless cricket, which is what we've spoken about, it's good to see. Hopefully a few more of them tonight.\"",
+  "shortText": "JD Davies to Fraser-McGurk, SIX",
+  "homeScore": "82/1",
+  "awayScore": "0",
+  "scoreValue": 6,
+  "sequence": 100406,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1168049"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 36
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1152986"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 8
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1168049"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 72,
+    "faced": 23,
+    "fours": 6,
+    "runs": 6,
+    "sixes": 6
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1357423"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 9,
+    "faced": 6,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299573",
+    "runRate": 16.4,
+    "remainingBalls": 90,
+    "byes": 0,
+    "number": 1,
+    "balls": 30,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 1,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 15.0,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 82
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 5,
+    "runs": 24,
+    "wickets": 0,
+    "overs": 4.6,
+    "actual": 4.6,
+    "unique": 4.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1168049"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797928586000
+}

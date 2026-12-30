@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545507/competitions/1545507/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545507~c:1545507~d:55515768",
+  "clock": "00:00",
+  "date": "2026-12-24T18:45Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>Adelaide Strikers have won the toss and elected to field</strong>\n\n<strong>Teams</strong>\n\n<strong>Adelaide Strikers:</strong> Matt Short (c), Ben Stokes, Mackenzie Harvey, Liam Scott, Mark Chapman, Jason Sangha (DB), Jerrssis Wadia, Lachlan Bangs, Nathan McAndrew, Haris Rauf, Lloyd Pope, Harry Nielsen (wk &DF)\n\n<strong>Sydney Thunder: </strong>David Warner (c), Cameron Bancroft, Matthew Gilkes (DB), Nic Maddinson, Sam Billings (wk), Aidan O'Connor, Chris Green, Daniel Sams, Tom Andrews, Lockie Ferguson, Trent Boult, Hugo Burdon (DF)\n\nBeautiful clear skies greet us here at this idyllic Adelaide venue with a lovely holiday-season vibe in the air. The players are going through their warm-ups, throwdowns are underway and the bowlers are putting in their final warm-up spells. There's plenty of activity out in the middle. The lower tiers have filled up nicely while the upper stands remain largely empty at this stage. There's a festive feel around the ground as we build towards the action\n\n<b>Another T20I, another loss for Sri Lanka, and <a href=\"/story/ind-vs-sl-1st-t20i-no-quick-fixes-for-sri-lanka-s-diffidence-in-t20is-1568094\">Madushka Balasuriya feels</a> there are no quick fixes around.</b>\n\n<strong>5:45pm:</strong> Hello everyone and a very warm welcome to Cricinfo's live coverage of the 10th match of the ongoing Big Bash League (BBL) Season 16! <strong>Toss and team news coming up shortly!</strong> \n\nDidn't these two teams just play each other? They did, in a<a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-adelaide-strikers-3rd-match-1545500/full-scorecard\"> run-fest </a>a week ago in Canberra, and 428 runs were amassed that night. Strikers edged it by 18. And now it's their turn to host as this will be their first home game of the season at Adelaide Oval.\n\nOne win and one defeat each so far, so not much between them. Strikers have the man in imperious form, though. Pakistan's deck-hitting enforcer Haris Rauf has eight wickets in two games, five of them against Thunder, and they'll have to find a way to play him better this time. Matt Short and Mark Chapman did the damage with the bat in Canberra, but the batting was a bit lacklustre against Stars at the historic MCG, <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-adelaide-strikers-5th-match-1545502/full-scorecard\">where 155 was never going to be easy to defend.\n</a>\nThunder will feel positive about themselves after getting the better of Sixers in a rain-hit derby. Speedster Lockie Ferguson turned that one with three wickets in an over. There'll be no Sam Konstas tonight, he's off on national duty with the Test squad, and James Bazley is out with a groin strain. That puts a bit more responsibility on David Warner, who made 76 in the last meeting and still ended up on the losing side. He'll remember this ground too, as back in January he was 67 not out here when Thunder fell six runs short chasing 166. They haven't beaten Strikers in Adelaide since New Year's Eve 2021.\n\n<b>Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT. <a href=\"/story/shreyas-iyer-to-lead-india-in-zimbabwe-odis-selectors-resist-temptation-to-include-vaibhav-sooryavanshi-1568097\">Shashank Kishore reports</a>.</b>",
+  "text": "Over the wicket, on a length and pace-off pushed outside off, inside-edge skews away in front of the square on the leg-side, square leg fielder mops it up",
+  "postText": "",
+  "shortText": "McAndrew to Bancroft, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/501011"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/785323"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/785323"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/501011"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299597",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 3,
+    "wickets": 2,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/785323"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/501011"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798013793000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545512/competitions/1545512/details/219060",
+  "id": "219060",
+  "uid": "s:200~e:1545512~c:1545512~d:55563429",
+  "clock": "00:00",
+  "date": "2026-12-29T18:15Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "The crowd are loving it now, absolute electric atmosphere here at Gabba! 4 runs needed now, 1 ball remaining.",
+  "text": "<strong>Balloons it straight up in the air and Jacobs shells it at mid-on!</strong> It doesn't matter, folks - the Brisbane Heat are celebrating, and Tom Curran can finally breathe a sigh of relief! Length ball angles in outside off, Chapman swings for the fences and mistimes it toward mid-on. Jacobs comes around and can't hold on, but it makes no difference as his teammates are already busy celebrating. <strong>What a game of nerves, what a cliffhanger!</strong> Take a bow, Mark Chapman; you gave it everything in a valiant, lone-handed effort.",
+  "postText": "Well, folks, it's time to wrap up our comms here on Cricinfo. Thank you for tuning in, staying with us, and sending in all your valuable feedback. See you all soon - take care, and goodnight!\n\n<strong>Player of the Match, Bevon Jacobs:</strong> \"It was a bit tricky at the start. Surface felt like it was a little bit holdy, but obviously as the night kicked on and the dew came in, it started sliding on a little bit better. So I was happy to contribute, like you said, and get a few away. I thought Chappie <strong>[Chapman]</strong> there played brilliantly, and like you said, cut it a bit close. But credit to the boys for sticking at it the whole way through.\n\n<strong>[Some of those sixes were absolutely spectacular]</strong> Yeah, I mean, that's the fickle thing about T20 cricket, isn't it? Getting dropped early. But I was happy to get a few away and some out of the middle of the bat. Sometimes it's a bit scratchy to start, but it was nice to get a few out there.\n\n<strong>[How are you enjoying your experience here?]</strong> Oh, it's fantastic! Really grateful for the opportunity, and the vibe and atmosphere around here are awesome. I think they said 30,000 people here tonight, so that's something pretty special that you don't get at home very often. It's pretty cool to share it on the field with these boys.\n\n<strong>[Back to that final over. Talk us through it]</strong> Yeah, it got close. I think credit to the boys for executing and backing their plans there. We didn't field the best tonight, myself included. At the end, I'm sure Chappie will appreciate the night out there; I thought he played brilliantly to get them that close. He deserved the innings that he had there; that was awesome to watch. Credit to the boys for getting over the line.\"\n\n<b>9:50 pm</b> It was a game of fine margins, extras leaked, misfields, and a few costly overs, but the Brisbane Heat held their nerve to just get over the line. Bartlett struck early to dismiss Short in the opening over, though the Strikers caught a break when Vidler dropped Stokes on zero at deep third. Vidler then conceded 20 in the powerplay, handing the visitors early momentum, before Bartlett dropped Harvey on 15 at deep midwicket. Johnson broke the game open with a double strike, removing both Stokes on 25 and Harvey on 35 in the same over. Chapman breathed fresh life into the chase, striking the ball cleanly and finding boundaries, while 26 runs in the Surge kept the Strikers very much in it. However, Johnson responded brilliantly right after the Surge, conceding just three runs to keep the Heat in front. Despite a handy supporting knock from Bangs, the climb proved just a touch too steep for Chapman alone, who finished unbeaten on 79 off 48 balls. Johnson led the attack with three wickets, Bartlett picked up two, and Vidler chipped in with one as the Heat move to the top of the table.\n\n<b>One leg, two legs, a Gunn and a Dar - play <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Five letters, one name - spot the player in today's <a href=\"/game/wordplay\">WORDPLAY</a>.</b>\n\n<b>How well do you remember December 28 in cricket history? Find out if you <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\nAB: \"Heat did their level best to lose it in the field with the number of dropped catches and mis-fields. Gotta hand it to the bowler taking it into his own hands there.\"\n\nJames R: \"Well, it was closer than I thought, but I'm not sure I've ever seen a game that both sides deserved to lose more! The last ball pretty much summed things up - a horrible miscue, a dropped catch, and the batters didn't even run when there was the outside chance of tying the game if the fielders made an error. What a comedy of errors this match was.\"\n\nAnvith: \"The third Kiwi, Jacobs had a say in it albeit nobody ran and it was a dot off the final ball of the match. :)\"\n\nRichard A: \"Poor Tom Curran. That's probably the best 0-51 he's ever bowled. He closed so well. \"\n\n<strong>Brisbane Heat won by 3 runs</strong>",
+  "shortText": "Curran to Chapman, no run",
+  "homeScore": "0",
+  "awayScore": "195/6",
+  "scoreValue": 0,
+  "sequence": 201906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 0,
+    "overs": 4.0,
+    "conceded": 50
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1050545"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 39
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 79,
+    "faced": 48,
+    "fours": 7,
+    "runs": 0,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 13,
+    "faced": 8,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299783",
+    "runRate": 9.75,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 199,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 4,
+    "remainingOvers": 0.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 195
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 8,
+    "wickets": 0,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/438563"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798458261000
+}

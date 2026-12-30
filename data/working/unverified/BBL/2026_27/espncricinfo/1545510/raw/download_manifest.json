@@ -1,0 +1,29 @@
+{
+  "provider": "espncricinfo",
+  "match_id": "1545510",
+  "series_id": "1545470",
+  "retrieved_at_utc": "2026-12-30T10:24:00.376693Z",
+  "core_collection_count": 247,
+  "core_page_count": 10,
+  "core_reference_count": 247,
+  "core_unique_reference_count": 246,
+  "core_duplicate_reference_count": 1,
+  "core_duplicate_references": [
+    {
+      "ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/214010",
+      "occurrences": [
+        {
+          "page": 9,
+          "item_index": 10
+        },
+        {
+          "page": 9,
+          "item_index": 11
+        }
+      ]
+    }
+  ],
+  "core_detail_record_count": 246,
+  "site_summary": "downloaded",
+  "raw_data_only": true
+}

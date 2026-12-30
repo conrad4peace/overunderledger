@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545498/competitions/1545498/details/29020",
+  "id": "29020",
+  "uid": "s:200~e:1545498~c:1545498~d:55348276",
+  "clock": "00:00",
+  "date": "2026-12-13T15:20Z",
+  "playType": {
+    "id": "6",
+    "description": "wide"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "145 kph length ball angling away down the legside, swing and a miss, Bairstow fails to collect it cleanly and parries it away",
+  "postText": "",
+  "shortText": "Hennig to Turner, 2 wides",
+  "homeScore": "0",
+  "awayScore": "95/4",
+  "scoreValue": 2,
+  "sequence": 200902,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 7,
+    "wickets": 0,
+    "overs": 1.1,
+    "conceded": 21
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/931603"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 22
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 40,
+    "faced": 17,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124283"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 27,
+    "faced": 20,
+    "fours": 3,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299038",
+    "runRate": 10.36,
+    "remainingBalls": 65,
+    "byes": 0,
+    "number": 2,
+    "balls": 55,
+    "noBalls": 0,
+    "requiredRunRate": 6.36,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 164,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 69,
+    "remainingOvers": 10.5,
+    "totalRuns": 2,
+    "wides": 2,
+    "runs": 95
+  },
+  "over": {
+    "ball": 2,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 2,
+    "legByes": 0,
+    "byes": 0,
+    "number": 10,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 9.1,
+    "actual": 9.2,
+    "unique": 9.02
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797078239000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545512/competitions/1545512/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545512~c:1545512~d:55559705",
+  "clock": "00:00",
+  "date": "2026-12-29T18:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>6:15 pm</strong> Good news for the Heat, with Xavier Bartlett and young pacer Callum Vidler both returning to the squad. There's a change to the Heat's batting lineup as well - Tim Robinson heads out to open the innings alongside Hugh Weibgen, with Jerrssis Wadia taking the new ball. Around the wicket\n\nJack: \"Very steamy and hot day today in Brisbane. Hasn't really relented in the stands here at the Gabba. Crowd is filing in. Hoping it's a good game tonight!\"\n\n<b>Something has been brewing at Cricinfo. We have been building a new home for all our top-line long-form content… you would have noticed some new columnists, new shows and new features in recent days. They are all coming together under Cricinfo Pavilion. If you have been part of the beta testing, you would have seen the pages already, and the full experience is coming soon.</b> \n\n<strong>Designated Batter:</strong> Jason Sangha\n<strong>Designated Fielder:</strong> Harry Nielsen\n\n<strong>Adelaide Strikers:</strong> Matthew Short (capt), Ben Stokes, Mackenzie Harvey, Liam Scott, Mark Chapman, Jason Sangha, Jerrssis Wadia, Lachlan Bangs, Nathan McAndrew, Haris Rauf, Lloyd Pope, Harry Nielsen (wk)\n\n<strong>Designated Batter:</strong> Max Bryant\n<strong>Designated Fielder:</strong> Jimmy Peirson\n\n<strong>Brisbane Heat:</strong> Hugh Weibgen, Tim Robinson, Nathan McSweeney (capt), Marnus Labuschagne, Bevon Jacobs, Max Bryant, Jack Wildermuth, Tom Curran, Xavier Bartlett, Spencer Johnson, Callum Vidler, Jimmy Peirson (wk)\n\n<strong>Adelaide Strikers won the bat flip and opted to bowl first</strong>\n\n<strong>5:30 pm</strong> We haven't even hit the halfway mark of the tournament, and the <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/points-table-standings\">points table</a> is already a fascinating game of musical chairs. Seven of the eight teams are deadlocked on four points apiece, with only the winless Hobart Hurricanes, currently dealing with their own injury woes, languishing at the bottom. Today's matchup sits third against seventh, with the winner set to jump to the top of the standings. Recent head to head history slightly favors the Heat, who have won three of the last five meetings. The Heat come into this one looking to bounce back from a <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-brisbane-heat-12th-match-1545509/match-report\">loss to the Sixers</a>, while the Strikers carry momentum from a <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-sydney-thunder-10th-match-1545507/match-report\">win against the Thunder</a>.\n\n<strong>5:21 pm</strong> Hello, hello, and welcome back to Cricinfo's live ball-by-ball coverage for another exciting day of action. What's on the menu today, folks? It's Big Bash League time. Match 15 of the round-robin phase, as the <strong>Brisbane Heat</strong> take on the <strong>Adelaide Strikers</strong>, live from the Gabba in Brisbane. The toss and team news are just around the corner, so stay tuned!",
+  "text": "back of a length ball on the pads, turns it down around the corner and picks up a couple of runs",
+  "postText": "",
+  "shortText": "Wadia to Robinson, 2 runs",
+  "homeScore": "2/0",
+  "awayScore": "0",
+  "scoreValue": 2,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 2
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 2,
+    "faced": 1,
+    "fours": 0,
+    "runs": 2,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299782",
+    "runRate": 12,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 2
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798445754000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545508/competitions/1545508/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545508~c:1545508~d:55523590",
+  "clock": "00:00",
+  "date": "2026-12-25T19:15Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>7:15pm</strong> All in readiness. Manenti to kick things off. Hope on strike, with Prestwidge at the other end. Slightly overcast evening, but here we go!\n\nFrank: \"any news on subs?\" -- Both teams seem to have opted against having a designated batter and a fielder. \n\nHafiz: \"It's really nice to see that for the first time BAN players on both sides of a BBL match, am I right? Typing in mobile, please publish :).\" -- Not sure if it is the first time, but it speaks volumes of the talent Mustafizur and Rishad have. \n\n<b>What will Australia's XI look like in the Boxing Day Test at the MCG? <a href=\"/story/aus-v-nz-3rd-test-2026-27-matt-renshaw-unlikely-but-alex-carey-pat-cummins-josh-hazlewood-train-well-1568191\">Alex Malcolm's report</a>.</b>\n\n<strong>Melbourne Renegades:</strong> Josh Brown, Jake Fraser-McGurk, Harry Dixon, Jonny Bairstow (wk), Michael Bracewell, Will Sutherland (capt), Ben Manenti, Tom Rogers, Matt Hennig, Callum Stow, Mustafizur Rahman\n\n<strong>Hobart Hurricanes:</strong> Will Prestwidge, Shai Hope (wk), Beau Webster, Ben McDermott (capt), Tim David, Nikhil Chaudhary, Nick Hobson, Rishad Hossain, Adam Zampa, Billy Stanlake, Marcus Bean\n\n<strong>Melbourne Renegades have won the toss and have opted to field first.</strong>\n\n<strong>6:25pm</strong> Hello, hello. Christmas is round the corner, but before that, we have some Christmas Eve delight coming your way from the BBL. It is the Melbourne Renegades up against the Hobart Hurricanes, champions not long ago, but the only side yet to get off the mark this season. \n\nLots to look forward to, so hop on to Cricinfo's live coverage!",
+  "text": "<strong>oh, hello!</strong> No sighters needed. Right in the slot on the stumps. Hope gets down on one knee and clubs it over cow corner!",
+  "postText": "",
+  "shortText": "Manenti to Hope, SIX",
+  "homeScore": "6/0",
+  "awayScore": "0",
+  "scoreValue": 6,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/581379"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 6
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/581379"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 6,
+    "faced": 1,
+    "fours": 0,
+    "runs": 6,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299655",
+    "runRate": 36,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 0,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 6
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 0.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 10,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/581379"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798100167000
+}

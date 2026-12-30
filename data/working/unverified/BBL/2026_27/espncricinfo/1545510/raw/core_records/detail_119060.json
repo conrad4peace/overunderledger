@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/119060",
+  "id": "119060",
+  "uid": "s:200~e:1545510~c:1545510~d:55533507",
+  "clock": "00:00",
+  "date": "2026-12-27T18:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Whips a low full toss from the stumps to long-on, they take a non-existent second and the throw to the keeper is a good one.",
+  "postText": "ICYMI <a href=\"https://www.cricinfo.com/story/matt-renshaw-hopeful-for-sydney-test-mitchell-starc-unsure-1568344\">Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery</a>\n\n<strong>8:07pm:</strong> Seven wickets in the last four overs but Stars have a decent total thanks to the excellent opening stand between Allen and Harper. They started slow, picked up pace with grounded shots. Scorchers made their comeback in the back-half with Morris, Richardson taking the pace off and adding yorkers into the mix. Rogers was key in Stars getting a 32-run Surge. Conditions are still good for batting, even if the slower balls and bigger boundaries make it tougher. Marsh will be batting soon as well. So stay tunded.",
+  "shortText": "Richardson to Hatcher, 1 run, OUT",
+  "homeScore": "179/9",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 101906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 35
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 4,
+    "overs": 4.0,
+    "conceded": 42
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 5,
+    "faced": 2,
+    "fours": 1,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 2,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299691",
+    "runRate": 8.95,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 1,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 9,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 9,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 179
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 9,
+    "wickets": 2,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": false,
+    "type": "run out",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "LC Hatcher run out 5 (2m 2b 1x4 0x6) SR: 250",
+    "minutes": 2,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798286906000
+}

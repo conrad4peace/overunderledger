@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545504/competitions/1545504/details/29030",
+  "id": "29030",
+  "uid": "s:200~e:1545504~c:1545504~d:55502104",
+  "clock": "00:00",
+  "date": "2026-12-21T16:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Floated up and spun across off, beautifully tossed up, crouches and attempts to loft it downtown, gets an outside edge and has been taken at short third! Hossain gets the big fish!",
+  "postText": "",
+  "shortText": "Rishad Hossain to Marsh, OUT",
+  "homeScore": "0",
+  "awayScore": "87/2",
+  "scoreValue": 0,
+  "sequence": 200903,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 9,
+    "wickets": 1,
+    "overs": 1.3,
+    "conceded": 9
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/379504"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 12
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 44,
+    "faced": 33,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 30,
+    "faced": 20,
+    "fours": 3,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299477",
+    "runRate": 9.15,
+    "remainingBalls": 63,
+    "byes": 0,
+    "number": 2,
+    "balls": 57,
+    "noBalls": 0,
+    "requiredRunRate": 4.19,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 131,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 2,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 44,
+    "remainingOvers": 10.3,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 87
+  },
+  "over": {
+    "ball": 3,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 10,
+    "runs": 3,
+    "wickets": 1,
+    "overs": 9.3,
+    "actual": 9.3,
+    "unique": 9.03
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+      },
+      "isKeeper": false
+    },
+    "text": "MR Marsh c Stanlake b Rishad Hossain 44 (45m 33b 4x4 3x6) SR: 133.33",
+    "minutes": 45,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797763878000
+}

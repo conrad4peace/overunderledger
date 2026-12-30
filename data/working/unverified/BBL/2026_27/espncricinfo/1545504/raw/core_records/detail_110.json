@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545504/competitions/1545504/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545504~c:1545504~d:55492290",
+  "clock": "00:00",
+  "date": "2026-12-21T16:15Z",
+  "playType": {
+    "id": "6",
+    "description": "wide"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>Perth Scorchers have won the toss and elected to bowl</strong>\n\n<strong>Teams</strong>\n\nPerth Scorchers: Mitchell Marsh, Zak Crawley, Cooper Connolly, Ashton Turner (c), Aaron Hardie, Will Malajczuk, Ashton Agar, Jhye Richardson, Lance Morris, Joel Curtis (wk), Mahli Beardman\n\n<strong>Hobart Hurricanes:</strong> Shai Hope (wk), Will Prestwidge, Ben McDermott (c), Beau Webster, Tim David, Nikhil Chaudhary, Nick Hobson, Rishad Hossain, Adam Zampa, Billy Stanlake, Marcus Bean\n\n<b>The cross-border saga may not be over yet, but <a href=\"/story/mitchell-marsh-had-every-right-to-leave-ipl-for-psl-says-aca-ceo-1567723\">Mitchell Marsh had 'every right' to leave the IPL for the PSL</a>, says the ACA CEO.</b>\n\n<b>Cricinfo, creams, hammers. See if you can <a href=\"/game/match-up\">link things together in today's Match Up</a></b>\n\n<b>Do you remember this former Australia quick with slick hair? <a href=\"/game/wordplay\">Try out today's Wordplay</a></b>\n\nMustafa Moudi: \"Hope Iain Carlisle and Albert Esterhuysen gets enough chances this season from these teams, as Australia currently faces a Scarcity of Pacers under 30. Most of their Current Pacers are above 30 - Starc (37), Cummins (33) , Hazlewood (36), Boland (37), Neser (36), Abbott (34), Ellis (32), Stanlake (32), Dwarshuis (32), and Johnson (31). I know its not their duty to groom the youngsters, but then it would benefit themselves too !!\"\n\nCraig: \"It would aid those playing BBL Supercoach, more than 57,000 of us, and what adds to our enjoyment of the games,  if teams could be in an hour before the game with designated positions already declared \"\n\n<strong>3:15pm:</strong> Hello and welcome to ESPNcricinfo's coverage of the seventh match of the BBL, between the Perth Scorchers and Hobart Hurricanes, live from Perth. The toss and team sheets are coming up shortly!\n\nThe Scorchers are back in Perth on this beautiful Sunday afternoon and the reigning champions will be looking forward to making it two from two against a Hurricanes team that has been reeling before it even arrives. Ashton Turner's men began their title defence in Chennai by lifting themselves up from 25 for 4 and hunting down a target of 164. Turner was unbeaten on 63 off 35, and Mahli Beardman is back in the squad after a quad strain kept him out of that game. Hobart, meanwhile, opened their campaign with a five-wicket loss to the Heat and then took a beating in the treatment room. Mitch Owen is coping with ankle surgery, Riley Meredith is unlikely to play again this summer, and Nathan Ellis, their regular captain, is still nursing a side strain, so Ben McDermott leads a line-up leaning on Shai Hope up top, Tim David's belligerence, Adam Zampa's canny leg-spin and Nick Hobson, who swapped Perth orange for Hobart purple over the winter and will have to prove his mettle. The head-to-head record favours the hosts with 14 wins to 9 but the Hurricanes took the last meeting at this ground on Boxing Day before Mitchell Marsh's hundred helped the Scorchers hit back in Hobart on New Year's Day. So do the Scorchers put more pressure on a patched-up Hurricanes side, or do the visitors find a way to turn the tables in the west?",
+  "text": "Over the wicket, shorter thunderbolt swings appreciably across the tramline on off",
+  "postText": "",
+  "shortText": "Morris to Hope, 1 wide",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/581379"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0.0,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/581379"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299476",
+    "runRate": 0,
+    "remainingBalls": 120,
+    "byes": 0,
+    "number": 1,
+    "balls": 0,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 20.0,
+    "totalRuns": 1,
+    "wides": 1,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 1,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 0.0,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/581379"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797754565000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545503/competitions/1545503/details/116060",
+  "id": "116060",
+  "uid": "s:200~e:1545503~c:1545503~d:55465437",
+  "clock": "00:00",
+  "date": "2026-12-20T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "full and overpitched on the pads, flicked away to deep midwicket. Silk comes around and cuts it off diving in. Philippe fails to collect the throw as it bounced awkwardly in front of him, missed run-out chance!",
+  "postText": "<b>9:06 pm</b> Sydney Thunder made a solid start with the bat, even after surviving a few half-chances and some early shakiness. Rain interrupted play and lasted around 30 minutes, reducing the contest to 17 overs a side. Right after the restart, Chohan bowled out Konstas for 32, and quick wickets followed as Kerr sent both Bancroft and Warner back to the dugout. Thunder hammered 22 runs in the lone Power Surge over, though Billings departed in the Surge for 34 off 14 balls. Green and Sams then took charge to provide the late burst the innings needed, finishing with 24 off 14 and 21 off 10 respectively. Dwarshuis and Kerr picked up two wickets apiece, though both were a tad expensive, while Chohan and Edwards claimed one each. The Sydney Smash run chase is coming up next, folks - don't go anywhere!\n\n<b>Sixteen big stars, four connections. Find them fast in today's <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Who's the six-letter cricketer in today's <a href=\"/game/wordplay\">WORDPLAY</a>?</b>\n\n<b>Birthday boy Ricky Ponting, Sachin Tendulkar and the perfect IPL auction feature in today's <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<strong>Sydney Sixers need 169 runs to win (DLS Method)</strong>",
+  "shortText": "Edwards to Bazley, 2 runs",
+  "homeScore": "163/6",
+  "awayScore": "0",
+  "scoreValue": 2,
+  "sequence": 101606,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/709675"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 32
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 44
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/709675"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 12,
+    "faced": 11,
+    "fours": 1,
+    "runs": 2,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 2,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299430",
+    "runRate": 9.58,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 1,
+    "balls": 102,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 102,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 163
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 17.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 17,
+    "runs": 6,
+    "wickets": 0,
+    "overs": 16.6,
+    "actual": 16.6,
+    "unique": 16.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/709675"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797674811000
+}

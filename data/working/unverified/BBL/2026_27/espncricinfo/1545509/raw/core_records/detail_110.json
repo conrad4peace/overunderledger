@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545509/competitions/1545509/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545509~c:1545509~d:55531792",
+  "clock": "00:00",
+  "date": "2026-12-27T18:05Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>6:02 pm</strong> Brisbane Heat bring in Jack Wildermuth and Tom Curran for Usman Khawaja and Callum Vidler, while the Sydney Sixers field an unchanged XI. It's time for live action! The Boxing Day crowd is building nicely in the stands, and with short boundaries and hardly a breath of wind, we're all set for a cracker of a contest today. It's Oliver Davies against Gurinder Sandhu. Slip in place\n\nNilashish: \"Neser should've been released for this match.. Exciting player..\"\n\nLouie: \"What's the weather looking like at the ground?\" It's overcast out there in Sydney, and the <a href=\"https://www.accuweather.com/en/au/sydney/22889/hourly-weather-forecast/22889\">forecast</a> shows a big chance of rain - probably why they opted to bat first. Keep an eye on the weather!\n\n<strong>Designated Batter:</strong> Max Bryant\n<strong>Designated Fielder:</strong> Jimmy Peirson\n\n<strong>Brisbane Heat:</strong> Hugh Weibgen, Jack Wildermuth, Tim Robinson, Nathan McSweeney (capt), Marnus Labuschagne, Bevon Jacobs, Max Bryant, Tom Curran, Gurinder Sandhu, Tom Balkin, Spencer Johnson, Jimmy Peirson (wk)\n\n<strong>Designated Batter:</strong> Tim Seifert\n<strong>Designated Fielder:</strong> Jake Scott\n\n<strong>Sydney Sixers:</strong> Tim Seifert, Ollie Davies, Josh Philippe (wk), Lachlan Shaw, Jack Edwards (capt), Jordan Silk, Joel Davies, Ben Dwarshuis, Chris Jordan, Sean Abbott, Jafer Chohan, Jake Scott\n\n<strong>Sydney Sixers won the bat flip and opted to bat first</strong>\n\n<strong>5:25 pm</strong> Both teams have had contrasting starts to the season. The Sixers opened with a win before suffering back to back defeats, and the scars from their last outing are still fresh after <a href=\"https://www.cricinfo.com/story/ss-vs-mr-jake-fraser-mcgurk-smashes-32-ball-century-the-fastest-in-bbl-history-1567991\">JFM smashed them</a> all around the park and broke records for fun. The Heat, on the other hand, are flying high - after losing their opener, they've strung together consecutive wins and will be eyeing three in a row. In their last game, they bundled out the Melbourne Stars for just 149 before chasing it down with <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-brisbane-heat-8th-match-1545505/match-report\">five wickets in hand and 11 balls to spare</a>. It's a battle between fourth and fifth on the <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/points-table-standings\">table</a>, with both sides chasing vital early momentum: one to extend a winning run, the other to snap a losing streak. History leans heavily toward the Sixers, who haven't lost any of the last five head to head meetings, with one abandoned due to rain. Still, records mean very little in modern T20 cricket if you don't bring your A-game on match day.\n\n\n<!--\nname: twitter\nurl: https://x.com/HeatBBL/status/2136346121522016427?R5=zdJnE38uzhSKaLGGsLw&s=19\n-->\n\n<strong>5:20 pm</strong> Hello, hello, and a belated Merry Christmas, folks! It's Boxing Day, and what better way to celebrate than with cricket - and a Big Bash League double-header at that. We're at the iconic Sydney Cricket Ground for Match 12, the first game of the day, as the <strong>Sydney Sixers</strong> host the <strong>Brisbane Heat</strong>. I'm Rashad Mahbub, bringing you all the live action. Hop on board, folks; the toss and team news are coming up next.",
+  "text": "length ball around the fifth stump line with a hint of shape, swats it down hard to the off-side ring fielder",
+  "postText": "",
+  "shortText": "Sandhu to OHL Davies, no run",
+  "homeScore": "0/0",
+  "awayScore": "0",
+  "scoreValue": 0,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/499660"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/499660"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 0
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 0,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/625964"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299687",
+    "runRate": 0,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 0
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 1,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 0,
+    "wickets": 1,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/499660"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798268750000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545498/competitions/1545498/details/215040",
+  "id": "215040",
+  "uid": "s:200~e:1545498~c:1545498~d:55348352",
+  "clock": "00:00",
+  "date": "2026-12-13T15:20Z",
+  "playType": {
+    "id": "8",
+    "description": "leg bye"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "back of a length ball angling in on the stumps, tries to whip it away and thuds the inner thigh pad. Height is the issue there it seems, the soft appeal for LBW is turned down.",
+  "postText": "Sandy: \"\"Attendance of 24,731 not bad, isn't it.?\"\" I will leave it to the viewers. Been receiving mixed reactions from the start in the feedback section.",
+  "shortText": "Rogers to Turner, 1 leg bye",
+  "homeScore": "0",
+  "awayScore": "148/6",
+  "scoreValue": 1,
+  "sequence": 201504,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 16,
+    "wickets": 2,
+    "overs": 2.4,
+    "conceded": 16
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/326968"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 0,
+    "overs": 3.0,
+    "conceded": 29
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 55,
+    "faced": 30,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 4
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 23,
+    "faced": 15,
+    "fours": 3,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299038",
+    "runRate": 9.44,
+    "remainingBalls": 26,
+    "byes": 0,
+    "number": 2,
+    "balls": 94,
+    "noBalls": 0,
+    "requiredRunRate": 3.69,
+    "wickets": 6,
+    "legByes": 1,
+    "ballLimit": 120,
+    "target": 164,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 16,
+    "remainingOvers": 4.2,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 148
+  },
+  "over": {
+    "ball": 4,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 1,
+    "byes": 0,
+    "number": 16,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 15.4,
+    "actual": 15.4,
+    "unique": 15.04
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797080073000
+}

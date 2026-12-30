@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545511/competitions/1545511/details/27010",
+  "id": "27010",
+  "uid": "s:200~e:1545511~c:1545511~d:55554229",
+  "clock": "00:00",
+  "date": "2026-12-28T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>Deceived him in the flight! </strong> That's a top-notch ball! Back of a length and it slides across off a touch, he came down to take him on and hit hard, ball skidded past his past and Billings did the rest, removing zingers very quickly",
+  "postText": "",
+  "shortText": "Green to Dixon, OUT",
+  "homeScore": "0",
+  "awayScore": "61/3",
+  "scoreValue": 0,
+  "sequence": 200701,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1357423"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/297628"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 7,
+    "wickets": 1,
+    "overs": 1.1,
+    "conceded": 2
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605566"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 0,
+    "overs": 2.0,
+    "conceded": 12
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1357423"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 16,
+    "faced": 17,
+    "fours": 3,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/297433"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 2,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299764",
+    "runRate": 8.51,
+    "remainingBalls": 77,
+    "byes": 0,
+    "number": 2,
+    "balls": 43,
+    "noBalls": 0,
+    "requiredRunRate": 9.03,
+    "wickets": 3,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 177,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 3,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 116,
+    "remainingOvers": 12.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 61
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 8,
+    "runs": 4,
+    "wickets": 1,
+    "overs": 7.1,
+    "actual": 7.1,
+    "unique": 7.01
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "stumped",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1357423"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/297628"
+      },
+      "isKeeper": true
+    },
+    "text": "HT Dixon st &dagger;Billings b Green 16 (19m 17b 3x4 0x6) SR: 94.11",
+    "minutes": 19,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798368317000
+}

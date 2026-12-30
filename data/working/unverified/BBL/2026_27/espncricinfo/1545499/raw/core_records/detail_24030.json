@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545499/competitions/1545499/details/24030",
+  "id": "24030",
+  "uid": "s:200~e:1545499~c:1545499~d:55378148",
+  "clock": "00:00",
+  "date": "2026-12-16T18:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Dwarshuis stops Weibgen on 29! Shoulder-high short ball on the leg stump, it gets big on Weibgen and messes with his pull shot. Weibgen mis-hits it to deep square leg, where J Davies pouches it",
+  "postText": "Capt McSweeney is the new batter for Heat",
+  "shortText": "Dwarshuis to Weibgen, OUT",
+  "homeScore": "0",
+  "awayScore": "50/2",
+  "scoreValue": 0,
+  "sequence": 200403,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 8,
+    "wickets": 1,
+    "overs": 1.2,
+    "conceded": 9
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 1,
+    "overs": 1.0,
+    "conceded": 15
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 29,
+    "faced": 15,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 2,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299202",
+    "runRate": 11.53,
+    "remainingBalls": 94,
+    "byes": 0,
+    "number": 2,
+    "balls": 26,
+    "noBalls": 0,
+    "requiredRunRate": 11.23,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 226,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 2,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 176,
+    "remainingOvers": 15.4,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 50
+  },
+  "over": {
+    "ball": 3,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 5,
+    "runs": 5,
+    "wickets": 1,
+    "overs": 4.2,
+    "actual": 4.2,
+    "unique": 4.03
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+      },
+      "isKeeper": false
+    },
+    "text": "HD Weibgen c JD Davies b Dwarshuis 29 (21m 15b 4x4 2x6) SR: 193.33",
+    "minutes": 21,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797330607000
+}

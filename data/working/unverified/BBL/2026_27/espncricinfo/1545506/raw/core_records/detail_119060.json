@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545506/competitions/1545506/details/119060",
+  "id": "119060",
+  "uid": "s:200~e:1545506~c:1545506~d:55513485",
+  "clock": "00:00",
+  "date": "2026-12-23T19:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>Nails the scoop shot!</strong> Full and overptiched wide outside off, shuffles across and just gets inside the line of the ball, connects the sweet part of the bat and clips it behind fine leg, loses his footing in the process.",
+  "postText": "<strong>8:57 pm</strong> An interesting turn of events throughout the innings - an early wicket, followed by the JFM storm, and then a collapse once that flurry ended. Ollie struck early to remove Josh Brown, but JFM had other plans, dispatching fours and sixes for fun. Fifty-eight runs came in the powerplay, with JFM accounting for 48 of them. He brought up his half-century off just 18 balls, the second-fastest for the Renegades in BBL history. The team hundred came up in six overs, with JFM already on 84, then he smashed a 32-ball century - the fastest in Big Bash League history. What a time to return to form after a lean patch in the tournament. The run-fest continued as JFM powered his way to 136 off 50 balls before eventually falling at long on. Dixon, dropped on 36 by Ollie Davies at cover, went on to make 42, but once JFM departed, the runs dried up and wickets tumbled in quick succession. Bracewell added 17, Rogers chipped in with 11 down the order, and only four batters reached double figures as the Renegades, who looked poised for 250-plus at one stage, scrambled to 228. Dwarshuis picked up four wickets, Edwards and Chohan took two apiece, and Davies grabbed one. We will be back for more action after a short break.\n\nRavi: \"Since JFM's wicket,  if you remove Jordans two overs the other bowlers gave only 27 runs for 8 wickets in 27 deliveries.\"\n\nJeyarama Balan: \"@Anjum, May be to prove Mel and Pari wrong :-) ... So, JFM's innings is indeed special.\"\n\nPari: \"Once JFM got out, every batsman is trying to hit it out of the park every ball, that's why they are losing shape and wickets.While JFM was on, he was given strike primarily.\"\n\n<strong>ICYMI:</strong> <a href=\"https://www.cricinfo.com/story/ss-vs-mr-jake-fraser-mcgurk-smashes-32-ball-century-the-fastest-in-bbl-history-1567991\">Fraser-McGurk smashes 32-ball century, the fastest in BBL history</a>\n\n<!--\nname: twitter\nurl: https://x.com/cricinfo/status/2135306337219391590\n-->\n\n<strong>Sydney Sixers need 229 runs to win",
+  "shortText": "Jordan to Rogers, FOUR",
+  "homeScore": "228/9",
+  "awayScore": "0",
+  "scoreValue": 4,
+  "sequence": 101906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 0,
+    "overs": 4.0,
+    "conceded": 35
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 40
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 11,
+    "faced": 8,
+    "fours": 2,
+    "runs": 4,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446918"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 0,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299573",
+    "runRate": 11.4,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 1,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 9,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 228
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 10,
+    "wickets": 0,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797933403000
+}

@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545504/competitions/1545504/details/210030",
+  "id": "210030",
+  "uid": "s:200~e:1545504~c:1545504~d:55502185",
+  "clock": "00:00",
+  "date": "2026-12-21T16:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Tad short and angles it across off, goes for a swat through covers and finds the fielder at deep cover, reverse-cups it. Useful breakthrough but they need a few more to create some panic in the ranks",
+  "postText": "",
+  "shortText": "Stanlake to Connolly, OUT",
+  "homeScore": "0",
+  "awayScore": "93/3",
+  "scoreValue": 0,
+  "sequence": 201003,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 15,
+    "wickets": 2,
+    "overs": 2.3,
+    "conceded": 21
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 11
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 35,
+    "faced": 24,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/665053"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 1,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299477",
+    "runRate": 8.85,
+    "remainingBalls": 57,
+    "byes": 0,
+    "number": 2,
+    "balls": 63,
+    "noBalls": 0,
+    "requiredRunRate": 4,
+    "wickets": 3,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 131,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 3,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 38,
+    "remainingOvers": 9.3,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 93
+  },
+  "over": {
+    "ball": 3,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 11,
+    "runs": 11,
+    "wickets": 1,
+    "overs": 10.3,
+    "actual": 10.3,
+    "unique": 10.03
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1292751"
+      },
+      "isKeeper": false
+    },
+    "text": "CPL Connolly c Prestwidge b Stanlake 35 (40m 24b 4x4 1x6) SR: 145.83",
+    "minutes": 40,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797764248000
+}

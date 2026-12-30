@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545501/competitions/1545501/details/26030",
+  "id": "26030",
+  "uid": "s:200~e:1545501~c:1545501~d:55411051",
+  "clock": "00:00",
+  "date": "2026-12-18T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Marnus Labuschagne is in at number 5. Slip in place",
+  "text": "<strong>Absolute chaos out there!</strong> Length ball on the pads. Labuschagne tries to glance it away and tickles it off the bat just square of fine leg. The batters complete two, with Robinson flying through while Labuschagne struggles to keep up. Robinson calls for a third before Labuschagne has even finished the second, slipping too after completing the double, leaving both batters stranded at the striker's end before Labuschagne sends him back. Robinson sprints desperately for the bowler's end, but it's far too late! <strong>Hope collects the throw and tosses it to Rishad, who stays calm and breaks the stumps!</strong>",
+  "postText": "",
+  "shortText": "Rishad Hossain to Labuschagne, 2 runs, OUT",
+  "homeScore": "0",
+  "awayScore": "49/4",
+  "scoreValue": 2,
+  "sequence": 200603,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787987"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 8,
+    "wickets": 1,
+    "overs": 1.2,
+    "conceded": 15
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/379504"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 6
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787987"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 2,
+    "faced": 1,
+    "fours": 0,
+    "runs": 2,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 19,
+    "faced": 12,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299308",
+    "runRate": 7.73,
+    "remainingBalls": 82,
+    "byes": 0,
+    "number": 2,
+    "balls": 38,
+    "noBalls": 0,
+    "requiredRunRate": 7.97,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 158,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 4,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 109,
+    "remainingOvers": 13.4,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 49
+  },
+  "over": {
+    "ball": 3,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 7,
+    "runs": 8,
+    "wickets": 2,
+    "overs": 6.2,
+    "actual": 6.2,
+    "unique": 6.03
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": false,
+    "type": "run out",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "TB Robinson run out 19 (21m 12b 2x4 1x6) SR: 158.33",
+    "minutes": 21,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797504123000
+}

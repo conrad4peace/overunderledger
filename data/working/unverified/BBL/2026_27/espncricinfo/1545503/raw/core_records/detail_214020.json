@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545503/competitions/1545503/details/214020",
+  "id": "214020",
+  "uid": "s:200~e:1545503~c:1545503~d:55466694",
+  "clock": "00:00",
+  "date": "2026-12-20T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Joel Davies is in at number 7",
+  "text": "<strong>Cleaned him up and Lockie Ferguson is on a hat-trick!</strong> Pace off yorker ball on the leg stump channel. Davies shuffles across and tries to play the lap scoop, failed to pick up the knuckle ball and lands on the base of the leg stump",
+  "postText": "parvez: \"Two NZ champ pulling the game back for ST.\"",
+  "shortText": "Ferguson to JD Davies, OUT",
+  "homeScore": "0",
+  "awayScore": "132/6",
+  "scoreValue": 0,
+  "sequence": 201402,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 20,
+    "wickets": 2,
+    "overs": 2.8,
+    "conceded": 28
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 1,
+    "overs": 3.0,
+    "conceded": 26
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 0,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295846"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 29,
+    "faced": 17,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 2
+  },
+  "innings": {
+    "id": "299431",
+    "runRate": 9.2,
+    "remainingBalls": 16,
+    "byes": 0,
+    "number": 2,
+    "balls": 86,
+    "noBalls": 0,
+    "requiredRunRate": 14.25,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 102,
+    "target": 170,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 6,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 38,
+    "remainingOvers": 2.4,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 132
+  },
+  "over": {
+    "ball": 2,
+    "balls": 6,
+    "complete": false,
+    "limit": 17.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 15,
+    "runs": 10,
+    "wickets": 3,
+    "overs": 14.2,
+    "actual": 14.2,
+    "unique": 14.02
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "bowled",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "JD Davies  b Ferguson 0 (1m 1b 0x4 0x6) SR: 0",
+    "minutes": 1,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797679640000
+}

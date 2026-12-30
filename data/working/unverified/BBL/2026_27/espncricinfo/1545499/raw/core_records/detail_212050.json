@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545499/competitions/1545499/details/212050",
+  "id": "212050",
+  "uid": "s:200~e:1545499~c:1545499~d:55378598",
+  "clock": "00:00",
+  "date": "2026-12-16T18:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Change of bat for Labuschagne.",
+  "text": "he attempts a funky reverse scoop first ball with the new bat, but is hit on his toe outside off. But more importantly, he seems to have been run-out. Yup, he is. Kerr himself charges in and dives while throwing underarm, and catches Lab short at the striker's end. So the new bat doesn't even feel the ball. Lab didn't connect off what was an attempted yorker, and took for a run, only to be sent back. He dived to make it back into the crease, but in vain",
+  "postText": "",
+  "shortText": "Kerr to Labuschagne, OUT",
+  "homeScore": "0",
+  "awayScore": "123/4",
+  "scoreValue": 0,
+  "sequence": 201205,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787987"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 16,
+    "wickets": 1,
+    "overs": 2.4,
+    "conceded": 30
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1152986"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 1,
+    "overs": 3.0,
+    "conceded": 26
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787987"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 25,
+    "faced": 14,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1290929"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 42,
+    "faced": 28,
+    "fours": 3,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299202",
+    "runRate": 9.71,
+    "remainingBalls": 44,
+    "byes": 0,
+    "number": 2,
+    "balls": 76,
+    "noBalls": 0,
+    "requiredRunRate": 14.04,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 226,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 4,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 103,
+    "remainingOvers": 7.2,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 123
+  },
+  "over": {
+    "ball": 5,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 13,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 12.4,
+    "actual": 12.4,
+    "unique": 12.05
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": false,
+    "type": "run out",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787987"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "M Labuschagne run out 25 (25m 14b 1x4 2x6) SR: 178.57",
+    "minutes": 25,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797332857000
+}

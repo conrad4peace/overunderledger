@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545498/competitions/1545498/details/119060",
+  "id": "119060",
+  "uid": "s:200~e:1545498~c:1545498~d:55348040",
+  "clock": "00:00",
+  "date": "2026-12-13T15:20Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Tom Rogers in",
+  "text": "widish length ball outside off, slaps it to cover and sets off for a quick single",
+  "postText": "<b>4:54 pm</b> It's hot and sunny in Chepauk, and the Scorchers turned up the heat with the ball to scorch the Renegades. The Renegades endured a shaky start with the bat, losing both Brown and Lynn cheaply early in the innings. Fraser-McGurk soon followed, his lean run of form continuing in the BBL as he departed for a low score. That left the two overseas recruits, Bracewell and Bairstow, to take charge and steady the sinking ship with a partnership. Just after the drinks break, Agar broke through by bowling out Bairstow for 19. Bracewell pressed on, finding the ropes with crisp strokeplay to bring up his half-century off 31 balls. The Scorchers rotated their bowling attack right from the outset, a move that paid off with regular breakthroughs. Bracewell eventually fell for a well-made 63 off 39 deliveries, bowled by Morris after trying to get a bit too cheeky. Sutherland then injected some late momentum with a lively cameo, peppering the boundary, after getting a life on 30, departing in the final over for 40 off 27 balls. Manenti remained unbeaten on 15 at the close. The Scorchers used six bowlers in all, with Morris and Agar leading the way at two wickets apiece, while Richardson and Connolly chipped in with one each. The run chase follows right after the break.\n\nM.Mahad: \"the renegades already have 6 bowlers even without ben manenti. and Australia's international batter oliver peake is not in the 11. he should be in the 11 with sutherland at 7 and then the 4 bowlers so you have 6 bowlers and peake instead of manenti which will boost their batting without making that much of a negative impact on their bowling\"\n\nSrividya : \"Neither too big nor too small. A bowlable target /total. Perth would/ should be the happier team at the break.\"\n\nZubair Islam : \"Was difficult to imagine this kind of total after first few overs \"\n\n<strong>Perth Scorchers need 164 runs to win</strong>",
+  "shortText": "Richardson to Rogers, 1 run",
+  "homeScore": "163/6",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 101906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 33
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 24
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 15,
+    "faced": 12,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299037",
+    "runRate": 8.15,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 1,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 163
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 12,
+    "wickets": 1,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797074606000
+}

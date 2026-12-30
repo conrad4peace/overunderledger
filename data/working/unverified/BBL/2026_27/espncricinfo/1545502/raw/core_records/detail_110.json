@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545502/competitions/1545502/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545502~c:1545502~d:55433274",
+  "clock": "00:00",
+  "date": "2026-12-19T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<b>7:13 pm</b> Lovely weather here in Melbourne. There are still plenty of empty seats in the stands, though the crowd should fill in as the match progresses. The players are out in the middle now, with Matthew Short and Ben Stokes opening the innings for the Strikers - they'll be looking to replicate their stand from the previous game and build another solid start. Todd Murphy takes the new ball for the Melbourne Stars.\n\nGokz: \"The stars have assembled an insanely good squad this year\"\n\n<b><a href=\"/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495\">Snorting Nortje lets his 'snor' do the talking</a>, as six-for singes England, writes Firdose Moonda from Johannesburg.</b>\n\n<!--\nname: twitter\nurl: https://x.com/BBL/status/2133833818968854904\n-->\n\n<strong>Designated Batter:</strong> Mark Chapman\n<strong>Designated Fielder:</strong> Harry Nielsen\n\n<strong>Adelaide Strikers:</strong> Matthew Short (capt), Ben Stokes, Mackenzie Harvey, Liam Scott, Mark Chapman, Jason Sangha, Jerrssis Wadia, Lachlan Bangs, Henry Thornton, Haris Rauf, Lloyd Pope, Harry Nielsen (wk) \n\n<strong>Melbourne Stars:</strong> Paul Walter, Sam Harper (wk), Macalister Wright, Blake Macdonald, Hilton Cartwright, Glenn Maxwell, Matthew Spoors, Jamie Overton, Craig Overton, Peter Siddle (capt), Todd Murphy \n\n<strong>Melbourne Stars won the bat flip and elected to bowl first</strong>\n\n<b><a href=\"https://www.cricinfo.com/story/faf-du-plessis-on-dealing-with-sledging-in-cricket-1566952\">Wanna sledge me?</a> Bring it on. Read Faf du Plessis' column on how he was up for plenty of chatter that went around him.</b>\n\n<strong>6:37 pm</strong> There's a massive role coming up for the Big Show, Glenn Maxwell, as an injury-hit Stars squad takes the field in front of their home crowd. Explosive opener Finn Allen is yet to join the camp, still tied up with ILT20 duties ahead of the grand finale on December 20 for the Abu Dhabi Knight Riders. Having finished fourth last season before exiting in the <a href=\"https://www.cricinfo.com/series/big-bash-league-2025-26-1490534/hobart-hurricanes-vs-melbourne-stars-knockout-1493279/match-report\">Eliminator</a> against the Hobart Hurricanes, the Melbourne Stars will be eager to kick off the new campaign with a win. Standing in their way are the Adelaide Strikers, who stormed to 223 in their opener against the Sydney Thunder and clinched <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-adelaide-strikers-3rd-match-1545500/match-report\">an 18-run victory</a> - courtesy of some brilliant death bowling from Haris Rauf, who bagged a five-wicket haul. Can the Strikers make it two from two, or will the Stars announce their arrival this season with an opening victory? Let's find out.\n\n<strong>ICYMI -</strong> <a href=\"https://www.cricinfo.com/story/bbl-previews-ellis-david-key-for-hobart-hurricanes-melbourne-stars-lose-marcus-stoinis-1566693\">BBL previews: Ellis, David key for Hurricanes; Stars lose Stoinis</a>\n\n<strong>6:21 pm</strong> Good day, folks! Welcome to another exciting day of cricket action here on Cricinfo. It's Big Bash League time - Match 5 between the <strong>Melbourne Stars</strong> and the <strong>Adelaide Strikers</strong>, coming to you live from the Melbourne Cricket Ground. I'm Rashad Mahbub, and I'll be bringing you all the action from today's game. It's going to be a fun one, so hop on!",
+  "text": "back of a length ball on the stumps, rocks back and parries it down to long on for a single",
+  "postText": "",
+  "shortText": "Murphy to Short, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1193685"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1193685"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299353",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 4,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1193685"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797581753000
+}

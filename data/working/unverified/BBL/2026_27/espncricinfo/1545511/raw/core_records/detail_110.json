@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545511/competitions/1545511/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545511~c:1545511~d:55548270",
+  "clock": "00:00",
+  "date": "2026-12-28T19:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>Melbourne Renegades have won the bat flip and chose to field</strong>\n\n<strong>Teams</strong>\n\n<strong>Sydney Thunder:</strong> David Warner (c), Cameron Bancroft, Matthew Gilkes, Sam Billings (wk), Hugo Burdon, Aidan O'Connor, Chris Green, Daniel Sams, Tom Andrews, Lockie Ferguson, Trent Boult\n\n<strong>Melbourne Renegades:</strong> Josh Brown, Jake Fraser-McGurk, Harry Dixon, Jonny Bairstow (wk), Michael Bracewell, Will Sutherland (c), Ben Manenti, Tom Rogers, Matt Hennig, Callum Stow, Mustafizur Rahman, Harry Manenti (designated fielder)\n\n<b>Something has been brewing at Cricinfo. We have been building a new home for all our top-line long-form content… you would have noticed some new columnists, new shows and new features in recent days. They are all coming together under Cricinfo Pavilion. If you have been part of the beta testing, you would have seen the pages already, and the full experience is coming soon.</b>\n\nCreb: \"Might be one of the last chances Brown has to resurge himself! Hopefully he gets going tonight...\"\n\nSalman: \"(Kavia vs Fawad) vs Sydney Thunders is going to be an interesting match\"\n\nYoel: \"Really hoping Josh Brown manages to score some runs today....\"\n\nHello and welcome to what promises to be a fascinating contest as the Sydney Thunder take on the Melbourne Renegades at the picturesque Sydney Showground Stadium. <strong>Toss and team news coming up shortly</strong>\n\nThunder are back home and they've got a problem to contend with first up tonight. How do you stop the juggernaut of Jake Fraser-McGurk that keeps rolling on and creating havoc for the bowlers? Sixers had no answer on Tuesday as the swashbuckling opener thwacked 136 off just 50 balls, bringing up the fastest hundred in BBL history along the way. Hurricanes did outfox him early on Christmas Eve, but not before he'd clattered 35 off 11 balls.\n\nNo surprise then that Renegades have won both those games and will be eyeing a third on the trot. Captain Will Sutherland has chipped in with bat and ball, while tearaway quick Matt Hennig jolted Hurricanes with three wickets. They've also got the seasoned Chris Lynn back in the mix, so there's no shortage of firepower.\n\nThunder, on the other hand, are searching for some fluency. It's one win from three so far, and they'll want to forget that batting display in Adelaide. Half their side was blown away for 25 before Daniel Sams, with a rearguard fifty, and Chris Green took them to 133, which was never going to be enough. Skipper David Warner bagged a duck that night and will be itching to make amends. The pace duo of Trent Boult and Lockie Ferguson will have a big say too, especially with Fraser-McGurk in this sort of beast mood.\n\nHistory is on their side, though. Renegades have beaten them only once in the last eight BBL meetings, and Thunder fans will have fond memories of the most recent one. It was right here in January, when Green thumped an unbeaten 34 off 13 balls to seal a rain-marred chase with four balls to spare. This one has all the makings of a cracker so get those pending chores out of the way and sink into your sofas. We're not far away from the first ball!\n\n<b>Six letters. One name. Give <a href=\"/game/wordplay\">WORDPLAY</a> a crack.</b>",
+  "text": "Around the wicket, back of a length on off-stump, holds its line, makes room and pounces on the shorter loosener, punches it through the gap at cover and gets off the mark with a four!",
+  "postText": "",
+  "shortText": "BAD Manenti to Gilkes, FOUR",
+  "homeScore": "4/0",
+  "awayScore": "0",
+  "scoreValue": 4,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 4
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 4,
+    "faced": 1,
+    "fours": 1,
+    "runs": 4,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299763",
+    "runRate": 24,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 4
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798359392000
+}

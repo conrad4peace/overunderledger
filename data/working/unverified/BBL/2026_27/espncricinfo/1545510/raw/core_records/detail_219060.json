@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545510/competitions/1545510/details/219060",
+  "id": "219060",
+  "uid": "s:200~e:1545510~c:1545510~d:55534243",
+  "clock": "00:00",
+  "date": "2026-12-27T18:15Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "WIde and full slower ball. Morris got outside off and one knee, slashed aiming straight. Misses",
+  "postText": "A historic win in a packed stadium. Took a minute but time to rejoice for the Stars fans. Long day in Aussie cricket overall, BBL did the heavy lifting after weather shortened the Boxing Day Test to a third. Hopefully more to see tomorrow, see you then.\n\n<strong>Peter Siddle, Stars captain and POTM</strong>: Good effort, good start with bat. That set it up. Good score despite not finishing well. Joy of bowling second is you saw what happened first. Most part, I banged a length. We could take wickets continuously. We all know how good Allen is. Two more games on the road before going home, looking forward to it.\n\nStat from Shiva: Stars' streak of eight losses in a row is the joint-second most in BBL. Renegades lost eight against Scorchers from 2011 to 18 and Stars lost nine against Sixers between 2020 and 23\n\n<strong>9:52pm:</strong> Stars end their drought against Scorchers, <a href=\"https://stats.cricinfo.com/ci/engine/stats/index.html?class=6;filter=advanced;opposition=4846;orderby=start;team=4848;template=results;type=team;view=results\">first win since 2020</a>. The hosts started well, Marsh took his time but got in. Connolly stitched a decent stand with him. But the Surge, taken after just 10 overs, scorched Scorchers. Marsh fell first, the Overtons sizzled with ball and in field. Siddle was excellent with his lengths and pace. Stars used the bigger boundaries and variations to take wickets in clusters, and there was no coming back after that.",
+  "shortText": "C Overton to Morris, no run",
+  "homeScore": "0",
+  "awayScore": "148/8",
+  "scoreValue": 0,
+  "sequence": 201906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 0,
+    "overs": 4.0,
+    "conceded": 34
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 46
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 11,
+    "faced": 6,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 27,
+    "faced": 22,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299692",
+    "runRate": 7.4,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 8,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 180,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 32,
+    "remainingOvers": 0.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 148
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 13,
+    "wickets": 0,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1125317"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798293124000
+}

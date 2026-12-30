@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545509/competitions/1545509/details/119080",
+  "id": "119080",
+  "uid": "s:200~e:1545509~c:1545509~d:55532579",
+  "clock": "00:00",
+  "date": "2026-12-27T18:05Z",
+  "playType": {
+    "id": "7",
+    "description": "bye"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "yorker ball angling in on the fourth stump line, swing and a miss, sets off for a quick single. Nice finish by the Sixers in the end with the bat.",
+  "postText": "<strong>7:40 pm</strong> It was an excellent start from the Heat, with Sandhu bowling a wicket-maiden in the opening over to dismiss Davies. Seifert and Philippe then rebuilt with a 60-run partnership before Philippe fell for 28. Timing the ball proved tricky on this surface, and Seifert eventually departed for 38 while trying to break free as the boundaries dried up. Joel Davies was sent up the order to target the short side, managing two sixes before chipping one straight to short third. Shaw kept fighting, but Johnson effectively undid his good work with a superb over, bowling a maiden over and dismissing Shaw for 36. Those two wicket-maidens from Sandhu and Johnson firmly put the Heat in the driving seat. A late cameo with a few sixes from Dwarshuis, who finished unbeaten on 22, dragged the Sixers past 165. They've scrambled to a fighting total on a pitch where batters visibly struggled. Can they defend it in front of their home crowd? Let's find out after the break.\n\nJose Down Under: \"Brisbane's batting doesn't inspire much confidence, so it won't be straightforward. The Sixers are still in it if they can pick up 2-3 wickets in the powerplay.\"\n\nJames from HK: \"Lachlan Shaw has been a momentum killer for both Australia and the Sixers this summer. That maiden in the 16th over was unacceptable \"\n\n<b>A bit of the IPL, a bit of Dambulla... find the connections in today's <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Spot the six-letter cricketer in our <a href=\"/game/wordplay\">WORDPLAY</a> - get it fast.</b>\n\n<b>Cricket old and cricket new - find out if you <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<strong>Brisbane Heat need 170 runs to win</strong>",
+  "shortText": "Curran to Dwarshuis, 1 bye",
+  "homeScore": "169/7",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 101908,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 37
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1123718"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 1,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 26
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 22,
+    "faced": 10,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 3,
+    "faced": 4,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299687",
+    "runRate": 8.45,
+    "remainingBalls": 0,
+    "byes": 1,
+    "number": 1,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 7,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 169
+  },
+  "over": {
+    "ball": 8,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 1,
+    "number": 20,
+    "runs": 19,
+    "wickets": 0,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.08
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798274478000
+}

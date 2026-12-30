@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545498/competitions/1545498/details/217030",
+  "id": "217030",
+  "uid": "s:200~e:1545498~c:1545498~d:55348380",
+  "clock": "00:00",
+  "date": "2026-12-13T15:20Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "2 runs needed now. Around the wicket",
+  "text": "The defending champions kick off their title defense with a calm and composed victory, holding their nerve through a tense, hard-fought chase. Fireworks light up the sky as the stadium floodlights dim, with handshakes all around between both sets of players. Loud music fills the arena, and the crowd is soaking up every second of the electric vibe! Bouncer from around the wicket and the batter tries to swivel and pull it, only to miscue the shot high toward deep cover. Two fielders converge, with Doggett calling for it, but he can't quite get underneath. Diving while running back, he gets a few fingertips to it with a valiant one-handed effort, only for the ball to pop out. The batters comfortably complete a couple in the meantime.",
+  "postText": "What a terrific crowd and an electric atmosphere - the fans loved every bit of the action here in Chepauk! From tomorrow on, the Big Bash League heads back home to Australia. That's a wrap from us for the BBL 2026/27 season opener; see you all soon!\n\n<strong>Player of the Match, Ashton Turner:</strong> \"<strong>[Did the chase feel easy?]</strong> No, it never feels easy. You know, it's a tough competition - there's a lot of good cricketers floating around. I mean, the score probably reflected that it was a little bit trickier for the batters. But to be honest, I think both batting units will probably reflect and identify ways that they could have gone about it a little bit differently. You know, we know that grounds in India are generally high-scoring games. I think both teams probably felt like they could have gone about the first 10 overs of their innings better, and we were definitely in that boat. \n\n<strong>[How many times do you think momentum shifted in this match?]</strong> Yeah, a few times, but again, I think deep down I knew in our bowling innings that it was a good wicket, and I felt like we had the total under control. When we were four for 20, I felt less in control, you know - felt like one good partnership, and we'd get pretty close.\n\n<strong>[Bowling unit]</strong> I mean, we've got an amazing bowling group. I think the evolution of our group has been to win games away from Perth, where we're pretty comfortable. We play the conditions of the stadium there really well, and that's mainly led by our fast bowling unit. But now to have a few spin-bowling, slower-bowling options when we travel overseas or interstate, you know, I think that we've got a well-rounded bowling attack now.\n\n<strong>[Confidence for the rest of the season]</strong> We came into the game with a lot of confidence. You know, we've had the best part of 15 years of success, so there's a lot of players in our current change room who have been a big part of that. And we take confidence out of the history of this club. It's a great opportunity to showcase the Perth Scorchers to a new audience, and we feel privileged to have been part of the game tonight.\n\n<strong>[How has this whole experience been?]</strong> There's been a collective buy-in from everyone. You know, it's not easy to pick up a competition and transport it overseas. Everyone at Cricket Australia has done some heavy lifting to make this work. We know that all of our friends here in India have gone above and beyond to make this game happen, and then both clubs have had to prepare for additional travel, additional time away from home, and foreign conditions. Hats off to everyone who's made this happen, and I think that we can be really proud of the product and the entertainment that we provided tonight.\"\n\n<strong>6:35 pm</strong> What a rollercoaster of a contest here in Chepauk, packed with ebbs and flows as momentum swung rapidly back and forth! The Renegades made a fiery start with the ball, removing both openers inside the first two overs. Marsh looked in fine touch during a brief stay, stroking a few crisp boundaries before edging to the slip fielder. Wickets continued to tumble as the Scorchers struggled to counter Melbourne's early burst, slumping to four down inside the opening four overs. That brought together two seasoned campaigners in Hardie and Turner, who steadied the ship with smart, calculated cricket. Hardie injected momentum by striking three consecutive boundaries against Bracewell, before Turner put up the pressure further with back to back sixes off Hennig in the very next over. The pair kept attacking the seamers while refusing to let the spinners settle into any rhythm. Hennig finally broke their 76-run stand when Hardie was caught at long on for 33. Turner surged to a blistering half-century off just 22 deliveries, while BBL debutant Malajczuk eased the mounting tension with a few timely boundaries of his own. Skipper Turner stayed unbeaten on 63 off 35 balls alongside Malajczuk, who held his nerve for a vital 31 off 23, to guide Perth safely over the line. Doggett and Rogers picked up two wickets apiece for Melbourne, with Hennig and Stow claiming one each. Ultimately, sloppy fielding and loose bowling in the middle overs let the Renegades down, preventing them from capitalizing on the early stranglehold they had carved out with the ball.\n\nAditya: \"Followed hundreds of matches on Cricinfo, first time I've been in the stadium for one!\"\n\nPK: \"Re attendance, does 24K justify the effort? Does it constitute a showpiece to open the tournament? Maybe not.\"\n\n<b>Eight cricketers, eight venues - but how do they connect? Play <b><a href=\"/game/match-up\">Matchup</a></b> to figure out.</b>\n\n<b>Today's <b><a href=\"/game/wordplay\">Word Play</a></b> is about an opening batter. Tell us how quickly you guessed it.</b>\n\n<b><b>How well do you </b><a href=\"/game/know-your-cricket\">Know Your Cricket</a></b>? Check it with today's quiz, which is all about Yuvraj Singh.</b></b>\n\nHari : \"@Sandy For a BBL opener, that's something huge and that too on a Saturday noon.\"\n\n<strong>Perth Scorchers won by 4 wickets</strong>",
+  "shortText": "Rogers to Malajczuk, 2 runs",
+  "homeScore": "0",
+  "awayScore": "164/6",
+  "scoreValue": 2,
+  "sequence": 201703,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 21,
+    "wickets": 2,
+    "overs": 3.3,
+    "conceded": 26
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/931603"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 32
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 31,
+    "faced": 21,
+    "fours": 3,
+    "runs": 2,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 63,
+    "faced": 35,
+    "fours": 5,
+    "runs": 0,
+    "sixes": 4
+  },
+  "innings": {
+    "id": "299038",
+    "runRate": 9.37,
+    "remainingBalls": 15,
+    "byes": 0,
+    "number": 2,
+    "balls": 105,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 164,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 2.3,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 164
+  },
+  "over": {
+    "ball": 3,
+    "balls": 3,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 18,
+    "runs": 7,
+    "wickets": 0,
+    "overs": 17.3,
+    "actual": 17.3,
+    "unique": 17.03
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797080574000
+}

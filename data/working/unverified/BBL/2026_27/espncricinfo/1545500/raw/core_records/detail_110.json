@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545500/competitions/1545500/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545500~c:1545500~d:55383184",
+  "clock": "00:00",
+  "date": "2026-12-17T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<b>Away from all the on-field action, we also have the IPL auction on today. Get the latest updates and analysis on <a href=\"/auction/ipl-2027-auction-1565567/live-updates\">our live blog</a>.</b>\n\n<strong>Sydney Thunder have won the toss and elected to bowl</strong>\n\n<strong><u>Teams</u></strong>\n\n<strong>Sydney Thunder:</strong> David Warner (c), Sam Konstas, Cameron Bancroft, Matthew Gilkes, Sam Billings (wk), Nic Maddinson, Chris Green, Daniel Sams, Trent Boult, Lockie Ferguson, Tanveer Sangha, Hugo Burdon (designated fielder)\n\n<strong>Adelaide Strikers:</strong> Matt Short (c), Ben Stokes, Mackenzie Harvey, Liam Scott, Mark Chapman, Jason Sangha, Jerrssis Wadia, Lachlan Bangs, Henry Thornton, Haris Rauf, Lloyd Pope, Harry Nielsen (wk & designated fielder)\n\nHello and welcome to the coverage of the third match of the BBL between Sydney Thunder and Adelaide Strikers. I'm Rvel Zahid, and I'll be your eyes and ears for this game. Toss and team sheets are coming up shortly!\n\nBig Bash comes to the capital, and for the Thunder and the Strikers, this is the first game of the summer, and they would want to start off with a W on the board. Sydney arrive with plenty to prove after finishing bottom of the barrel last season, with two wins from ten, and with a new head coach in Andrew Flintoff, who has built his attack around two Kiwis. Lockie Ferguson missed the whole of last year owing to injury, while Trent Boult is set to pull on the lime green for the first time. David Warner is back and will be wearing the captaincy armband after scoring 433 runs last summer, the second most in the league, and will again be asked to lead the batting.\n\nAdelaide, who finished sixth in the last edition, bring a much-star-studded top order. Ben Stokes is expected to open alongside skipper Matt Short, Mark Chapman adds a left-hander, flamboyant option in the middle, and Haris Rauf will be cranking up the pace. The record leans their way too: the Strikers lead the head-to-head 13 to 10 and have won four of the last five, although the Thunder's last win came right here in Canberra, in a thriller that went to the wire in the final over.\n\nSo, do Boult and Ferguson give Sydney the start they want, or do Stokes and Short settle it early?",
+  "text": "Over the wicket, tossed up on a length around middle, worked square up midwicket",
+  "postText": "",
+  "shortText": "Green to Short, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299262",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 2,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/787073"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797408981000
+}

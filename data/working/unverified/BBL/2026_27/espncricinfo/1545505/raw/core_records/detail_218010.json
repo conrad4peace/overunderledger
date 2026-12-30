@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545505/competitions/1545505/details/218010",
+  "id": "218010",
+  "uid": "s:200~e:1545505~c:1545505~d:55512392",
+  "clock": "00:00",
+  "date": "2026-12-22T19:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Right. That previous over may just have killed the contest. BH need two more to get their second win of the season. Walter to bowl",
+  "text": "<strong>that will be that!</strong> Back of a length but sneaking far too much down leg. McSweeney uses the pace and the angle, and tickles it past short fine leg. Chase iced without many hiccups, and the Heat register their second win in three games!",
+  "postText": "<strong>10:28pm</strong> That will be all from us for this contest. We will be back with more cricketing action very soon but in the meantime, do tuck into these amazing games we have put together. (Trust me, you will not be disappointed). Anyway, from all of us here at Cricinfo, it is goodbye. Stay safe, take care and don't forget to try out the games below!\n\n<b>Jasu, Reid, Sodhi, Bollinger... find the connections in <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Find the six-letter cricketer in today's <a href=\"/game/wordplay\">WORDPLAY</a>.</b>\n\n<b>A bit of the old, a bit of the new, a bit of Asa Tribe... play <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<b>Callum Vidler, Player of the Match:</b> Pretty grateful to get the win. A bit lucky (to get a couple of wickets). (On bowling from different ends and if his speed suffered) I am a bit sore. Had a tight schedule to start. Nice to have a bit of rest (before Boxing Day). Was just trying to bowl fast, so not sure what is happening (smiles). (On the chase) I was a bit nervous, but McSweeney and Bryant, they got it done.\n\n<strong>10:22pm</strong> A fairly comfortable chase in the end. Weibgen got off to a flier in the powerplay and brought up his maiden BBL fifty. The rest, though, did not find it as easy, meaning the onus fell on McSweeney to shepherd the chase. He did not click into overdrive but he kept things ticking, which then allowed Bryant to pop up with a crucial cameo. The Stars tried their best, with Siddle rolling back the years (through his first three overs, at least). But they just did not have enough on the board and that ultimately told.",
+  "shortText": "Walter to McSweeney, FOUR",
+  "homeScore": "0",
+  "awayScore": "152/5",
+  "scoreValue": 4,
+  "sequence": 201801,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124290"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/909225"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/909225"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 13,
+    "wickets": 0,
+    "overs": 2.1,
+    "conceded": 22
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/7898"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 33
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124290"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 38,
+    "faced": 37,
+    "fours": 2,
+    "runs": 4,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088608"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 30,
+    "faced": 22,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299555",
+    "runRate": 8.36,
+    "remainingBalls": 11,
+    "byes": 0,
+    "number": 2,
+    "balls": 109,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 150,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 1.5,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 152
+  },
+  "over": {
+    "ball": 1,
+    "balls": 1,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 19,
+    "runs": 4,
+    "wickets": 0,
+    "overs": 18.1,
+    "actual": 18.1,
+    "unique": 18.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/909225"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1124290"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797852095000
+}

@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545503/competitions/1545503/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545503~c:1545503~d:55454660",
+  "clock": "00:00",
+  "date": "2026-12-20T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>7:13 pm</strong> Righto, folks - we're ready for a prompt start. Floodlights are on. The Sydney Sixers remain unchanged from their last game, while the Sydney Thunder have made two changes, bringing in James Bazley and Tom Andrews to replace Nic Maddinson and Tanveer Sangha. It's Ben Dwarshuis against Sam Konstas. Slip in place. \n\n<strong>Designated Batter:</strong> Tim Seifert\n<strong>Designated Fielder:</strong> Jake Scott\n\n<strong>Sydney Sixers:</strong> Tim Seifert, Ollie Davies, Josh Philippe, Lachlan Shaw, Jack Edwards (capt), Jordan Silk, Joel Davies, Ben Dwarshuis, Hayden Kerr, Sean Abbott, Jafer Chohan, Jake Scott\n\n<strong>Designated Batter:</strong> Sam Konstas\n<strong>Designated Fielder:</strong> Hugo Burdon\n\n<strong>Sydney Thunder:</strong> David Warner (capt), Sam Konstas, Cameron Bancroft, Matt Gilkes, Sam Billings (wk), James Bazley, Chris Green, Daniel Sams, Tom Andrews, Trent Boult, Lockie Ferguson, Hugo Burdon\n\n<strong>Sydney Sixers won the bat flip and elected to bowl first</strong>\n\n<strong>6:37 pm</strong> The two sides experienced contrasting starts to the tournament. The Thunder <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-adelaide-strikers-3rd-match-1545500/match-report\">fell short</a> while chasing down the Adelaide Strikers' target of 224. Warner and Bancroft were the only bright spots with the bat that day, with the rest of the lineup still waiting to bring their A-game. As for the Sixers, they kicked things off with a bang, piling on 225 before bowling the Brisbane Heat out for just 169. It was a <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-sydney-sixers-2nd-match-1545499/match-report\">complete all-round team performance</a>, and they'll be eager to carry that momentum into today. History is also on their side, with the Sixers winning three of the last five head-to-head meetings, losing just once, while the other ended in a washout. Keep in mind it's cloudy and overcast out there for now.\n\n<strong>Not a good sight for the Hobart Hurricanes fans:</strong> <a href=\"https://www.cricinfo.com/story/mitchell-owen-and-riley-meredith-likely-to-miss-the-rest-of-the-bbl-through-injury-1567632\">Owen and Meredith likely to miss rest of the BBL through injury</a>\n\n<!--\nname: twitter\nurl: https://x.com/ThunderBBL/status/2134042435584225691?a=jrtU5uajb0UV9FmFjgk&s=20\n-->\n\n<strong>6:26 pm</strong> Hello, hello, hello! It's Big Bash time, folks, and there's no better way to light up your Saturday than by tuning in right here on Cricinfo for the Sydney Smash! It's the <strong>Sydney Thunder</strong> up against the <strong>Sydney Sixers</strong>, coming to you live from the Sydney Showground Stadium. Plenty of action coming up - it's going to be a fun one, so stick with us!",
+  "text": "yorker ball nips back in sharply on the stumps, plays off the front foot and connects the toe-end of the bat, trickles away to deep square leg",
+  "postText": "",
+  "shortText": "Dwarshuis to Konstas, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1393951"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1393951"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299430",
+    "runRate": 6,
+    "remainingBalls": 101,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 102,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 16.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 17.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 4,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1393951"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797668141000
+}

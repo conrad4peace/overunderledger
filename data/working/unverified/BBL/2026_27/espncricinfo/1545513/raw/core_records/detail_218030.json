@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545513/competitions/1545513/details/218030",
+  "id": "218030",
+  "uid": "s:200~e:1545513~c:1545513~d:55579707",
+  "clock": "00:00",
+  "date": "2026-12-30T19:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "That sounded good but he hasn't hit it far enough! Hits the deck hard and keeps it on a suffocating line outside off, he knocked it down and didn't get enough power and timing on it, taken at long-on and that's all she wrote",
+  "postText": "<strong>Matthew Spoors, Player of the Match: </strong> I think you take a lot of satisfaction from being able to do both. Obviously, you don't get too many opportunities to do both and do them well. It's never going to come off all the time, but it's satisfying to be able to contribute in both departments. Yeah, he's (Nikhil) a very good player of spin, so I think I was quite fortunate. Yeah, it's obviously really nice. It hasn't necessarily been an easy path. Like you said, I was at the Scorchers and then moved to Melbourne. That move had its challenges, but obviously, it's really satisfying to be part of the Stars. They're a great group of guys with a great coaching staff, so I'm very fortunate. I think so. All the guys are in a really good space, and we're gelling really well as a team. It's been easy to win on away trips. Hopefully, we've got one more in Adelaide before heading back to Melbourne, so hopefully we can keep the ball rolling\n\nSo 204 proved a mountain too big to climb for Hobart as they folded for 142, having a tough time dealing with Spoors' canny spin and the pace of Hatcher and the Overtons. However, Spoors' spell was the defining one that changed the complexion of the game. He was so accurate with his googlies and seldom gave anything away. Definitely a bright prospect and a player who seems set to serve Australia at some point in the future. Those half-centuries by Rogers and Wright paved the way for a competitive total, and the bowlers then held up their end of the bargain. Hurricanes were scruffy with the ball, and the pitch demanded greater accuracy, which was lacking. With the bat, once Hope departed, there wasn't much to speak of, as he often sets the tone. However, Prestwidge kept tonking the ball to all parts in his fighting 68, and Webster hung around for 21 balls for his 31. Beyond that, nobody could even get into double figures, so there's a lot to ponder for the Hurricanes before their next game. We thank you for your company, and for now, it's goodbye and goodnight! Happy New Year!\n\nGokz: \"So for bowled, run out or stumping, you gotta uproot the stumps?\" You don't need to uproot a stump when the bails are removed due to wind. As long as the umpires are satisfied that the stumps were fairly struck, the wicket is considered broken",
+  "shortText": "C Overton to Ellis, OUT",
+  "homeScore": "0",
+  "awayScore": "142/10",
+  "scoreValue": 0,
+  "sequence": 201803,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 20,
+    "wickets": 2,
+    "overs": 3.2,
+    "conceded": 32
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 2,
+    "overs": 3.0,
+    "conceded": 17
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 9,
+    "faced": 9,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "totalRuns": 4,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299843",
+    "runRate": 7.74,
+    "remainingBalls": 10,
+    "byes": 0,
+    "number": 2,
+    "balls": 110,
+    "noBalls": 0,
+    "requiredRunRate": 37.8,
+    "wickets": 10,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 205,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 10,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 63,
+    "remainingOvers": 1.4,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 142
+  },
+  "over": {
+    "ball": 3,
+    "balls": 2,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 19,
+    "runs": 2,
+    "wickets": 1,
+    "overs": 18.2,
+    "actual": 18.2,
+    "unique": 18.03
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/464626"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/510530"
+      },
+      "isKeeper": false
+    },
+    "text": "NT Ellis c J Overton b C Overton 9 (20m 9b 2x4 0x6) SR: 100",
+    "minutes": 20,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798544028000
+}

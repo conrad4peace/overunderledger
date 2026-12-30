@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545513/competitions/1545513/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545513~c:1545513~d:55573196",
+  "clock": "00:00",
+  "date": "2026-12-30T19:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Let's play!\n\n<strong>Hobart Hurricanes have won the toss and decided to bowl first</strong>\n\n<strong>Teams</strong>\n\n<strong>Melbourne Stars:</strong> Thomas Fraser Rogers, Finn Allen, Macalister Wright, Hilton Cartwright, Glenn Maxwell, Blake Macdonald, Matthew Spoors, Jamie Overton, Craig Overton, Liam Hatcher, Peter Siddle (c), Liam Blackford (wk and designated fielder)\n\n<strong>Hobart Hurricanes:</strong> Shai Hope (wk), Ben McDermott, Beau Webster, Tim David, Nikhil Chaudhary, Nick Hobson, Will Prestwidge, Nathan Ellis (c), Rishad Hossain, Adam Zampa, Billy Stanlake\n\nCreb: \"Quite evident that the Hurricanes are trying to recreate Owen with Prestwidge. It has not worked so far so its something to look at this match!\"\n\nHello and welcome to Cricinfo's coverage of the Big Bash League clash between Hobart Hurricanes and Melbourne Stars at Bellerive Oval in Hobart. I am Rvel Zahid, and I'll be bringing you all the action from what promises to be an exciting contest. So grab your dinner, settle in and enjoy some evening cricketing fiesta!\n\n<b>Something has been brewing at Cricinfo. We have been building a new home for all our top-of-the-line long-form content… you would have noticed some new columnists, new shows and new features in recent days. They are all coming together under Cricinfo Pavilion. If you have been part of the beta testing, you would have seen the pages already, and the full experience is coming soon.</b>\n\nHobart Hurricanes are back on home territory and they're desperate to get their campaign up and running. It's three defeats on the trot for them and they're languishing at the bottom of the barrel. The batting has been the biggest letdown, as they are yet to cross the 160-run mark this season. Shai Hope has waged a lone battle with 136 runs and he'll need some support from the power-hitters Tim David and Beau Webster.\n\nThere's a timely boost for them, though, as captain Nathan Ellis has recovered from a side strain and is all set for his first outing of the season. Thus, he'll add plenty of firepower to the attack and look to make an impact, especially at the death, while the spin duo of Adam Zampa and Rishad Hossain will look to put the squeeze on in the middle overs with their clever spinning methods and look to make batters play miscued shots.\n\nOn the other hand, Stars will be brimming with confidence after getting the better of Scorchers in Perth. The flamboyant Finn Allen made 42 against his former side, while ageing warrior Peter Siddle, who is still going strong at 42, returned miserly figures of 2 for 13. They'll be without Sam Harper, who is nursing a quad injury, and young Liam Blackford comes into the squad.\n\nGlenn Maxwell will be the prized wicket for Hurricanes. He relishes playing against them, having accumulated 306 runs in his last five innings at a strike rate of 225, with just one dismissal. Stars will also have a score to settle, as it was right here in January that Hurricanes knocked them out by three runs in a rain-marred Knockout\n\n<b>Nicknames, 16 of them, for you to connect - play <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Six letters - who could it be? Give <a href=\"/game/wordplay\">WORDPLAY</a> a crack.</b>",
+  "text": "Over the wicket, bit short around middle, worked off the pads to midwicket off the backfoot",
+  "postText": "",
+  "shortText": "Chaudhary to Rogers, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1137283"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1079380"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1079380"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1137283"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/959759"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299842",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 11,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1079380"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1137283"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798532151000
+}

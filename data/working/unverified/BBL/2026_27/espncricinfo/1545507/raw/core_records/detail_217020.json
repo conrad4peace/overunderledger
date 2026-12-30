@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545507/competitions/1545507/details/217020",
+  "id": "217020",
+  "uid": "s:200~e:1545507~c:1545507~d:55516408",
+  "clock": "00:00",
+  "date": "2026-12-24T18:45Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>Two in two for Sams! </strong> Bowls a cunning fuller-one that jags back and tenderises his pads, given lbw and he is walking to the hut, bit of a wobble, flummoxes by the late shape",
+  "postText": "<b>Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT. <a href=\"/story/shreyas-iyer-to-lead-india-in-zimbabwe-odis-selectors-resist-temptation-to-include-vaibhav-sooryavanshi-1568097\">Shashank Kishore reports</a>.</b>",
+  "shortText": "Sams to Wadia, OUT",
+  "homeScore": "0",
+  "awayScore": "131/6",
+  "scoreValue": 0,
+  "sequence": 201702,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 14,
+    "wickets": 2,
+    "overs": 2.2,
+    "conceded": 20
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 1,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 22
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 0,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/959827"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 6,
+    "faced": 4,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299598",
+    "runRate": 7.55,
+    "remainingBalls": 16,
+    "byes": 0,
+    "number": 2,
+    "balls": 104,
+    "noBalls": 0,
+    "requiredRunRate": 1.12,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 134,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 6,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 3,
+    "remainingOvers": 2.4,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 131
+  },
+  "over": {
+    "ball": 2,
+    "balls": 4,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 18,
+    "runs": 4,
+    "wickets": 2,
+    "overs": 17.2,
+    "actual": 17.2,
+    "unique": 17.02
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "leg before wicket",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "J Wadia lbw b Sams 0 (1m 1b 0x4 0x6) SR: 0",
+    "minutes": 1,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798025044000
+}

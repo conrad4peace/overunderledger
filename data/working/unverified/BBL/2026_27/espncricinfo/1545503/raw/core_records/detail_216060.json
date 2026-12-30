@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545503/competitions/1545503/details/216060",
+  "id": "216060",
+  "uid": "s:200~e:1545503~c:1545503~d:55466772",
+  "clock": "00:00",
+  "date": "2026-12-20T19:15Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Six needed from Shaw. Another yorker loading?",
+  "text": "<strong>It's not called a wide, and Shaw can't believe it!</strong> Bazley is pumped, leaping into the air in celebration, while a devastated Shaw looks up at the sky. Pitched up wide outside off, angling away and landing beyond the off-side tramline. Shaw shuffled across to try and launch it over the on-side, only to miss completely. <strong>What a finish to Saturday's Sydney Smash!</strong>",
+  "postText": "That's a wrap from the Sydney Smash here in Sydney. Thanks so much for tuning in. Be sure to join us again tomorrow for more Big Bash League action. Until then, take care and go well!\n\n the Match, Lockie Ferguson:</strong> \"<strong>[Sydney Smash means so much to all the players]</strong> Yeah, no, it's cliché to say, but look, I think from all departments, the boys played really well today. Again, I think it was a great game of T20 cricket.\n\n<strong>[How do you maintain and stay level-headed in the Surge over?]</strong> You're not always, but no, enjoy those moments. You know, the Surge is definitely something new I'm not quite used to, but just trying to execute as much as I could. It's what we try to work on. The plans were clear and nice that it came off tonight. Really happy for the boys.\n\n<strong>[Next game against Strikers]</strong> Look, we've got a couple of days off, which is nice. So we'll enjoy the sights of Sydney, and then look forward to getting on the plane to Adelaide. Obviously the Test is on there, so we'll keep an eye on how the wicket's playing. Hopefully we're not on the same one, but looking forward to getting to Adelaide.\"\n\n<strong>10:44 pm</strong> Momentum swung back and forth all evening in Sydney, but the Thunder finally managed to snap the Sixers' hold over them! Boult struck early to remove Ollie Davies in the opening over, then Seifert and Philippe got the scoreboard ticking. Seifert took a painful blow to his right index finger off Ferguson and struggled through the rest of his stay, yet still managed to strike the ball cleanly all around the park. Philippe, meanwhile, enjoyed two huge lifelines, dropped by Warner off one delivery, then spared a stumping chance by Billings on the very next ball. Bazley eventually broke through, removing Seifert for 32 off 20 thanks to a brilliant catch from Warner at short cover. Green was brought into the attack and was immediately launched for six off the first ball by Philippe, only to hit back and have him caught at deep square leg for 42. Shaw kept the Sixers in the hunt by rotating the strike smartly and finding the fence. Skipper Edwards burst into the contest by hammering Sams for two fours and a six in three straight balls. Boult wrestled control back with an extraordinary 14th over, conceding just four runs, then Lockie Ferguson turned the match completely on its head with three wickets during the lone Power Surge over. The Black Caps pace duo dragged the Thunder right back into it. With 18 needed off the final over, Bazley held his nerve despite a wet ball that was tough to grip to see his side home. Shaw remained unbeaten on 47 runs off 26 balls, a task too big for him in the end without necessary support from the other end. Ferguson finished with three wickets, while Boult, Andrews, Bazley, and Green took one apiece as the Thunder opened their account on the points table.\n\nBaz: \"Not a single run in extras. Really won the game there\"\n\nHimanshu: \"Well done, Bazley! What a game this was.\"\n\nFin: \"utter disgusting decision, how is that not a wide?\"\n\n<b>Sixteen big stars, four connections. Find them fast in today's <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Who's the six-letter cricketer in today's <a href=\"/game/wordplay\">WORDPLAY</a>?</b>\n\n<b>Birthday boy Ricky Ponting, Sachin Tendulkar and the perfect IPL auction feature in today's <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<strong>Sydney Thunder won by 5 runs (DLS method)</strong>",
+  "shortText": "Bazley to Shaw, no run",
+  "homeScore": "0",
+  "awayScore": "163/7",
+  "scoreValue": 0,
+  "sequence": 201606,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295846"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/709675"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/709675"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 19
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 35
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295846"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 47,
+    "faced": 26,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 7,
+    "faced": 4,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299431",
+    "runRate": 9.58,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 102,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 7,
+    "legByes": 0,
+    "ballLimit": 102,
+    "target": 170,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 7,
+    "remainingOvers": 0.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 163
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 17.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 17,
+    "runs": 12,
+    "wickets": 0,
+    "overs": 16.6,
+    "actual": 16.6,
+    "unique": 16.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/709675"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295846"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797680522000
+}

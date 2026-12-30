@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545502/competitions/1545502/details/219020",
+  "id": "219020",
+  "uid": "s:200~e:1545502~c:1545502~d:55445781",
+  "clock": "00:00",
+  "date": "2026-12-19T19:15Z",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Attacking field setup for Cartwright",
+  "text": "And Cartwright blasts the fuller length off-cutter on leg stump through wide mid-on, sending it racing to the ropes as the <strong>Stars kick off their season with a win in front of the home crowd!</strong> Handshakes all around, with Rauf sharing a warm hug with his former teammate Cartwright.",
+  "postText": "That wraps up all the action from Melbourne, folks. Thanks for tuning in. Be sure to join us again tomorrow for the Sydney Smash. Until then, goodbye!\n\n<strong>Player of the Match, Glenn Maxwell:</strong> \"Great way to start. I thought we were excellent with the ball. Siddle did a great job managing the bowlers, had a lot of options, and we were able to, I suppose, make it work on that wicket. I thought it was a great pitch for the first game of the year, and yeah, really excited to get the win. <strong>[What was going through your mind?]</strong> Oh, just thinking that I probably butchered the surge a little bit. Had my opportunity to ice that game, and it would have been nice to see it home. But we've got a really long batting lineup. We had plenty of options still in the sheds, and for Hilton to do what he did at the end; cool, calm head, he did the job for us.\n\n<strong>[You probably felt like you left a bit out there]</strong> Oh, yes and no. I was really happy with the way I played and felt really calm and comfortable at the crease. So I'm taking the positives out of today, and the fact that we're able to get the win - I probably let slide the dismissal so much. <strong>[Approaching the Big Bash solo]</strong> Yeah, it does. I think you're able to be a little bit more relaxed <strong>[retiring from international cricket]</strong>. You're not sort of working towards anything beyond this. You're able to stay really, I suppose, insular in what your focus is on - making sure you're getting ready for the Stars. And I'm not thinking too far ahead of that. So it's been a nice transition over the last couple of months, and yeah, really enjoyed it.\n\n<strong>[Adapting to the new squad]</strong> Yeah, it's been amazing. I think we had a practice game where he led us really well, and we got an eye-opener about what it was going to look like this year. And obviously, with Stoinis going out at the 11th hour, that wasn't great, but the way we've been able to adapt to his leadership - I thought he was outstanding today. As I said, managing the bowlers at different times, getting the right options at the right time. <strong>[So much experience in the side]</strong> I think with both the Overtons as well, they're obviously part of the bowling attack with their leadership, as well as Hilton Cartwright. We've sort of got a four-way group, always working together, and he's <strong>[Siddle]</strong> never short on advice from the rest of us, but he's able to make a clear decision at the end of the day.\"\n\n<strong>10:26 pm</strong> The Stars' opening batters got off to an attacking start, finding boundaries regularly to reach 39 runs in the powerplay. Their stand lasted 47 runs before Walter was stumped out. From there, Maxwell and Harper ticked the scoreboard over comfortably against a largely toothless Strikers attack. Right after the drinks break, however, Rauf dragged the Strikers back into the contest, dismissing Harper for 39 and bowling out Wright in the very same over. Macdonald walked in and immediately cracked back to back boundaries, releasing the pressure Rauf had been building, before Wadia was brought back to break the partnership. Maxwell reached his half-century off 32 balls by flicking a length delivery from Rauf over fine leg, though Rauf struck back shortly after to remove him for 53 off 34. The Stars managed just 14 runs during the Power Surge and lost Maxwell in the process, largely thanks to a brilliant second Surge over from Bangs, who conceded only five. With the match going down to the wire, Cartwright and Spoors held their nerve to guide the Stars over the line. Rauf finished with three wickets, while Short and Wadia claimed one apiece.\n\nGokz: \"@Aaron I'm pretty sure Stars would've sent in Jamie ahead of Spoors if RRR was 8 . 19 off 12 is a whole different ballgame then.\"\n\nmoiz: \"For how many times now Haris Rauf has dismissed Maxwell. I remember that 2024-25 ODI series where he take his wicket back to back.\" <b>From Shiva:</b> 62 runs off 42 balls, 3 dismissals overall; 43 runs off 28 balls, 2 dismissals before today\n\n<strong>Melbourne Stars won by 5 wickets</strong>",
+  "shortText": "Bangs to Cartwright, FOUR",
+  "homeScore": "0",
+  "awayScore": "157/5",
+  "scoreValue": 4,
+  "sequence": 201902,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/557295"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 20,
+    "wickets": 0,
+    "overs": 3.2,
+    "conceded": 23
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1499149"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 1,
+    "overs": 3.0,
+    "conceded": 19
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/557295"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 17,
+    "faced": 13,
+    "fours": 2,
+    "runs": 4,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 6,
+    "faced": 11,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299354",
+    "runRate": 8.12,
+    "remainingBalls": 4,
+    "byes": 0,
+    "number": 2,
+    "balls": 116,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 156,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.4,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 157
+  },
+  "over": {
+    "ball": 2,
+    "balls": 2,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 19.2,
+    "actual": 19.2,
+    "unique": 19.02
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295054"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/557295"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797593096000
+}

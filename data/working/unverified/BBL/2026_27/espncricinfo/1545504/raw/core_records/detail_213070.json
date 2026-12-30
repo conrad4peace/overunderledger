@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545504/competitions/1545504/details/213070",
+  "id": "213070",
+  "uid": "s:200~e:1545504~c:1545504~d:55502648",
+  "clock": "00:00",
+  "date": "2026-12-21T16:15Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "That exactly what he was looking for! Ends the match with a glorious hit! Thumping win for Perth Scorchers! Got a short one at chest height, he went back and hooked it over deep fine for a six, massive hit and it's a statement win by the home side!",
+  "postText": "That's it from us. On behalf of Vairavan, thanks for joining us. Goodbye and good evening!\n\n<strong>Lance Morris, Player of the Match:</strong> T20 cricket, you know, if someone has a day out, you just pile on. So, no, it was pretty cool. It was a fair way to go, but thankfully getting a win over there was key. So, the guys were under a bit of stress travelling back. We had a few days to chill out, and then we got back. So everyone's travelling pretty well at the moment. Yeah, we always feel the vibe. I think, yeah, first game back, having 35,000 through the door is awesome. And I think it's just going to grow from there. We get amazing support here, and it feels like we've got another player on our team when we feel that crowd getting up. So it's awesome. Oh, we'll see. I don't want to get too carried away. But, yeah, on a good day when it all clicks, it's nice to get it up there. So, yeah.\n\nA tale of two teams, really. The Scorchers bowled scorchers relentlessly and peppered the Hurricanes with tight lines and steeplers. They were incisive, seldom bowled loose, and Morris led the way with a sensational fifer, never letting them get off the hook. Everyone else chipped in with wickets, restricting the Hurricanes to just 130, a target that never really troubled them. Marsh broke the back of the chase with a spellbinding 44, Connolly added a vital 35, and then Crawley ensured they chased it down quickly at the end. He hit some wonderful regal strokes and it remained one-way traffic throughout. A superb, confidence-boosting win!",
+  "shortText": "Stanlake to Malajczuk, SIX",
+  "homeScore": "0",
+  "awayScore": "131/4",
+  "scoreValue": 6,
+  "sequence": 201307,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 46
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/381329"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 17
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 6,
+    "faced": 1,
+    "fours": 0,
+    "runs": 6,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/665053"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 15,
+    "faced": 12,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299477",
+    "runRate": 9.35,
+    "remainingBalls": 36,
+    "byes": 0,
+    "number": 2,
+    "balls": 84,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 4,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 131,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 6.0,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 131
+  },
+  "over": {
+    "ball": 7,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 14,
+    "runs": 18,
+    "wickets": 0,
+    "overs": 13.6,
+    "actual": 13.6,
+    "unique": 13.07
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/533042"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1503855"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797765418000
+}

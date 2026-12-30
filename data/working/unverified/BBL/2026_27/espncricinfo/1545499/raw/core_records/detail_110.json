@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545499/competitions/1545499/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545499~c:1545499~d:55376574",
+  "clock": "00:00",
+  "date": "2026-12-16T18:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>6.13pm</strong> Ollie Davies and Tim Seifert will open the batting for Sixers. Johnson is armed with the new ball for Heat. Let's go\n\n<strong>5.40pm</strong> <strong>Brisbane Heat win the bat flip and opt to bowl</strong> vs Sydney Sixers. Teams coming up shortly with designated batters and fielders\n\n<strong>Heat</strong>: 1 Usman Khawaja (<strong>designated batter</strong>), 2 Hugh Weibgen, 3 Tim Robinson, 4 Nathan McSweeney (capt), 5 Marnus Labuschagne, 6 Bevon Jacobs, 7 Max Bryant, 8 Gurinder Sandhu, 9 Callum Vidler, 10 Spencer Johnson, 11 Tom Balkin\n\n<strong>Designated fielder</strong>: Jimmy Peirson (wk)\n\n<strong>Sixers:</strong> 1 Tim Seifert (<strong>designated batter</strong>), 2 Ollie Davies, 3 Josh Philippe (wk), 4 Lachlan Shaw, 5 Jack Edwards (capt), 6 Jordan Silk, 7 Joel Davies, 8 Ben Dwarshuis, 9 Hayden Kerr, 10 Sean Abbott, 11 Jafer Chohan\n\n<strong>Designated fielder</strong>: Jake Scott\n\n<!--\nname: twitter\nurl: https://x.com/BBL/status/2132747492412526868\n-->\n\n\nAmith: \"Can designated fielder bowl?\" --- Nope\n\nShaheer: \"Excited to see Callum Vidler today, belongs to the same under 19 batch as Mahli Beardman and is almost as quick if not quicker than him.\"\n\nMustafa Moudi: \"Wish Brisbane had picked Jack Wildermuth too so that they could have HUGH Weibgen, JACK Wildermuth and Us-MAN Khawaja - Forming a Trio called HUGH JACKMAN. Being a Great Wolverine Fan, would have loved to see his name here !!\"\n\n<strong>5.30pm</strong> Heat will also have a new captain in Nathan McSweeney, but all eyes will be on Usman Khawaja who has dominated headlines off the field in Australia in recent months. Dip into the <a href=\"https://www.cricinfo.com/story/bbl-2026-27-previews-brisbane-heat-and-sydney-sixers-1566404\">team previews of Heat and Sixers</a> before they open their campaigns today\n\nMustafa Moudi: \"What exactly was the reason to have the opening match being played in Chennai, rather in the Australia itself ? Not that I didnt liked the idea, but I am sure there must be some broader reason behind it. I am curious to know that reason !!\" --- You can read about the <a href=\"https://www.cricinfo.com/story/big-bash-meets-big-business-in-the-land-of-whistle-podu-1566573\">move to Chennai here</a>\n\nICYMI: Matt Hennig, the insurance adviser who hit 147kph on BBL debut in Chennai, is hoping to <a href=\"https://www.cricinfo.com/story/bbl-meet-melbourne-renegades-matt-hennig-the-insurance-adviser-gunning-for-150kph-on-debut-1566514\">crank it up to 150kph</a> in this tournament \n\n<strong>5.20pm</strong> Bevon Jacobs has moved to a <a href=\"https://www.cricinfo.com/story/bevon-jacobs-moves-to-casual-contract-with-auckland-after-committing-to-full-bbl-season-1566021\">casual domestic contract with Auckland</a> after making himself available to Brisbane Heat for the entire BBL 2026-27 Big Bash League (BBL) season.\n\nJacobs was originally supposed to join Heat for just three games as cover for Tom Curran, who will miss the start of the BBL due to family commitments, and remain on an Auckland central contract. However, since Renshaw is away on Australia duty for most of the BBL, Jacobs has committed to a full season which will run until January 26 next year, following an agreement with Auckland.\n\n<strong>5.15pm </strong>Hello and welcome to Cricinfo's live ball-by-ball coverage of the second game of BBL 2026-27 featuring Brisbane Heat and Sydney Sixers in Brisbane. The BBL is back in Australia after staging the opening fixture between Melbourne Renegades and Perth Scorchers in Chennai. The BBL's <b><a href=\"https://www.cricinfo.com/story/mr-vs-ps-bbl-sales-pitch-finds-enthusiastic-takers-at-chepauk-as-24-731-fans-fill-the-stands-1566778\">sales pitch found enthusiastic takers at Chepauk</a></b>, giving hope to the BBL bosses that the league can have a future in India.\n\nXavier Bartlett is out injured for Heat, joining Matt Renshaw, Matt Kuhnemann and Michael Neser (all Test duties) as being unavailable. Heat has brought in Gurinder Sandhu as a local replacement player. Sandhu, Callum Vidler and Bevon Jacobs and Tim Robinson are all in line to make their club debuts for Heat.\n\nJack Edwards, meanwhile, has taken over as Sydney Sixers' captain following the retirement of Moises Henriques. After departing the ILT20 in the UAE, Tim Seifert is set to make his debut for Sixers in the BBL today. So, plenty to look forward to today. I'm Deivarayan Muthu and I'll be joined by Himanshu Agrawal to bring you ball-by-ball action",
+  "text": "near yorker-length delivery darted wide of off, chopped away behind point for a single",
+  "postText": "",
+  "shortText": "Johnson to OHL Davies, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1123718"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1123718"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/625964"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299201",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 7,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1123718"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1797322569000
+}

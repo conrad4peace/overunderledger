@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545509/competitions/1545509/details/219060",
+  "id": "219060",
+  "uid": "s:200~e:1545509~c:1545509~d:55532815",
+  "clock": "00:00",
+  "date": "2026-12-27T18:05Z",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "Pace off length ball on the leg stump line angling away, wild swing and a miss again. <b>The Sixers return to winning ways in dominant fashion in the end!</b>",
+  "postText": "Well, folks, that wraps up all the action from Sydney for now. Thank you for tuning in and staying with us - be sure to hop over to the second game of the <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-melbourne-stars-13th-match-1545510/live-cricket-score\">double-header next</a>. We're also wishing Jaffer Chohan all the best and a speedy recovery. Adios, goodbye, and take care!\n\n<strong>Player of the Match, Joel Davies:</strong> \"Thank you. Yeah, I think I got a little bit lucky. That first one <strong>[six]</strong> probably should have gone 20 rows back, but it was really nice to contribute there. Obviously, a win was pretty important for us, being two losses and one win. So to be two and two going into the new year is unreal.\n\n<strong>[Wicket today]</strong> I just think it was a spin-friendly wicket - thankfully for me! When I was batting, I just sort of got a bit of a license to go out there and try to move the game forward, and got a couple away. But yeah, I think it was a bowler-friendly wicket, and our pace bowlers executed beautifully at the end.\n\n<strong>[Collision between Chohan and Shaw]</strong> Pretty scary to see. I had a pretty good angle of it, well, a bad angle, and for Lachie on his birthday as well to tough it out. Fingers crossed they're both all good, and best wishes to Jaff in hospital there.\"\n\n<strong>9:38 pm</strong> Two early wickets from Joel Davies blew the game wide open early in the innings. McSweeney and Wildermuth tried to rebuild with a steady partnership, only for Wildermuth to fall for 31 right after the drinks break - mirroring Seifert's dismissal in the first innings. The other set batter soon followed, with McSweeney trapped LBW by Edwards for 43. The required rate kept climbing as the batters struggled to time the ball against the home side's slower deliveries and variations, and they couldn't break loose during the Surge either. Bryant and Jacobs injected a late burst, but it wasn't enough for the Heat. Jordan and Edwards were brilliant at the death, stifling the scoring with clever variations. Jacobs finished unbeaten on 25 while Bryant fell for 19. Davies and Edwards picked up two wickets apiece, with Dwarshuis and Jordan taking one each. In the end, that opening over shook the Heat batting lineup too badly for them to ever recover.\n\n<b>A bit of the IPL, a bit of Dambulla... find the connections in today's <a href=\"/game/match-up\">MATCHUP</a>.</b>\n\n<b>Spot the six-letter cricketer in our <a href=\"/game/wordplay\">WORDPLAY</a> - get it fast.</b>\n\n<b>Cricket old and cricket new - find out if you <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<b>Sydney Sixers won by 27 runs</b>",
+  "shortText": "Jordan to Curran, no run",
+  "homeScore": "0",
+  "awayScore": "142/6",
+  "scoreValue": 0,
+  "sequence": 201906,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 24
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 30
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 4,
+    "faced": 6,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1410577"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 25,
+    "faced": 23,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299688",
+    "runRate": 7.1,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 6,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 170,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 28,
+    "remainingOvers": 0.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 142
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 3,
+    "wickets": 0,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/550235"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798281369000
+}

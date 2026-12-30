@@ -1,0 +1,15 @@
+{
+  "provider": "espncricinfo",
+  "match_id": "1545513",
+  "series_id": "1545470",
+  "retrieved_at_utc": "2026-12-30T10:37:56.321482Z",
+  "core_collection_count": 241,
+  "core_page_count": 10,
+  "core_reference_count": 241,
+  "core_unique_reference_count": 241,
+  "core_duplicate_reference_count": 0,
+  "core_duplicate_references": [],
+  "core_detail_record_count": 241,
+  "site_summary": "downloaded",
+  "raw_data_only": true
+}
