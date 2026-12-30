@@ -346,8 +346,8 @@ def main() -> int:
         selected = select_matches(fixture, args.match_id)
 
         if args.dry_run:
-            total, downloaded, eligible, scheduled = fixture_counts(fixture)
-            print(f"Total fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {eligible}  | Matches scheduled to be played: {scheduled}")
+            total, downloaded, _, scheduled = fixture_counts(fixture)
+            print(f"Total fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {len(selected)}  | Matches scheduled to be played: {scheduled}")
             for item in selected:
                 print(f"  WOULD DOWNLOAD {safe_match_id(item)}: {item.get('match_name', '')}")
             print("DRY RUN: no network requests, files or fixture flags were changed.")
@@ -391,8 +391,8 @@ def main() -> int:
                 time.sleep(args.delay)
 
         atomic_write_json(args.fixture, fixture)
-        total, downloaded, eligible, scheduled = fixture_counts(fixture)
-        print(f"\nTotal fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {eligible}  | Matches scheduled to be played: {scheduled}")
+        total, downloaded, _, scheduled = fixture_counts(fixture)
+        print(f"\nTotal fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {len(selected)}  | Matches scheduled to be played: {scheduled}")
         print_match_lists(fixture)
         print("Provider flag semantics: true means the complete raw ESPN Core event feed was retrieved; it does not mean extracted or verified.")
         return 0 if failures == 0 else 1
