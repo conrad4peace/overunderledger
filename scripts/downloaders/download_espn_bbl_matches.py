@@ -13,6 +13,7 @@ Dependencies: requests (already listed in requirements.txt).
 """
 from __future__ import annotations
 
+import os
 import argparse
 import json
 import shutil
