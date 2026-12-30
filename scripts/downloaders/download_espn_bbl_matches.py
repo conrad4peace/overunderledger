@@ -108,12 +108,25 @@ def validate_core_ref(ref: str) -> None:
         raise RuntimeError(f"Unexpected ESPN Core API reference host: {ref}")
 
 
+def analyse_core_refs(entries: list[tuple[str, int, int]]) -> tuple[list[str], list[dict[str, Any]]]:
+    """Return first-seen unique refs and an audit of repeated collection entries."""
+    unique_refs: list[str] = []
+    occurrences: dict[str, list[dict[str, int]]] = {}
+    seen: set[str] = set()
+    for ref, page, item_index in entries:
+        occurrences.setdefault(ref, []).append({"page": page, "item_index": item_index})
+        if ref not in seen:
+            seen.add(ref)
+            unique_refs.append(ref)
+    duplicates = [{"ref": ref, "occurrences": places} for ref, places in occurrences.items() if len(places) > 1]
+    return unique_refs, duplicates
+
 def fetch_match(match_id: str, series_id: str, session: requests.Session,
                 staging_dir: Path, timeout: int, retries: int, delay: float) -> dict[str, Any]:
     """Fetch every Core detail record and save untouched provider payloads."""
     endpoint = (f"{CORE_ROOT}/v2/sports/cricket/leagues/{series_id}/events/{match_id}"
                 f"/competitions/{match_id}/details")
-    refs: list[str] = []
+    ref_entries: list[tuple[str, int, int]] = []
     pages: list[dict[str, Any]] = []
     page = 1
     while True:
@@ -122,35 +135,38 @@ def fetch_match(match_id: str, series_id: str, session: requests.Session,
         if not isinstance(items, list):
             raise RuntimeError(f"Unexpected Core collection response on page {page} for {match_id}")
         pages.append(payload)
-        for item in items:
+        for item_index, item in enumerate(items, start=1):
             ref = item.get("$ref") if isinstance(item, dict) else None
             if not isinstance(ref, str):
                 raise RuntimeError(f"Missing $ref in Core collection page {page} for {match_id}")
             validate_core_ref(ref)
-            refs.append(ref)
+            ref_entries.append((ref, page, item_index))
         page_count = int(payload.get("pageCount") or 1)
         print(f"  Core page {page}/{page_count}: {len(items)} references")
         if page >= page_count:
             break
         page += 1
 
-    if not refs:
-        raise RuntimeError(f"ESPN Core API returned no detail references for match {match_id}")
+    if not ref_entries:
     expected_count = pages[0].get("count")
-    if expected_count is not None and int(expected_count) != len(refs):
-        raise RuntimeError(f"Core collection count mismatch for {match_id}: expected {expected_count}, found {len(refs)} references")
-    if len(set(refs)) != len(refs):
-        raise RuntimeError(f"ESPN Core API returned duplicate detail references for match {match_id}")
+    if expected_count is not None and int(expected_count) != len(ref_entries):
+        raise RuntimeError(f"Core collection count mismatch for {match_id}: expected {expected_count}, found {len(ref_entries)} references")
+
+    unique_refs, duplicate_refs = analyse_core_refs(ref_entries)
+    if duplicate_refs:
+        print(f"  WARNING: {len(ref_entries) - len(unique_refs)} repeated Core reference entr(y/ies); fetching unique refs once.", file=sys.stderr)
+        for duplicate in duplicate_refs:
+            print(f"    Duplicate {duplicate['ref']}: {duplicate['occurrences']}", file=sys.stderr)
 
     records: list[dict[str, Any]] = []
-    for index, ref in enumerate(refs, start=1):
+    for index, ref in enumerate(unique_refs, start=1):
         record = request_json(session, ref, None, timeout, retries, delay)
         if not isinstance(record.get("id"), (str, int)):
             raise RuntimeError(f"Core detail record {index} has no usable id for match {match_id}")
         records.append(record)
-        if index % 25 == 0 or index == len(refs):
-            print(f"  Core detail records: {index}/{len(refs)}")
-        if delay and index < len(refs):
+        if index % 25 == 0 or index == len(unique_refs):
+            print(f"  Core detail records: {index}/{len(unique_refs)}")
+        if delay and index < len(unique_refs):
             time.sleep(delay)
 
     record_ids = [str(record["id"]) for record in records]
@@ -199,7 +215,10 @@ def fetch_match(match_id: str, series_id: str, session: requests.Session,
         "retrieved_at_utc": utc_now(),
         "core_collection_count": pages[0].get("count"),
         "core_page_count": len(pages),
-        "core_reference_count": len(refs),
+        "core_reference_count": len(ref_entries),
+        "core_unique_reference_count": len(unique_refs),
+        "core_duplicate_reference_count": len(ref_entries) - len(unique_refs),
+        "core_duplicate_references": duplicate_refs,
         "core_detail_record_count": len(records),
         "site_summary": summary_status,
         "raw_data_only": True,
@@ -293,13 +312,13 @@ def main() -> int:
                     staging_path.mkdir()
                     manifest = fetch_match(match_id, series_id, session, staging_path,
                                            args.timeout, args.retries, args.delay)
-                    if manifest["core_detail_record_count"] != manifest["core_reference_count"]:
-                        raise RuntimeError("Core detail record count does not match reference count")
+                    if manifest["core_detail_record_count"] != manifest["core_unique_reference_count"]:
+                        raise RuntimeError("Core detail record count does not match unique reference count")
                     replace_directory(staging_path, destination)
                 item.setdefault("downloads", {})["espncricinfo"] = True
                 atomic_write_json(args.fixture, fixture)
                 successes += 1
-                print(f"  SUCCESS: {manifest['core_detail_record_count']} Core records saved to {destination}")
+                print(f"  SUCCESS: {manifest['core_detail_record_count']} unique Core records saved from {manifest['core_reference_count']} collection references to {destination}")
             except Exception as exc:
                 item.setdefault("downloads", {})["espncricinfo"] = False
                 atomic_write_json(args.fixture, fixture)
