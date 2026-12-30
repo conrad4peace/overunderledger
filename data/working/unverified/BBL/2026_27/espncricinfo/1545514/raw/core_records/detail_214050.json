@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545514/competitions/1545514/details/214050",
+  "id": "214050",
+  "uid": "s:200~e:1545514~c:1545514~d:55590001",
+  "clock": "00:00",
+  "date": "2026-12-31T16:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "into the blockhole outside off. Turner jams down on it and glides it past backward point. O'Connor tears across to his left on the fence and stops it one-handed while being on the sprawl",
+  "postText": "",
+  "shortText": "Sams to Turner, 2 runs",
+  "homeScore": "0",
+  "awayScore": "105/7",
+  "scoreValue": 2,
+  "sequence": 201405,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 17,
+    "wickets": 1,
+    "overs": 2.5,
+    "conceded": 19
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1170471"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 25
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 40,
+    "faced": 23,
+    "fours": 3,
+    "runs": 2,
+    "sixes": 2
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 4,
+    "faced": 4,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299881",
+    "runRate": 7.07,
+    "remainingBalls": 31,
+    "byes": 0,
+    "number": 2,
+    "balls": 89,
+    "noBalls": 0,
+    "requiredRunRate": 17.61,
+    "wickets": 7,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 196,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 91,
+    "remainingOvers": 5.1,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 105
+  },
+  "over": {
+    "ball": 5,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 15,
+    "runs": 9,
+    "wickets": 1,
+    "overs": 14.5,
+    "actual": 14.5,
+    "unique": 14.05
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/500268"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798629310000
+}

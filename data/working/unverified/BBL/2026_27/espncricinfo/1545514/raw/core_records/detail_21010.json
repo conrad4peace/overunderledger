@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545514/competitions/1545514/details/21010",
+  "id": "21010",
+  "uid": "s:200~e:1545514~c:1545514~d:55589694",
+  "clock": "00:00",
+  "date": "2026-12-31T16:15Z",
+  "playType": {
+    "id": "8",
+    "description": "leg bye"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Ferguson from the other end",
+  "text": "hard length on middle, and this nips back in sharply. Donald gets cut in half and cops a blow on the back thigh",
+  "postText": "",
+  "shortText": "Ferguson to Donald, 1 leg bye",
+  "homeScore": "0",
+  "awayScore": "7/0",
+  "scoreValue": 1,
+  "sequence": 200101,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/562281"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 0
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 6
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/562281"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 1,
+    "faced": 4,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 5,
+    "faced": 3,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299881",
+    "runRate": 6,
+    "remainingBalls": 113,
+    "byes": 0,
+    "number": 2,
+    "balls": 7,
+    "noBalls": 0,
+    "requiredRunRate": 10.03,
+    "wickets": 0,
+    "legByes": 1,
+    "ballLimit": 120,
+    "target": 196,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 189,
+    "remainingOvers": 18.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 7
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 1,
+    "byes": 0,
+    "number": 2,
+    "runs": 7,
+    "wickets": 1,
+    "overs": 1.1,
+    "actual": 1.1,
+    "unique": 1.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/562281"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798625510000
+}

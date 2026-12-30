@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545514/competitions/1545514/details/25010",
+  "id": "25010",
+  "uid": "s:200~e:1545514~c:1545514~d:55589809",
+  "clock": "00:00",
+  "date": "2026-12-31T16:15Z",
+  "playType": {
+    "id": "4",
+    "description": "six"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Jimm: \"Scorchers struggling to score and RRR creeping up. Are they giving up already?\" -- Not for a lack of trying. Marsh has played a lot of shots to be 12 off 15\n\nSangha gets a bowl now",
+  "text": "<b>going, going, gone!</b> Given a bit of air on a length on middle and off. Marsh reaches out well in front and still manages to smoke it over long off!",
+  "postText": "",
+  "shortText": "Sangha to Marsh, SIX",
+  "homeScore": "0",
+  "awayScore": "31/2",
+  "scoreValue": 6,
+  "sequence": 200501,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1170471"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1170471"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 6
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826901"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 4
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 18,
+    "faced": 16,
+    "fours": 1,
+    "runs": 6,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/665053"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 3,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299881",
+    "runRate": 6,
+    "remainingBalls": 89,
+    "byes": 0,
+    "number": 2,
+    "balls": 31,
+    "noBalls": 0,
+    "requiredRunRate": 11.12,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 196,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 165,
+    "remainingOvers": 14.5,
+    "totalRuns": 6,
+    "wides": 0,
+    "runs": 31
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 6,
+    "runs": 9,
+    "wickets": 0,
+    "overs": 5.1,
+    "actual": 5.1,
+    "unique": 5.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1170471"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798626796000
+}

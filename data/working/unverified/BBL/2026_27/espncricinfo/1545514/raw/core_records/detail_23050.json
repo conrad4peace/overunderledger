@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545514/competitions/1545514/details/23050",
+  "id": "23050",
+  "uid": "s:200~e:1545514~c:1545514~d:55589766",
+  "clock": "00:00",
+  "date": "2026-12-31T16:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>oh wow, that is some grab in the end!</strong> Length outside off. Connolly times it sweetly but hits it uppishly towards cover point. Too hot to handle for Burdon, and the ball bobbles out of his hands. It flies in the general direction of Sangha at extra cover, and he shows cat-like reflexes to lunge down to his right and snaffle up the chance. Third umpire has been called into action. But this did look good in real-time. Not sure the Thunder can replicate that even if they tried!",
+  "postText": "",
+  "shortText": "Ferguson to Connolly, OUT",
+  "homeScore": "0",
+  "awayScore": "20/2",
+  "scoreValue": 0,
+  "sequence": 200305,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1170471"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 11,
+    "wickets": 2,
+    "overs": 1.5,
+    "conceded": 9
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 0,
+    "overs": 2.0,
+    "conceded": 10
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 2,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/272450"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 10,
+    "faced": 13,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299881",
+    "runRate": 5.21,
+    "remainingBalls": 97,
+    "byes": 0,
+    "number": 2,
+    "balls": 23,
+    "noBalls": 0,
+    "requiredRunRate": 10.88,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 196,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 2,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 176,
+    "remainingOvers": 16.1,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 20
+  },
+  "over": {
+    "ball": 5,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 4,
+    "runs": 4,
+    "wickets": 1,
+    "overs": 3.5,
+    "actual": 3.5,
+    "unique": 3.05
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1210488"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1170471"
+      },
+      "isKeeper": false
+    },
+    "text": "CPL Connolly c Sangha b Ferguson 2 (8m 5b 0x4 0x6) SR: 40",
+    "minutes": 8,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798626345000
+}

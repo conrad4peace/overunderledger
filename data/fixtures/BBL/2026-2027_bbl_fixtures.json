@@ -347,7 +347,7 @@
       "match_date_utc": "2026-12-30",
       "start_time_utc": "2026-12-30T08:15:00Z",
       "downloads": {
-        "espncricinfo": false,
+        "espncricinfo": true,
         "cricsheet": false
       },
       "verification_outcome": "notrun",

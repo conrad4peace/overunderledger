@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545514/competitions/1545514/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545514~c:1545514~d:55587749",
+  "clock": "00:00",
+  "date": "2026-12-31T16:15Z",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>4:14pm</strong> All in readiness now. Proper summer day in Perth, a far cry from what transpired at the MCG a couple of hours ago. Warner and Gilkes to open. Richardson has the new ball. Gilkes on strike - play!\n\nJacob: \"Not sure how this scorchers team ever lose a game, feel like their local contingent are all international level players\"\n\nSurath: \"Surprised Wes Agar isn't getting more of a look. He'd add pace and experience to the attack. Would love to hear the reasoning. Shame about Salzmann's injury too, as he's a big loss with bat and ball.\"\n\n<strong>Perth Scorchers:</strong> Mitchell Marsh, Aneurin Donald (wk), Cooper Connolly, Zak Crawley, Aaron Hardie, Ashton Turner (capt), Will Malajczuk, Ashton Agar, Jhye Richardson, Lance Morris, Mahli Beardman\n\n<strong>Sydney Thunder:</strong> David Warner (capt), Cameron Bancroft, Matthew Gilkes, Sam Billings (wk), Hugo Burdon, Chris Green, Daniel Sams, Tom Andrews, Lockie Ferguson, Trent Boult, Tanveer Sangha\n\n<strong>3:30pm</strong> <strong>Sydney Thunder have won the bat flip and they have opted to bat first.</strong>\n \nPranav: \"Don't the Scorchers have 2 wins out of 3 this season so far? Decent enough start i guess, but maybe not clicked into gear completely.\" -- Ah, of course. But given their pedigree and given their quality, there may just be another gear they can click into. \n\n<strong>3:20pm</strong> Hello, hello. How's it going, everyone? BBL games are rattling in, and we are in Perth today for what promises to be another cracking contest. Both the Perth Scorchers and the Sydney Thunder have not fully clicked into gear (with both having four points on the board). But what better time than the present to change that? \n\nPlenty to tuck into, so tag along to Cricinfo's coverage!",
+  "text": "fullish just outside off, with a bit of shape away. Gilkes walks down and looks to flick. Plonks it off the leading edge and the ball dribbles through the cover region",
+  "postText": "",
+  "shortText": "Richardson to Gilkes, 2 runs",
+  "homeScore": "2/0",
+  "awayScore": "0",
+  "scoreValue": 2,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 2
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 2,
+    "faced": 1,
+    "fours": 0,
+    "runs": 2,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/219889"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299880",
+    "runRate": 12,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 2,
+    "wides": 0,
+    "runs": 2
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 9,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1081730"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798618567000
+}

@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545514/competitions/1545514/details/216040",
+  "id": "216040",
+  "uid": "s:200~e:1545514~c:1545514~d:55590012",
+  "clock": "00:00",
+  "date": "2026-12-31T16:15Z",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>splat! And the demolition job is complete!</strong> The final blow is quite fitting too. Speared in full on middle and leg. Richardson loses his bearings and his footing as he swishes at it. Very late on the stroke and the ball clatters into middle and leg. An 83-run defeat for the Scorchers, and it is their biggest-ever defeat (by runs) in the BBL!",
+  "postText": "<strong>7:33pm</strong> That will be all from us for this game. A record-breaking result in the end, although the Scorchers might not look back at this night too fondly. We hope you enjoyed our coverage and we will be back with more cricket very soon. Until then, from Chetan, Harshith and myself (Shashwat), it is goodbye. Oh, and on the way out, do check out these games. Trust me, you will not regret it. Ciao!\n\n<b> Remember <i>that</i> Shane Warne delivery? That's one of the clues for today's <a href=\"/game/match-up\">MATCHUP</a></b>\n\n<b>Five letters, New Zealand - who could it be? Give <a href=\"/game/wordplay\">WORDPLAY</a> a crack.</b>\n\n<b> It's all about birthday boy Joe Root in today's <a href=\"/game/know-your-cricket\">KNOW YOUR CRICKET</a>.</b>\n\n<strong>Matthew Gilkes, Player of the Match:</strong> Definitely looked like it (the pitch) slowed up a bit. It does happen for a day game. Our bowlers bowled beautifully. We spoke about holding our length and keeping the stumps in play and we did that. Every game counts in the comp. Freddie (Flintoff) has been really trying to drive that (into the team). Awesome to see all the boys getting up and about. Nice to get the win. It gives us so much confidence moving further into the tournament. We play them in a few days' time and nice to have one over them. They have been a pretty good team (since the comp started) and nice to get a win against them. \n\n<strong>7:25pm</strong> A clinical and ruthless display by the Thunder. They put up a good total on the board and then finished off the job, with their bowlers sticking to their guns. They kept the stumps in play and forced the Scorchers to go for big hits. None of the Scorchers batters got going, and that led to plenty of dismissals in the deep.\n\nFerguson was perhaps the star of the bowling show, with Andrews also doing the heavy lifting. The rest chipped in, and at this early stage, and on this evidence, the Sydney Thunder seem like a team to beat. Not sure the Scorchers can say the same right now.",
+  "shortText": "Boult to Richardson, OUT",
+  "homeScore": "0",
+  "awayScore": "112/10",
+  "scoreValue": 0,
+  "sequence": 201604,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 16,
+    "wickets": 1,
+    "overs": 2.4,
+    "conceded": 11
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/493773"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509674/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 3,
+    "overs": 3.0,
+    "conceded": 16
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 9,
+    "faced": 8,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1393948"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509670/"
+    },
+    "totalRuns": 2,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299881",
+    "runRate": 6.72,
+    "remainingBalls": 20,
+    "byes": 0,
+    "number": 2,
+    "balls": 100,
+    "noBalls": 0,
+    "requiredRunRate": 25.2,
+    "wickets": 10,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 196,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 10,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 84,
+    "remainingOvers": 3.2,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 112
+  },
+  "over": {
+    "ball": 4,
+    "balls": 4,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 17,
+    "runs": 1,
+    "wickets": 1,
+    "overs": 16.4,
+    "actual": 16.4,
+    "unique": 16.04
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "bowled",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/277912"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/774223"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "JA Richardson  b Boult 9 (14m 8b 1x4 0x6) SR: 112.5",
+    "minutes": 14,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798629902000
+}
