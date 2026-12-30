@@ -13,7 +13,7 @@ Options include --match-id, --refresh-successful, --include-incomplete,
 --include-core-events, and --dry-run. Raw Core API event files are optional
 local diagnostics and are not used to create published scorecard data.
 
-Dependencies: requests, espncricinfo (and its Playwright/WebKit runtime).
+Dependencies: pip install -r requirements.txt, then playwright install webkit.
 """
 from __future__ import annotations
 
@@ -354,7 +354,7 @@ def main() -> int:
             match_id = safe_match_id(item)
             print(f"[{number}/{len(selected)}] {match_id}: {item.get('match_name', '')}")
             outcome = process_match(item, series_id, args.working_dir, session,
-                                    args.timeout, args.retries, args.include_core_events)
+                                    args.timeout, args.retries, args.include_core_events and not args.dry_run)
             if outcome["ok"]:
                 record = outcome["record"]
                 if not args.dry_run:
