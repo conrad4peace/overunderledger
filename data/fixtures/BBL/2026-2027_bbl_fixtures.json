@@ -1,0 +1,934 @@
+{
+  "series": "Big Bash League 2026/27",
+  "series_id": "1545470",
+  "source": "espncricinfo",
+  "source_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/match-schedule-fixtures-and-results",
+  "retrieved_at_utc": "2026-12-30T00:18:38.754607Z",
+  "match_count": 44,
+  "matches": [
+    {
+      "match_id": "1545498",
+      "match_date_utc": "2026-12-12",
+      "start_time_utc": "2026-12-12T09:50:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Renegades",
+        "Perth Scorchers"
+      ],
+      "venue": "MA Chidambaram Stadium",
+      "venue_location": "MA Chidambaram Stadium, Chepauk, Chennai, India",
+      "city": "Chennai",
+      "match_name": "MR vs PS, 1st Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-renegades-vs-perth-scorchers-1st-match-1545498/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545499",
+      "match_date_utc": "2026-12-15",
+      "start_time_utc": "2026-12-15T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Brisbane Heat",
+        "Sydney Sixers"
+      ],
+      "venue": "Brisbane Cricket Ground",
+      "venue_location": "Brisbane Cricket Ground, Woolloongabba, Brisbane, Australia",
+      "city": "Brisbane",
+      "match_name": "SS vs BH, 2nd Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-sydney-sixers-2nd-match-1545499/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545500",
+      "match_date_utc": "2026-12-16",
+      "start_time_utc": "2026-12-16T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Thunder",
+        "Adelaide Strikers"
+      ],
+      "venue": "Manuka Oval",
+      "venue_location": "Manuka Oval, Canberra, Australia",
+      "city": "Canberra",
+      "match_name": "AS vs ST, 3rd Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-adelaide-strikers-3rd-match-1545500/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545501",
+      "match_date_utc": "2026-12-17",
+      "start_time_utc": "2026-12-17T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Hobart Hurricanes",
+        "Brisbane Heat"
+      ],
+      "venue": "Bellerive Oval",
+      "venue_location": "Bellerive Oval, Hobart, Australia",
+      "city": "Hobart",
+      "match_name": "HH vs BH, 4th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-brisbane-heat-4th-match-1545501/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545502",
+      "match_date_utc": "2026-12-18",
+      "start_time_utc": "2026-12-18T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Stars",
+        "Adelaide Strikers"
+      ],
+      "venue": "Melbourne Cricket Ground",
+      "venue_location": "Melbourne Cricket Ground, Australia",
+      "city": "Melbourne",
+      "match_name": "AS vs MS, 5th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-adelaide-strikers-5th-match-1545502/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545503",
+      "match_date_utc": "2026-12-19",
+      "start_time_utc": "2026-12-19T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Thunder",
+        "Sydney Sixers"
+      ],
+      "venue": "Sydney Showground Stadium",
+      "venue_location": "Sydney Showground Stadium, Australia",
+      "city": "Sydney",
+      "match_name": "ST vs SS, 6th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-sydney-sixers-6th-match-1545503/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545504",
+      "match_date_utc": "2026-12-20",
+      "start_time_utc": "2026-12-20T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Perth Scorchers",
+        "Hobart Hurricanes"
+      ],
+      "venue": "Perth Stadium",
+      "venue_location": "Perth Stadium, Australia",
+      "city": "Perth",
+      "match_name": "HH vs PS, 7th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-hobart-hurricanes-7th-match-1545504/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545505",
+      "match_date_utc": "2026-12-21",
+      "start_time_utc": "2026-12-21T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Stars",
+        "Brisbane Heat"
+      ],
+      "venue": "Junction Oval",
+      "venue_location": "Junction Oval, Melbourne, Australia",
+      "city": "Melbourne",
+      "match_name": "MS vs BH, 8th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-brisbane-heat-8th-match-1545505/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545506",
+      "match_date_utc": "2026-12-22",
+      "start_time_utc": "2026-12-22T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Sixers",
+        "Melbourne Renegades"
+      ],
+      "venue": "Sydney Cricket Ground",
+      "venue_location": "Sydney Cricket Ground, Australia",
+      "city": "Sydney",
+      "match_name": "MR vs SS, 9th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-melbourne-renegades-9th-match-1545506/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545507",
+      "match_date_utc": "2026-12-23",
+      "start_time_utc": "2026-12-23T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Adelaide Strikers",
+        "Sydney Thunder"
+      ],
+      "venue": "Adelaide Oval",
+      "venue_location": "Adelaide Oval, Australia",
+      "city": "Adelaide",
+      "match_name": "ST vs AS, 10th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-sydney-thunder-10th-match-1545507/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545508",
+      "match_date_utc": "2026-12-24",
+      "start_time_utc": "2026-12-24T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Renegades",
+        "Hobart Hurricanes"
+      ],
+      "venue": "Junction Oval",
+      "venue_location": "Junction Oval, Melbourne, Australia",
+      "city": "Melbourne",
+      "match_name": "HH vs MR, 11th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-renegades-vs-hobart-hurricanes-11th-match-1545508/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545509",
+      "match_date_utc": "2026-12-26",
+      "start_time_utc": "2026-12-26T07:05:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Sixers",
+        "Brisbane Heat"
+      ],
+      "venue": "Sydney Cricket Ground",
+      "venue_location": "Sydney Cricket Ground, Australia",
+      "city": "Sydney",
+      "match_name": "SS vs BH, 12th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-brisbane-heat-12th-match-1545509/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545510",
+      "match_date_utc": "2026-12-26",
+      "start_time_utc": "2026-12-26T10:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Perth Scorchers",
+        "Melbourne Stars"
+      ],
+      "venue": "Perth Stadium",
+      "venue_location": "Perth Stadium, Australia",
+      "city": "Perth",
+      "match_name": "MS vs PS, 13th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-melbourne-stars-13th-match-1545510/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545511",
+      "match_date_utc": "2026-12-27",
+      "start_time_utc": "2026-12-27T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Thunder",
+        "Melbourne Renegades"
+      ],
+      "venue": "Sydney Showground Stadium",
+      "venue_location": "Sydney Showground Stadium, Australia",
+      "city": "Sydney",
+      "match_name": "ST vs MR, 14th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-melbourne-renegades-14th-match-1545511/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545512",
+      "match_date_utc": "2026-12-28",
+      "start_time_utc": "2026-12-28T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Brisbane Heat",
+        "Adelaide Strikers"
+      ],
+      "venue": "Brisbane Cricket Ground",
+      "venue_location": "Brisbane Cricket Ground, Woolloongabba, Brisbane, Australia",
+      "city": "Brisbane",
+      "match_name": "BH vs AS, 15th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-adelaide-strikers-15th-match-1545512/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545513",
+      "match_date_utc": "2026-12-29",
+      "start_time_utc": "2026-12-29T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Hobart Hurricanes",
+        "Melbourne Stars"
+      ],
+      "venue": "Bellerive Oval",
+      "venue_location": "Bellerive Oval, Hobart, Australia",
+      "city": "Hobart",
+      "match_name": "MS vs HH, 16th Match, Big Bash League",
+      "match_status": "RESULT",
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-melbourne-stars-16th-match-1545513/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545514",
+      "match_date_utc": "2026-12-30",
+      "start_time_utc": "2026-12-30T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Perth Scorchers",
+        "Sydney Thunder"
+      ],
+      "venue": "Perth Stadium",
+      "venue_location": "Perth Stadium, Australia",
+      "city": "Perth",
+      "match_name": "PS vs ST, 17th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-sydney-thunder-17th-match-1545514/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545515",
+      "match_date_utc": "2026-12-31",
+      "start_time_utc": "2026-12-31T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Adelaide Strikers",
+        "Melbourne Stars"
+      ],
+      "venue": "Adelaide Oval",
+      "venue_location": "Adelaide Oval, Australia",
+      "city": "Adelaide",
+      "match_name": "AS vs MS, 18th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545516",
+      "match_date_utc": "2027-01-01",
+      "start_time_utc": "2027-01-01T05:00:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Renegades",
+        "Sydney Sixers"
+      ],
+      "venue": "Melbourne Cricket Ground",
+      "venue_location": "Melbourne Cricket Ground, Australia",
+      "city": "Melbourne",
+      "match_name": "MR vs SS, 19th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-renegades-vs-sydney-sixers-19th-match-1545516/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545517",
+      "match_date_utc": "2027-01-01",
+      "start_time_utc": "2027-01-01T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Brisbane Heat",
+        "Hobart Hurricanes"
+      ],
+      "venue": "Brisbane Cricket Ground",
+      "venue_location": "Brisbane Cricket Ground, Woolloongabba, Brisbane, Australia",
+      "city": "Brisbane",
+      "match_name": "BH vs HH, 20th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-hobart-hurricanes-20th-match-1545517/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545518",
+      "match_date_utc": "2027-01-02",
+      "start_time_utc": "2027-01-02T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Thunder",
+        "Perth Scorchers"
+      ],
+      "venue": "Sydney Showground Stadium",
+      "venue_location": "Sydney Showground Stadium, Australia",
+      "city": "Sydney",
+      "match_name": "ST vs PS, 21st Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-perth-scorchers-21st-match-1545518/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545519",
+      "match_date_utc": "2027-01-03",
+      "start_time_utc": "2027-01-03T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Sixers",
+        "Adelaide Strikers"
+      ],
+      "venue": "Manuka Oval",
+      "venue_location": "Manuka Oval, Canberra, Australia",
+      "city": "Canberra",
+      "match_name": "SS vs AS, 22nd Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-adelaide-strikers-22nd-match-1545519/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545520",
+      "match_date_utc": "2027-01-04",
+      "start_time_utc": "2027-01-04T07:05:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Stars",
+        "Melbourne Renegades"
+      ],
+      "venue": "Melbourne Cricket Ground",
+      "venue_location": "Melbourne Cricket Ground, Australia",
+      "city": "Melbourne",
+      "match_name": "MS vs MR, 23rd Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-melbourne-renegades-23rd-match-1545520/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545521",
+      "match_date_utc": "2027-01-04",
+      "start_time_utc": "2027-01-04T10:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Perth Scorchers",
+        "Brisbane Heat"
+      ],
+      "venue": "Perth Stadium",
+      "venue_location": "Perth Stadium, Australia",
+      "city": "Perth",
+      "match_name": "PS vs BH, 24th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-brisbane-heat-24th-match-1545521/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545522",
+      "match_date_utc": "2027-01-05",
+      "start_time_utc": "2027-01-05T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Hobart Hurricanes",
+        "Sydney Thunder"
+      ],
+      "venue": "Bellerive Oval",
+      "venue_location": "Bellerive Oval, Hobart, Australia",
+      "city": "Hobart",
+      "match_name": "HH vs ST, 25th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-sydney-thunder-25th-match-1545522/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545523",
+      "match_date_utc": "2027-01-06",
+      "start_time_utc": "2027-01-06T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Adelaide Strikers",
+        "Melbourne Renegades"
+      ],
+      "venue": "Adelaide Oval",
+      "venue_location": "Adelaide Oval, Australia",
+      "city": "Adelaide",
+      "match_name": "AS vs MR, 26th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-renegades-26th-match-1545523/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545524",
+      "match_date_utc": "2027-01-07",
+      "start_time_utc": "2027-01-07T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Stars",
+        "Sydney Sixers"
+      ],
+      "venue": "Melbourne Cricket Ground",
+      "venue_location": "Melbourne Cricket Ground, Australia",
+      "city": "Melbourne",
+      "match_name": "MS vs SS, 27th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-sydney-sixers-27th-match-1545524/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545525",
+      "match_date_utc": "2027-01-08",
+      "start_time_utc": "2027-01-08T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Brisbane Heat",
+        "Perth Scorchers"
+      ],
+      "venue": "Brisbane Cricket Ground",
+      "venue_location": "Brisbane Cricket Ground, Woolloongabba, Brisbane, Australia",
+      "city": "Brisbane",
+      "match_name": "BH vs PS, 28th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-perth-scorchers-28th-match-1545525/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545526",
+      "match_date_utc": "2027-01-09",
+      "start_time_utc": "2027-01-09T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Hobart Hurricanes",
+        "Adelaide Strikers"
+      ],
+      "venue": "University of Tasmania Stadium",
+      "venue_location": "University of Tasmania Stadium, Launceston, Australia",
+      "city": "Launceston",
+      "match_name": "HH vs AS, 29th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-adelaide-strikers-29th-match-1545526/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545527",
+      "match_date_utc": "2027-01-10",
+      "start_time_utc": "2027-01-10T03:10:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Sixers",
+        "Perth Scorchers"
+      ],
+      "venue": "Sydney Cricket Ground",
+      "venue_location": "Sydney Cricket Ground, Australia",
+      "city": "Sydney",
+      "match_name": "SS vs PS, 30th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-perth-scorchers-30th-match-1545527/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545528",
+      "match_date_utc": "2027-01-10",
+      "start_time_utc": "2027-01-10T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Renegades",
+        "Brisbane Heat"
+      ],
+      "venue": "Junction Oval",
+      "venue_location": "Junction Oval, Melbourne, Australia",
+      "city": "Melbourne",
+      "match_name": "MR vs BH, 31st Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-renegades-vs-brisbane-heat-31st-match-1545528/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545529",
+      "match_date_utc": "2027-01-11",
+      "start_time_utc": "2027-01-11T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Thunder",
+        "Melbourne Stars"
+      ],
+      "venue": "Manuka Oval",
+      "venue_location": "Manuka Oval, Canberra, Australia",
+      "city": "Canberra",
+      "match_name": "ST vs MS, 32nd Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-melbourne-stars-32nd-match-1545529/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545530",
+      "match_date_utc": "2027-01-12",
+      "start_time_utc": "2027-01-12T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Adelaide Strikers",
+        "Hobart Hurricanes"
+      ],
+      "venue": "Adelaide Oval",
+      "venue_location": "Adelaide Oval, Australia",
+      "city": "Adelaide",
+      "match_name": "AS vs HH, 33rd Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-hobart-hurricanes-33rd-match-1545530/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545531",
+      "match_date_utc": "2027-01-13",
+      "start_time_utc": "2027-01-13T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Perth Scorchers",
+        "Melbourne Renegades"
+      ],
+      "venue": "Perth Stadium",
+      "venue_location": "Perth Stadium, Australia",
+      "city": "Perth",
+      "match_name": "PS vs MR, 34th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-melbourne-renegades-34th-match-1545531/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545532",
+      "match_date_utc": "2027-01-14",
+      "start_time_utc": "2027-01-14T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Stars",
+        "Hobart Hurricanes"
+      ],
+      "venue": "Melbourne Cricket Ground",
+      "venue_location": "Melbourne Cricket Ground, Australia",
+      "city": "Melbourne",
+      "match_name": "MS vs HH, 35th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-stars-vs-hobart-hurricanes-35th-match-1545532/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545533",
+      "match_date_utc": "2027-01-15",
+      "start_time_utc": "2027-01-15T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Sydney Sixers",
+        "Sydney Thunder"
+      ],
+      "venue": "Sydney Cricket Ground",
+      "venue_location": "Sydney Cricket Ground, Australia",
+      "city": "Sydney",
+      "match_name": "SS vs ST, 36th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-sydney-thunder-36th-match-1545533/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545534",
+      "match_date_utc": "2027-01-16",
+      "start_time_utc": "2027-01-16T05:00:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Adelaide Strikers",
+        "Perth Scorchers"
+      ],
+      "venue": "Adelaide Oval",
+      "venue_location": "Adelaide Oval, Australia",
+      "city": "Adelaide",
+      "match_name": "AS vs PS, 37th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-perth-scorchers-37th-match-1545534/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545535",
+      "match_date_utc": "2027-01-16",
+      "start_time_utc": "2027-01-16T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Melbourne Renegades",
+        "Melbourne Stars"
+      ],
+      "venue": "Melbourne Cricket Ground",
+      "venue_location": "Melbourne Cricket Ground, Australia",
+      "city": "Melbourne",
+      "match_name": "MR vs MS, 38th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-renegades-vs-melbourne-stars-38th-match-1545535/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545536",
+      "match_date_utc": "2027-01-17",
+      "start_time_utc": "2027-01-17T02:40:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Hobart Hurricanes",
+        "Sydney Sixers"
+      ],
+      "venue": "Bellerive Oval",
+      "venue_location": "Bellerive Oval, Hobart, Australia",
+      "city": "Hobart",
+      "match_name": "HH vs SS, 39th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-sydney-sixers-39th-match-1545536/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545537",
+      "match_date_utc": "2027-01-17",
+      "start_time_utc": "2027-01-17T08:15:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "Brisbane Heat",
+        "Sydney Thunder"
+      ],
+      "venue": "Brisbane Cricket Ground",
+      "venue_location": "Brisbane Cricket Ground, Woolloongabba, Brisbane, Australia",
+      "city": "Brisbane",
+      "match_name": "BH vs ST, 40th Match, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-sydney-thunder-40th-match-1545537/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545538",
+      "match_date_utc": "2027-01-19",
+      "start_time_utc": "2027-01-19T00:00:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "TBA",
+        "TBA"
+      ],
+      "venue": "",
+      "venue_location": "",
+      "city": "",
+      "match_name": "TBA vs TBA, Qualifier, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/tba-vs-tba-qualifier-1545538/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545539",
+      "match_date_utc": "2027-01-20",
+      "start_time_utc": "2027-01-20T00:00:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "TBA",
+        "TBA"
+      ],
+      "venue": "",
+      "venue_location": "",
+      "city": "",
+      "match_name": "TBA vs TBA, Knockout, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/tba-vs-tba-knockout-1545539/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545540",
+      "match_date_utc": "2027-01-23",
+      "start_time_utc": "2027-01-23T00:00:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "TBA",
+        "TBA"
+      ],
+      "venue": "",
+      "venue_location": "",
+      "city": "",
+      "match_name": "TBA vs TBA, Challenger, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/tba-vs-tba-challenger-1545540/live-cricket-score",
+      "source": "espncricinfo"
+    },
+    {
+      "match_id": "1545541",
+      "match_date_utc": "2027-01-26",
+      "start_time_utc": "2027-01-26T00:00:00Z",
+      "downloads": {
+        "espncricinfo": false,
+        "cricsheet": false
+      },
+      "verification_outcome": "notrun",
+      "teams": [
+        "TBA",
+        "TBA"
+      ],
+      "venue": "",
+      "venue_location": "",
+      "city": "",
+      "match_name": "TBA vs TBA, Final, Big Bash League",
+      "match_status": null,
+      "match_url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/tba-vs-tba-final-1545541/live-cricket-score",
+      "source": "espncricinfo"
+    }
+  ]
+}
