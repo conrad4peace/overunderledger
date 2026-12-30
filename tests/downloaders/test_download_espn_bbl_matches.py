@@ -1,5 +1,6 @@
 import importlib.util
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "downloaders" / "download_espn_bbl_matches.py"
@@ -39,27 +40,51 @@ class AnalyseCoreRefsTests(unittest.TestCase):
 
 class SelectMatchesTests(unittest.TestCase):
     def setUp(self):
+        self.now = datetime(2026, 12, 31, 0, 0, tzinfo=timezone.utc)
         self.fixture = {
             "matches": [
-                {"match_id": "100", "match_status": "RESULT", "downloads": {"espncricinfo": False}},
-                {"match_id": "101", "match_status": "RESULT", "downloads": {"espncricinfo": True}},
-                {"match_id": "102", "match_status": "UPCOMING", "downloads": {"espncricinfo": False}},
-                {"match_id": "103", "match_status": "RESULT", "downloads": {}},
+                {"match_id": "100", "start_time_utc": "2026-12-30T08:00:00Z",
+                 "match_status": None, "downloads": {"espncricinfo": False}},
+                {"match_id": "101", "start_time_utc": "2026-12-29T08:00:00Z",
+                 "match_status": "RESULT", "downloads": {"espncricinfo": True}},
+                {"match_id": "102", "start_time_utc": "2027-01-01T08:00:00Z",
+                 "match_status": "UPCOMING", "downloads": {"espncricinfo": False}},
+                {"match_id": "103", "start_time_utc": "2026-12-28T08:00:00Z",
+                 "match_status": "UPCOMING", "downloads": {}},
+                {"match_id": "104", "start_time_utc": "2026-12-30T08:00:00Z",
+                 "match_status": "RESULT", "downloads": {"espncricinfo": False}},
             ]
         }
 
-    def test_selects_only_completed_false_or_missing_flags(self):
-        selected = module.select_matches(self.fixture)
-        self.assertEqual([row["match_id"] for row in selected], ["100", "103"])
+    def test_selects_started_matches_regardless_of_match_status(self):
+        selected = module.select_matches(self.fixture, now=self.now)
+        self.assertEqual([row["match_id"] for row in selected], ["103", "100", "104"])
 
-    def test_match_id_filter_still_obeys_completion_and_flag(self):
-        self.assertEqual([row["match_id"] for row in module.select_matches(self.fixture, "100")], ["100"])
-        self.assertEqual(module.select_matches(self.fixture, "101"), [])
-        self.assertEqual(module.select_matches(self.fixture, "102"), [])
+    def test_future_matches_are_not_selected(self):
+        selected = module.select_matches(self.fixture, now=self.now)
+        self.assertNotIn("102", [row["match_id"] for row in selected])
+
+    def test_downloaded_matches_are_not_selected(self):
+        selected = module.select_matches(self.fixture, now=self.now)
+        self.assertNotIn("101", [row["match_id"] for row in selected])
+
+    def test_match_id_filter_still_obeys_start_time_and_download_flag(self):
+        self.assertEqual([row["match_id"] for row in module.select_matches(self.fixture, "100", self.now)], ["100"])
+        self.assertEqual(module.select_matches(self.fixture, "101", self.now), [])
+        self.assertEqual(module.select_matches(self.fixture, "102", self.now), [])
 
     def test_unknown_match_id_fails(self):
         with self.assertRaises(RuntimeError):
-            module.select_matches(self.fixture, "999")
+            module.select_matches(self.fixture, "999", self.now)
+
+    def test_invalid_or_timezone_naive_start_time_fails(self):
+        for value in ("not-a-date", "2026-12-30T08:00:00"):
+            fixture = {"matches": [{"match_id": "200", "start_time_utc": value}]}
+            with self.subTest(value=value), self.assertRaises(RuntimeError):
+                module.select_matches(fixture, now=self.now)
+
+    def test_fixture_counts(self):
+        self.assertEqual(module.fixture_counts(self.fixture, self.now), (5, 1, 3, 1))
 
 
 if __name__ == "__main__":

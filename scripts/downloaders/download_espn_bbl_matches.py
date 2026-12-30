@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Download raw ESPN Core API data for completed Men's BBL matches.
+"""Download raw ESPN Core API data for BBL matches whose scheduled start has passed.
 
-The fixture is the source of truth for match IDs and per-provider download flags.
-Only matches with match_status == RESULT and downloads.espncricinfo != true are
-selected. Raw ESPN responses are preserved under data/working/unverified; this
-script does not extract a canonical scorecard or publish website data.
+The fixture is the source of truth for match IDs, scheduled start times and
+per-provider download flags. Match status is deliberately ignored. Matches
+whose start_time_utc is in the past (or present) and whose ESPN download flag
+is not true are selected. Raw ESPN responses are preserved under
+data/working/unverified; this script does not extract a canonical scorecard
+or publish website data.
 
 Run from the repository root:
     python3 scripts/downloaders/download_espn_bbl_matches.py
@@ -245,8 +247,31 @@ def replace_directory(staging_dir: Path, destination: Path) -> None:
         shutil.rmtree(backup)
 
 
-def select_matches(fixture: dict[str, Any], match_id_filter: str | None = None) -> list[dict[str, Any]]:
-    """Select completed fixture matches whose ESPN download flag is not true."""
+def parse_start_time(match: dict[str, Any]) -> datetime:
+    """Parse a fixture start time and return an aware UTC datetime."""
+    match_id = safe_match_id(match)
+    value = match.get("start_time_utc")
+    if not isinstance(value, str) or not value.strip():
+        raise RuntimeError(f"Match {match_id} has no valid start_time_utc")
+    try:
+        start_time = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise RuntimeError(f"Match {match_id} has invalid start_time_utc: {value!r}") from exc
+    if start_time.tzinfo is None or start_time.utcoffset() is None:
+        raise RuntimeError(f"Match {match_id} start_time_utc must include a timezone: {value!r}")
+    return start_time.astimezone(timezone.utc)
+
+
+def select_matches(
+    fixture: dict[str, Any],
+    match_id_filter: str | None = None,
+    now: datetime | None = None,
+) -> list[dict[str, Any]]:
+    """Select started matches that do not yet have a successful ESPN download."""
+    current_time = now or datetime.now(timezone.utc)
+    if current_time.tzinfo is None or current_time.utcoffset() is None:
+        raise ValueError("now must be timezone-aware")
+    current_time = current_time.astimezone(timezone.utc)
     selected: list[dict[str, Any]] = []
     known_ids: set[str] = set()
     for item in fixture.get("matches", []):
@@ -256,18 +281,52 @@ def select_matches(fixture: dict[str, Any], match_id_filter: str | None = None) 
         known_ids.add(match_id)
         if match_id_filter and match_id != match_id_filter:
             continue
-        if str(item.get("match_status") or "").upper() != "RESULT":
+        if parse_start_time(item) > current_time:
             continue
         if (item.get("downloads") or {}).get("espncricinfo") is True:
             continue
         selected.append(item)
     if match_id_filter and match_id_filter not in known_ids:
         raise RuntimeError(f"Match ID {match_id_filter} was not found in the fixture")
-    return selected
+    return sorted(selected, key=parse_start_time)
+
+
+def fixture_counts(fixture: dict[str, Any], now: datetime | None = None) -> tuple[int, int, int, int]:
+    """Return total, downloaded, eligible-for-download and future-scheduled counts."""
+    current_time = now or datetime.now(timezone.utc)
+    if current_time.tzinfo is None or current_time.utcoffset() is None:
+        raise ValueError("now must be timezone-aware")
+    current_time = current_time.astimezone(timezone.utc)
+    matches = [item for item in fixture.get("matches", []) if isinstance(item, dict)]
+    downloaded = sum((item.get("downloads") or {}).get("espncricinfo") is True for item in matches)
+    scheduled = sum(parse_start_time(item) > current_time for item in matches)
+    selected = len(select_matches(fixture, now=current_time))
+    return len(fixture.get("matches", [])), downloaded, selected, scheduled
+
+
+def print_match_lists(fixture: dict[str, Any]) -> None:
+    """Print fixture matches grouped by their current ESPN download flag."""
+    matches = [item for item in fixture.get("matches", []) if isinstance(item, dict)]
+    downloaded = [item for item in matches if (item.get("downloads") or {}).get("espncricinfo") is True]
+    not_downloaded = [item for item in matches if (item.get("downloads") or {}).get("espncricinfo") is not True]
+
+    def describe(item: dict[str, Any]) -> str:
+        return f"{safe_match_id(item)}: {item.get('match_name', '')}".rstrip()
+
+    print("Matches downloaded:")
+    for item in downloaded:
+        print(f"  {describe(item)}")
+    if not downloaded:
+        print("  None")
+    print("Matches not downloaded:")
+    for item in not_downloaded:
+        print(f"  {describe(item)}")
+    if not not_downloaded:
+        print("  None")
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Download raw ESPN Core API data for completed Men's BBL matches.")
+    parser = argparse.ArgumentParser(description="Download raw ESPN Core API data for BBL matches whose scheduled start has passed.")
     parser.add_argument("--fixture", type=Path, default=DEFAULT_FIXTURE)
     parser.add_argument("--working-dir", type=Path, default=DEFAULT_WORKING)
     parser.add_argument("--match-id", help="Process only this fixture match ID.")
@@ -286,15 +345,18 @@ def main() -> int:
             raise RuntimeError("Fixture series_id must be numeric.")
         selected = select_matches(fixture, args.match_id)
 
-        completed_count = sum(str(m.get("match_status") or "").upper() == "RESULT" for m in fixture["matches"] if isinstance(m, dict))
-        print(f"Fixture matches: {len(fixture['matches'])} | completed: {completed_count} | selected for ESPN download: {len(selected)}")
-        if not selected:
-            print("No completed matches with downloads.espncricinfo != true require downloading.")
-            return 0
         if args.dry_run:
+            total, downloaded, eligible, scheduled = fixture_counts(fixture)
+            print(f"Total fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {eligible}  | Matches scheduled to be played: {scheduled}")
             for item in selected:
                 print(f"  WOULD DOWNLOAD {safe_match_id(item)}: {item.get('match_name', '')}")
             print("DRY RUN: no network requests, files or fixture flags were changed.")
+            print_match_lists(fixture)
+            return 0
+        if not selected:
+            total, downloaded, eligible, scheduled = fixture_counts(fixture)
+            print(f"Total fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {eligible}  | Matches scheduled to be played: {scheduled}")
+            print_match_lists(fixture)
             return 0
 
         session = requests.Session()
@@ -329,7 +391,9 @@ def main() -> int:
                 time.sleep(args.delay)
 
         atomic_write_json(args.fixture, fixture)
-        print(f"\nSummary: {successes} successful, {failures} failed, {len(fixture['matches'])-len(selected)} skipped")
+        total, downloaded, eligible, scheduled = fixture_counts(fixture)
+        print(f"\nTotal fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {eligible}  | Matches scheduled to be played: {scheduled}")
+        print_match_lists(fixture)
         print("Provider flag semantics: true means the complete raw ESPN Core event feed was retrieved; it does not mean extracted or verified.")
         return 0 if failures == 0 else 1
     except (OSError, RuntimeError, ValueError) as exc:
