@@ -354,8 +354,8 @@ def main() -> int:
             print_match_lists(fixture)
             return 0
         if not selected:
-            total, downloaded, eligible, scheduled = fixture_counts(fixture)
-            print(f"Total fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {eligible}  | Matches scheduled to be played: {scheduled}")
+            total, downloaded, _, scheduled = fixture_counts(fixture)
+            print(f"Total fixture matches: {total} | Matches downloaded: {downloaded} | Matches selected for ESPN download: {len(selected)}  | Matches scheduled to be played: {scheduled}")
             print_match_lists(fixture)
             return 0
 
