@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
 """Extract ESPN BBL match metadata into the canonical Cricket-T20 schema.
 
-Version: Beta-1
+Version: Beta-2
 
-Beta-1 deliberately populates match and competition metadata only. The
-team_stats, sources and notes fields are emitted as JSON null, as requested.
-This is an intentionally partial document and does not yet validate against
-the current schema, which requires team_stats and sources to be arrays.
+Beta-2 adds team totals, participating-player identity and source provenance.
+Player prop-line stats remain intentionally unpopulated in this version.
 
 Run from the repository root:
     python3 scripts/extractors/extractor_espn_bbl_matches.py
@@ -21,6 +19,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from datetime import datetime, timezone
 from typing import Any
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
@@ -118,6 +117,149 @@ def build_result(competition: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     }
 
 
+def integer_value(value: Any, label: str) -> int:
+    """Convert an ESPN numeric value to a non-negative integer."""
+    try:
+        result = int(value)
+    except (TypeError, ValueError) as exc:
+        raise ExtractionError(f"Missing or invalid {label}: {value!r}") from exc
+    if result < 0:
+        raise ExtractionError(f"Negative {label}: {result}")
+    return result
+
+
+def line_stat(line: dict[str, Any], stat_name: str) -> int | None:
+    """Find a named numeric statistic in an ESPN competitor innings line."""
+    statistics = line.get("statistics") or {}
+    for category in statistics.get("categories") or []:
+        for stat in category.get("stats") or []:
+            if stat.get("name") == stat_name:
+                value = stat.get("value")
+                if value is not None and value != "":
+                    return integer_value(value, f"innings {stat_name}")
+    return None
+
+
+def line_balls(line: dict[str, Any]) -> int:
+    """Return legal balls from ESPN's innings statistics, never decimal overs."""
+    value = line_stat(line, "balls")
+    if value is not None:
+        return value
+    overs = line.get("overs")
+    if isinstance(overs, (int, float)):
+        whole, fraction = divmod(float(overs), 1)
+        remainder = int(round(fraction * 10))
+        if remainder > 5:
+            raise ExtractionError(f"Invalid cricket over notation: {overs!r}")
+        return int(whole) * 6 + remainder
+    raise ExtractionError("ESPN innings line is missing legal-ball count")
+
+
+def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -> list[dict[str, Any]]:
+    """Build team aggregates and participating-player identities from ESPN summary."""
+    competitors = competition.get("competitors")
+    if not isinstance(competitors, list) or len(competitors) != 2:
+        raise ExtractionError(f"Expected two competing teams for Cricket-T20 match {match_id}")
+    if not isinstance(rosters, list):
+        raise ExtractionError(f"ESPN summary has no rosters array for {match_id}")
+
+    roster_by_team: dict[str, dict[str, Any]] = {}
+    for roster in rosters:
+        if isinstance(roster, dict):
+            team_id = str((roster.get("team") or {}).get("id") or "")
+            if team_id:
+                roster_by_team[team_id] = roster
+
+    team_lines: dict[str, list[dict[str, Any]]] = {}
+    team_names: dict[str, str] = {}
+    for competitor in competitors:
+        team = competitor.get("team") or {}
+        team_id = str(competitor.get("id") or team.get("id") or "")
+        team_name = team.get("displayName") or team.get("name")
+        if not team_id or not isinstance(team_name, str) or not team_name.strip():
+            raise ExtractionError(f"ESPN competitor is missing team ID/name for {match_id}")
+        team_names[team_id] = team_name.strip()
+        lines = competitor.get("linescores")
+        if not isinstance(lines, list):
+            raise ExtractionError(f"ESPN competitor {team_id} has no innings linescores")
+        team_lines[team_id] = [line for line in lines if isinstance(line, dict)]
+
+    team_ids = list(team_names)
+    output: list[dict[str, Any]] = []
+    for team_id in team_ids:
+        opponent_id = next(other for other in team_ids if other != team_id)
+        batting_candidates = [line for line in team_lines[team_id]
+                              if line.get("runs") is not None and integer_value(line["runs"], "team runs") > 0]
+        bowling_candidates = [line for line in team_lines[opponent_id]
+                              if line.get("runs") is not None and integer_value(line["runs"], "opponent runs") > 0]
+        if len(batting_candidates) != 1 or len(bowling_candidates) != 1:
+            raise ExtractionError(f"Could not identify one batting innings per team for {match_id}")
+        batting, bowling = batting_candidates[0], bowling_candidates[0]
+
+        roster = roster_by_team.get(team_id)
+        if roster is None or not isinstance(roster.get("roster"), list):
+            raise ExtractionError(f"ESPN summary has no usable roster for team {team_id} in {match_id}")
+        players: list[dict[str, Any]] = []
+        seen_player_ids: set[str] = set()
+        for entry in roster["roster"]:
+            if not isinstance(entry, dict):
+                continue
+            started = entry.get("starter") is True
+            substituted_in = entry.get("subbedIn") is True
+            if not (started or substituted_in):
+                continue
+            athlete = entry.get("athlete") or {}
+            player_id = str(athlete.get("id") or "").strip()
+            player_name = athlete.get("displayName") or athlete.get("name")
+            if not player_id or not isinstance(player_name, str) or not player_name.strip():
+                raise ExtractionError(f"Participating player is missing ID/name for team {team_id}")
+            if player_id in seen_player_ids:
+                continue
+            seen_player_ids.add(player_id)
+            players.append({"player_id": player_id, "player_name": player_name.strip(),
+                            "team_position": "starting" if started else "substitute"})
+        if not players:
+            raise ExtractionError(f"No participating players found for team {team_id} in {match_id}")
+
+        output.append({
+            "team_id": team_id,
+            "team_name": team_names[team_id],
+            "team_stats": {
+                "total_runs": integer_value(batting.get("runs"), "team total runs"),
+                "total_balls": line_balls(batting),
+                "total_wickets": integer_value(bowling.get("wickets"), "team wickets taken"),
+                "total_overs": line_balls(bowling),
+            },
+            "players": players,
+        })
+    return output
+
+
+def build_sources(match_id: str, raw_dir: Path, core: dict[str, Any], summary_path: Path) -> list[dict[str, Any]]:
+    """Build provenance from the downloader manifest and preserved raw files."""
+    manifest_path = raw_dir / match_id / "raw" / "download_manifest.json"
+    manifest = read_json(manifest_path)
+    retrieved_at = manifest.get("retrieved_at_utc") or core.get("retrieved_at_utc")
+    if not isinstance(retrieved_at, str) or not retrieved_at.strip():
+        raise ExtractionError(f"Download provenance has no retrieved_at_utc for {match_id}")
+    try:
+        parsed = datetime.fromisoformat(retrieved_at.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ExtractionError(f"Invalid retrieved_at_utc for {match_id}: {retrieved_at!r}") from exc
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        raise ExtractionError(f"retrieved_at_utc must include a timezone for {match_id}")
+    series_id = str(core.get("series_id") or manifest.get("series_id") or "")
+    source_url = (f"https://site.api.espn.com/apis/site/v2/sports/cricket/{series_id}/summary?event={match_id}"
+                  if series_id else None)
+    return [{
+        "provider": str(manifest.get("provider") or "espncricinfo"),
+        "provider_match_id": str(manifest.get("match_id") or match_id),
+        "retrieved_at_utc": parsed.astimezone(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "source_url": source_url,
+        "source_file": str(summary_path.relative_to(REPOSITORY_ROOT)),
+    }]
+
+
 def extract_one(
     fixture_match: dict[str, Any],
     raw_dir: Path,
@@ -156,6 +298,7 @@ def extract_one(
         competing_teams.append({"team_id": team_id, "team_name": team_name.strip()})
 
     match_status, result = build_result(competition)
+    team_stats = build_team_stats(competition, summary.get("rosters"), match_id)
     game_info = summary.get("gameInfo") or {}
     venue = game_info.get("venue") or {}
     address = venue.get("address") or {}
@@ -204,9 +347,9 @@ def extract_one(
             },
             "competing_teams": competing_teams,
         },
-        "team_stats": None,
-        "sources": None,
-        "notes": None,
+        "team_stats": team_stats,
+        "sources": build_sources(match_id, raw_dir, core, summary_path),
+        "notes": ["Player prop-line stats are intentionally omitted in Beta-2."],
     }
 
     if not output["season"] or output["season"] == "None":
