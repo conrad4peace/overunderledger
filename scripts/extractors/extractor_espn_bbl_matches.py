@@ -250,9 +250,9 @@ def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -
             "team_name": team_names[team_id],
             "team_stats": {
                 "total_runs": integer_value(batting.get("runs"), "team total runs"),
-                "total_balls": line_balls(batting),
+                "total_balls_batting": line_balls(batting),
                 "total_wickets": integer_value(bowling.get("wickets"), "team wickets taken"),
-                "total_overs": bowling_balls,
+                "total_balls_bowling": bowling_balls,
             },
             "players": players,
         })
