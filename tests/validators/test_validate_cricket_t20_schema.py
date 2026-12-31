@@ -79,21 +79,25 @@ class CricketT20CanonicalSchemaTests(unittest.TestCase):
         )
 
         failures: list[str] = []
+        invalid_files = 0
         for path in self.match_files:
             with self.subTest(match_file=str(path.relative_to(REPOSITORY_ROOT))):
                 try:
                     with path.open("r", encoding="utf-8") as handle:
                         document = json.load(handle)
                 except (OSError, json.JSONDecodeError) as exc:
-                    failures.append(f"{path.name}: cannot read valid JSON: {exc}")
+                    invalid_files += 1
+                    failures.append(f"{path.parent.name}: cannot read valid JSON: {exc}")
                     continue
 
                 if not isinstance(document, dict):
-                    failures.append(f"{path.name}: top-level JSON value is not an object")
+                    invalid_files += 1
+                    failures.append(f"{path.parent.name}: top-level JSON value is not an object")
                     continue
 
                 errors = validation_errors(self.validator, document)
                 if errors:
+                    invalid_files += 1
                     match_id = document.get("match", {}).get("match_id", path.parent.name)
                     failures.extend(
                         f"Match {match_id} ({path.name}) — {message}"
@@ -102,7 +106,7 @@ class CricketT20CanonicalSchemaTests(unittest.TestCase):
 
         print(
             f"\nCricket-T20 schema validation: "
-            f"{len(self.match_files) - len({line.split(' — ')[0] for line in failures})} "
+            f"{len(self.match_files) - invalid_files} "
             f"valid file(s) out of {len(self.match_files)} discovered."
         )
         if failures:
