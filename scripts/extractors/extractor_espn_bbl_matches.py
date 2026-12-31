@@ -55,11 +55,12 @@ def ref_id(value: Any) -> str | None:
     return ref.rstrip("/").rsplit("/", 1)[-1]
 
 
-def parse_match_number(value: Any) -> str | None:
+def parse_match_number(value: Any) -> int | None:
+    """Extract the numeric match number without an ordinal suffix."""
     if not isinstance(value, str):
         return None
-    match = re.search(r"\b(\d+(?:st|nd|rd|th))\s+Match\b", value, re.IGNORECASE)
-    return match.group(1) if match else None
+    match = re.search(r"\b(\d+)(?:st|nd|rd|th)\s+Match\b", value, re.IGNORECASE)
+    return int(match.group(1)) if match else None
 
 
 def parse_score(score: Any) -> int | None:
