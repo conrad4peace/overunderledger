@@ -201,18 +201,18 @@ $defs:
   PropLines-Team-Cricket-T20:
     type: object
     additionalProperties: false
-    required: [total_runs, total_balls, total_wickets, total_overs]
+    required: [total_runs, total_balls_batting, total_wickets, total_balls_bowling]
     properties:
       total_runs: { type: integer, minimum: 0 }
-      total_balls:
+      total_balls_batting:
         type: integer
         minimum: 0
-        description: Legal balls faced by the team.
+        description: Legal balls faced by the team while batting.
       total_wickets:
         type: integer
         minimum: 0
         description: Wickets taken by the team while bowling.
-      total_overs:
+      total_balls_bowling:
         type: integer
         minimum: 0
-        description: Authoritative legal balls bowled by the team, not decimal overs.
+        description: Authoritative legal balls delivered by the team while bowling.
