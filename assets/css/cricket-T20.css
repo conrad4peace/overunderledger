@@ -1,0 +1,366 @@
+/* Over Under Ledger — Cricket-T20 presentation
+   Static presentation only. No JavaScript or provider-specific assumptions. */
+
+:root {
+  color-scheme: light;
+  --oul-ink: #202a35;
+  --oul-muted: #687582;
+  --oul-navy: #183247;
+  --oul-line: #d9e0e5;
+  --oul-line-strong: #aebbc5;
+  --oul-surface: #ffffff;
+  --oul-page: #f4f6f7;
+  --oul-row-alt: #f7f9fa;
+  --oul-green: #dff1e6;
+  --oul-green-border: #8ebda0;
+  --oul-red: #fbe4e3;
+  --oul-red-border: #d9a09d;
+  --oul-radius: 10px;
+  --oul-shadow: 0 2px 10px rgb(24 50 71 / 6%);
+  font-family: Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  min-width: 320px;
+  background: var(--oul-page);
+}
+
+body {
+  margin: 0;
+  color: var(--oul-ink);
+  background: var(--oul-page);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.competition-page {
+  width: min(100% - 36px, 1600px);
+  margin: 0 auto;
+  padding: 28px 0 56px;
+}
+
+.competition-header {
+  position: relative;
+  margin: 0 0 22px;
+  padding: 22px 26px 19px;
+  overflow: hidden;
+  color: #fff;
+  background: var(--oul-navy);
+  border-radius: 13px;
+  box-shadow: var(--oul-shadow);
+}
+
+.competition-header::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  content: "";
+  background: linear-gradient(90deg, #d83b3b 0 49%, #fff 49% 51%, #379765 51% 100%);
+}
+
+.competition-header h1 {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.season-label {
+  margin: 7px 0 0;
+  color: #d7e0e7;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+/* The controls container is intentionally ready for the next UI increment. */
+.competition-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.team-tables {
+  display: grid;
+  gap: 22px;
+}
+
+.team-section {
+  min-width: 0;
+  padding: 17px 18px 20px;
+  background: var(--oul-surface);
+  border: 1px solid var(--oul-line);
+  border-radius: var(--oul-radius);
+  box-shadow: var(--oul-shadow);
+}
+
+.team-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 13px;
+  color: var(--oul-navy);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.team-heading::before {
+  width: 4px;
+  height: 21px;
+  flex: 0 0 4px;
+  content: "";
+  background: linear-gradient(to bottom, #d83b3b 0 49%, #379765 51% 100%);
+  border-radius: 3px;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: #b9c4cc #eef1f3;
+  scrollbar-width: thin;
+  border: 1px solid var(--oul-line);
+  border-radius: 8px;
+}
+
+.match-stat-table {
+  width: max-content;
+  min-width: 100%;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.match-stat-table th,
+.match-stat-table td {
+  padding: 7px 5px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.match-heading-row th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  height: 38px;
+  color: #fff;
+  background: var(--oul-navy);
+  border-bottom: 1px solid #29475e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.match-heading-row .player-heading {
+  left: 0;
+  z-index: 5;
+  min-width: 174px;
+  text-align: left;
+  padding-left: 14px;
+  border-right: 1px solid #486174;
+}
+
+.match-heading {
+  min-width: 300px;
+  letter-spacing: 0.015em;
+}
+
+.match-heading time {
+  display: inline-block;
+}
+
+.stat-heading-row th {
+  position: sticky;
+  top: 38px;
+  z-index: 2;
+  min-width: 50px;
+  height: 34px;
+  color: #344553;
+  background: #eaf0f3;
+  border-bottom: 2px solid var(--oul-line-strong);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.stat-heading-row .stat-heading:nth-child(6n + 2) {
+  border-left: 2px solid var(--oul-line-strong);
+}
+
+.player-name {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 174px;
+  max-width: 220px;
+  padding-left: 14px !important;
+  color: #273744;
+  background: #fff;
+  border-right: 1px solid var(--oul-line);
+  text-align: left !important;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.player-row:nth-child(even) .player-name,
+.player-row:nth-child(even) .stat-cell {
+  background-color: var(--oul-row-alt);
+}
+
+.player-row th,
+.player-row td {
+  height: 39px;
+  border-bottom: 1px dashed #d8dfe4;
+}
+
+.player-row:last-child th,
+.player-row:last-child td {
+  border-bottom: 0;
+}
+
+.stat-cell {
+  min-width: 50px;
+  padding: 5px 4px !important;
+  color: #293945;
+  background: #fff;
+  font-size: 12px;
+}
+
+.stat-value {
+  display: inline-flex;
+  min-width: 34px;
+  min-height: 25px;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 6px;
+  background: #fff;
+  border: 1px solid #e0e5e8;
+  border-radius: 5px;
+  line-height: 1.1;
+}
+
+.stat-cell[data-state="dnb"] .stat-value {
+  color: #8a949c;
+  background: #f1f3f4;
+  border-color: #e5e8ea;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+
+.stat-cell[data-state="missing"] .stat-value {
+  visibility: hidden;
+}
+
+/* Threshold classes can be applied by the later, deliberately small JS layer. */
+.stat-cell.is-over .stat-value,
+.stat-cell[data-result="over"] .stat-value {
+  color: #205c3b;
+  background: var(--oul-green);
+  border-color: var(--oul-green-border);
+  font-weight: 700;
+}
+
+.stat-cell.is-under .stat-value,
+.stat-cell[data-result="under"] .stat-value {
+  color: #8b3431;
+  background: var(--oul-red);
+  border-color: var(--oul-red-border);
+  font-weight: 700;
+}
+
+.stat-cell.is-equal .stat-value,
+.stat-cell[data-result="equal"] .stat-value {
+  color: #344553;
+  background: #fff;
+  border-color: #cbd4da;
+}
+
+/* Keep the player identity visible while wide match history scrolls horizontally. */
+@media (max-width: 760px) {
+  .competition-page {
+    width: calc(100% - 20px);
+    padding-top: 12px;
+  }
+
+  .competition-header {
+    padding: 18px 18px 17px;
+    border-radius: 10px;
+  }
+
+  .team-section {
+    padding: 13px 10px 14px;
+  }
+
+  .team-heading {
+    font-size: 17px;
+  }
+
+  .match-heading-row .player-heading,
+  .player-name {
+    min-width: 142px;
+    max-width: 142px;
+  }
+
+  .match-heading {
+    min-width: 276px;
+  }
+
+  .match-stat-table th,
+  .match-stat-table td {
+    padding-right: 3px;
+    padding-left: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .table-scroll {
+    scroll-behavior: smooth;
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+
+  .competition-page {
+    width: 100%;
+    padding: 0;
+  }
+
+  .competition-header,
+  .team-section {
+    box-shadow: none;
+  }
+
+  .table-scroll {
+    overflow: visible;
+  }
+
+  .match-stat-table {
+    width: 100%;
+    font-size: 9px;
+  }
+
+  .match-heading-row th,
+  .stat-heading-row th,
+  .player-name {
+    position: static;
+  }
+
+  .team-section {
+    break-inside: avoid;
+  }
+}
