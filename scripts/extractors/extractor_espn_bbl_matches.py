@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract ESPN BBL match metadata into the canonical Cricket-T20 schema.
 
-Version: Beta-2
+Version: Beta-3
 
 Beta-2 adds team totals, participating-player identity and source provenance.
 Player prop-line stats remain intentionally unpopulated in this version.
@@ -141,18 +141,36 @@ def line_stat(line: dict[str, Any], stat_name: str) -> int | None:
 
 
 def line_balls(line: dict[str, Any]) -> int:
-    """Return legal balls from ESPN's innings statistics, never decimal overs."""
+    """Return actual legal balls from ESPN's explicit balls statistic.
+
+    ESPN's top-level overs value can represent the innings allocation
+    (for example, 20 overs), rather than the number actually bowled. It must
+    not be used to calculate balls faced or bowled.
+    """
     value = line_stat(line, "balls")
-    if value is not None:
-        return value
-    overs = line.get("overs")
-    if isinstance(overs, (int, float)):
-        whole, fraction = divmod(float(overs), 1)
-        remainder = int(round(fraction * 10))
-        if remainder > 5:
-            raise ExtractionError(f"Invalid cricket over notation: {overs!r}")
-        return int(whole) * 6 + remainder
-    raise ExtractionError("ESPN innings line is missing legal-ball count")
+    if value is None:
+        raise ExtractionError("ESPN innings line is missing its actual legal-ball statistic")
+    return value
+
+
+def player_batting_position(entry: dict[str, Any], player_name: str, team_id: str) -> int:
+    """Read a player's scorecard batting position from ESPN roster linescores."""
+    positions: set[int] = set()
+    for period in entry.get("linescores") or []:
+        if not isinstance(period, dict):
+            continue
+        for line in period.get("linescores") or []:
+            if not isinstance(line, dict):
+                continue
+            value = line_stat(line, "battingPosition")
+            if value is not None and value > 0:
+                positions.add(value)
+    if len(positions) != 1:
+        raise ExtractionError(
+            f"Expected one valid ESPN battingPosition for {player_name} "
+            f"(team {team_id}); found {sorted(positions)}"
+        )
+    return positions.pop()
 
 
 def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -> list[dict[str, Any]]:
@@ -216,10 +234,16 @@ def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -
             if player_id in seen_player_ids:
                 continue
             seen_player_ids.add(player_id)
+            batting_position = player_batting_position(entry, player_name.strip(), team_id)
             players.append({"player_id": player_id, "player_name": player_name.strip(),
-                            "team_position": "starting" if started else "substitute"})
+                            "team_position": batting_position})
         if not players:
             raise ExtractionError(f"No participating players found for team {team_id} in {match_id}")
+        players.sort(key=lambda player: player["team_position"])
+
+        # The opponent's batting innings is the current team's bowling innings.
+        # Use its actual legal-ball statistic, not the allocated overs limit.
+        bowling_balls = line_balls(bowling)
 
         output.append({
             "team_id": team_id,
@@ -228,7 +252,7 @@ def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -
                 "total_runs": integer_value(batting.get("runs"), "team total runs"),
                 "total_balls": line_balls(batting),
                 "total_wickets": integer_value(bowling.get("wickets"), "team wickets taken"),
-                "total_overs": line_balls(bowling),
+                "total_overs": bowling_balls,
             },
             "players": players,
         })
@@ -349,7 +373,7 @@ def extract_one(
         },
         "team_stats": team_stats,
         "sources": build_sources(match_id, raw_dir, core, summary_path),
-        "notes": ["Player prop-line stats are intentionally omitted in Beta-2."],
+        "notes": ["Player prop-line stats are intentionally omitted in Beta-3."],
     }
 
     if not output["season"] or output["season"] == "None":
