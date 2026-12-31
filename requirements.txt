@@ -1,2 +1,4 @@
 # ESPN Core API downloader and data pipeline
 requests
+jsonschema[format]>=4.18,<5
+PyYAML>=6,<7
