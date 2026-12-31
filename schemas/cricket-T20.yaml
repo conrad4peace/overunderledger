@@ -186,18 +186,36 @@ $defs:
       "@type":
         type: string
         const: PropLines-Cricket-T20
-      runs: { type: integer, minimum: 0 }
+      runs:
+        oneOf:
+          - { type: integer, minimum: 0 }
+          - { const: DNB }
+        description: Runs scored, or DNB when the player did not bat.
       balls:
-        type: integer
-        minimum: 0
-        description: Balls faced by the player.
-      fours: { type: integer, minimum: 0 }
-      sixes: { type: integer, minimum: 0 }
-      wickets: { type: integer, minimum: 0 }
+        oneOf:
+          - { type: integer, minimum: 0 }
+          - { const: DNB }
+        description: Balls faced, or DNB when the player did not bat.
+      fours:
+        oneOf:
+          - { type: integer, minimum: 0 }
+          - { const: DNB }
+        description: Fours scored, or DNB when the player did not bat.
+      sixes:
+        oneOf:
+          - { type: integer, minimum: 0 }
+          - { const: DNB }
+        description: Sixes scored, or DNB when the player did not bat.
+      wickets:
+        oneOf:
+          - { type: integer, minimum: 0 }
+          - { const: DNB }
+        description: Wickets taken, or DNB when the player did not bowl.
       overs:
-        type: integer
-        minimum: 0
-        description: Authoritative legal balls bowled by the player, not decimal overs. Convert to cricket over notation for display.
+        oneOf:
+          - { type: integer, minimum: 0 }
+          - { const: DNB }
+        description: Authoritative legal balls bowled (not decimal overs), or DNB when the player did not bowl. Convert legal balls to cricket over notation for display.
   PropLines-Team-Cricket-T20:
     type: object
     additionalProperties: false
