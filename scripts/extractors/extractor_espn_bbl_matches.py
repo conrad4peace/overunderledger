@@ -194,8 +194,9 @@ def player_prop_stats(entry: dict[str, Any], player_name: str, team_id: str) -> 
                 if name:
                     stats[name] = stat.get("value")
 
-        batting_position = stats.get("battingPosition")
-        if batting_position is not None and integer_value(batting_position, "player batting position") > 0:
+        # ESPN assigns a battingPosition to DNB players too (often 12).
+        # The explicit batted flag, not battingPosition, determines participation.
+        if stats.get("batted") is not None and integer_value(stats.get("batted"), "player batted flag") == 1:
             if batting is not None:
                 raise ExtractionError(f"Multiple batting innings found for {player_name} (team {team_id})")
             batting = stats
