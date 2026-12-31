@@ -28,9 +28,9 @@ DEFAULT_OUTPUT = REPOSITORY_ROOT / "bbl-2026-27.html"
 PLAYER_STATS = (
     ("runs", "Runs"),
     ("balls", "Balls"),
-    ("wickets", "Wickets"),
     ("fours", "Fours"),
     ("sixes", "Sixes"),
+    ("wickets", "Wickets"),
     ("overs", "Overs"),
 )
 
