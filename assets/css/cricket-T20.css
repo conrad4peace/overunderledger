@@ -193,8 +193,9 @@ body {
   font-weight: 700;
 }
 
-.stat-heading-row .stat-heading:nth-child(6n + 2) {
-  border-left: 2px solid var(--oul-line-strong);
+/* Mark the right edge of the Runs column at the start of every match group. */
+.stat-heading-row .stat-heading:nth-child(6n + 1) {
+  border-right: 2px solid var(--oul-line-strong);
 }
 
 .player-name {
@@ -221,6 +222,13 @@ body {
 .player-row td {
   height: 39px;
   border-bottom: 1px dashed #d8dfe4;
+}
+
+/* Keep the match-group divider continuous through every player row. The
+   player-name cell is column 1, so each match's Runs cell is column 2,
+   then 8, 14, and so on. */
+.player-row .stat-cell:nth-child(6n + 2) {
+  border-right: 2px solid var(--oul-line-strong);
 }
 
 .player-row:last-child th,
