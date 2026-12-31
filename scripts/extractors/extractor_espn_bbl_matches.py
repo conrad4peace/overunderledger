@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Extract ESPN BBL match metadata into the canonical Cricket-T20 schema.
 
-Version: Beta-3
+Version: Beta-4
 
-Beta-2 adds team totals, participating-player identity and source provenance.
-Player prop-line stats remain intentionally unpopulated in this version.
+Beta-2 added team totals, participating-player identity and source provenance.
+Beta-3 corrected legal-ball aggregates and batting-order positions.
+Beta-4 populates each participating player's Cricket-T20 prop-line statistics.
 
 Run from the repository root:
     python3 scripts/extractors/extractor_espn_bbl_matches.py
@@ -173,6 +174,65 @@ def player_batting_position(entry: dict[str, Any], player_name: str, team_id: st
     return positions.pop()
 
 
+def player_prop_stats(entry: dict[str, Any], player_name: str, team_id: str) -> dict[str, Any]:
+    """Build the canonical player prop lines from ESPN roster innings statistics.
+
+    ESPN names balls faced "ballsFaced" in batting lines and legal balls bowled
+    "balls" in bowling lines. The canonical overs field stores legal balls,
+    consistent with the schema's integer representation.
+    """
+    batting: dict[str, Any] | None = None
+    bowling: dict[str, Any] | None = None
+
+    for period in entry.get("linescores") or []:
+        if not isinstance(period, dict):
+            continue
+        stats: dict[str, Any] = {}
+        for category in (period.get("statistics") or {}).get("categories") or []:
+            for stat in category.get("stats") or []:
+                name = stat.get("name")
+                if name:
+                    stats[name] = stat.get("value")
+
+        batting_position = stats.get("battingPosition")
+        if batting_position is not None and integer_value(batting_position, "player batting position") > 0:
+            if batting is not None:
+                raise ExtractionError(f"Multiple batting innings found for {player_name} (team {team_id})")
+            batting = stats
+
+        bowling_position = stats.get("bowlingPosition")
+        if bowling_position is not None and integer_value(bowling_position, "player bowling position") > 0:
+            if bowling is not None:
+                raise ExtractionError(f"Multiple bowling innings found for {player_name} (team {team_id})")
+            bowling = stats
+
+    if batting is None:
+        batting_values: dict[str, Any] = {
+            "runs": "DNB", "balls": "DNB", "fours": "DNB", "sixes": "DNB"
+        }
+    else:
+        batting_values = {
+            "runs": integer_value(batting.get("runs"), f"{player_name} batting runs"),
+            "balls": integer_value(batting.get("ballsFaced"), f"{player_name} balls faced"),
+            "fours": integer_value(batting.get("fours"), f"{player_name} fours"),
+            "sixes": integer_value(batting.get("sixes"), f"{player_name} sixes"),
+        }
+
+    if bowling is None:
+        bowling_values: dict[str, Any] = {"wickets": "DNB", "overs": "DNB"}
+    else:
+        bowling_values = {
+            "wickets": integer_value(bowling.get("wickets"), f"{player_name} bowling wickets"),
+            "overs": integer_value(bowling.get("balls"), f"{player_name} legal balls bowled"),
+        }
+
+    return {
+        "@type": "PropLines-Cricket-T20",
+        **batting_values,
+        **bowling_values,
+    }
+
+
 def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -> list[dict[str, Any]]:
     """Build team aggregates and participating-player identities from ESPN summary."""
     competitors = competition.get("competitors")
@@ -235,8 +295,12 @@ def build_team_stats(competition: dict[str, Any], rosters: Any, match_id: str) -
                 continue
             seen_player_ids.add(player_id)
             batting_position = player_batting_position(entry, player_name.strip(), team_id)
-            players.append({"player_id": player_id, "player_name": player_name.strip(),
-                            "team_position": batting_position})
+            players.append({
+                "player_id": player_id,
+                "player_name": player_name.strip(),
+                "team_position": batting_position,
+                "stats": player_prop_stats(entry, player_name.strip(), team_id),
+            })
         if not players:
             raise ExtractionError(f"No participating players found for team {team_id} in {match_id}")
         players.sort(key=lambda player: player["team_position"])
@@ -373,7 +437,7 @@ def extract_one(
         },
         "team_stats": team_stats,
         "sources": build_sources(match_id, raw_dir, core, summary_path),
-        "notes": ["Player prop-line stats are intentionally omitted in Beta-3."],
+        "notes": ["Player prop-line statistics are populated in Beta-4."],
     }
 
     if not output["season"] or output["season"] == "None":
