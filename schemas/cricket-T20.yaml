@@ -72,7 +72,9 @@ properties:
         type: [string, "null"]
         format: date-time
       match_number:
-        type: [string, "null"]
+        type: [integer, "null"]
+        minimum: 1
+        description: Numeric match number without an ordinal suffix.
       match_type:
         type: [string, "null"]
         enum: [pre-season, regular-season, finals, null]
