@@ -193,10 +193,9 @@ body {
   font-weight: 700;
 }
 
-/* The HTML gives each statistic a semantic class. Use it directly so the
-   divider sits on the right edge of Runs in every match group. */
+/* Mark the left edge of the Runs column at the start of every match group. */
 .stat-heading-row .stat-runs {
-  border-right: 2px solid var(--oul-line-strong);
+  border-left: 2px solid var(--oul-line-strong);
 }
 
 .player-name {
@@ -225,11 +224,9 @@ body {
   border-bottom: 1px dashed #d8dfe4;
 }
 
-/* Keep the match-group divider continuous through every player row. The
-   player-name cell is column 1, so each match's Runs cell is column 2,
-   then 8, 14, and so on. */
-.player-row .stat-cell:nth-child(6n + 2) {
-  border-right: 2px solid var(--oul-line-strong);
+/* Continue the match-group divider down the left edge of each Runs cell. */
+.player-row .stat-runs {
+  border-left: 2px solid var(--oul-line-strong);
 }
 
 .player-row:last-child th,
