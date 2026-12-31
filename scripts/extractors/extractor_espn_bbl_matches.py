@@ -168,9 +168,12 @@ def extract_one(
 
     match_name = fixture_match.get("match_name") or header.get("competitions", [{}])[0].get("description")
     match_number = parse_match_number(match_name)
-    league = summary.get("league") or {}
-    competition_code = str(league.get("id") or (summary.get("leagues") or [{}])[0].get("id") or "")
-    competition_name = league.get("name") or (summary.get("leagues") or [{}])[0].get("name")
+    # ESPN Site summary places league metadata under header, not at root.
+    league = header.get("league") or {}
+    leagues = header.get("leagues") or []
+    fallback_league = leagues[0] if leagues else {}
+    competition_code = str(league.get("id") or fallback_league.get("id") or "")
+    competition_name = league.get("name") or fallback_league.get("name")
     if not competition_code or not competition_name:
         raise ExtractionError(f"ESPN summary is missing competition code/name for {match_id}")
 
