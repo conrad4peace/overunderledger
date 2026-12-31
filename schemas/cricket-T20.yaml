@@ -171,9 +171,9 @@ $defs:
         type: string
         minLength: 1
       team_position:
-        type: string
-        enum: [starting, substitute]
-        description: Whether the participant started the match or entered as a substitute.
+        type: integer
+        minimum: 1
+        description: Player's batting position in the team's scorecard batting order.
       stats:
         oneOf:
           - $ref: "#/$defs/PropLines-Cricket-T20"
