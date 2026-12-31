@@ -193,8 +193,9 @@ body {
   font-weight: 700;
 }
 
-/* Mark the right edge of the Runs column at the start of every match group. */
-.stat-heading-row .stat-heading:nth-child(6n + 1) {
+/* The HTML gives each statistic a semantic class. Use it directly so the
+   divider sits on the right edge of Runs in every match group. */
+.stat-heading-row .stat-runs {
   border-right: 2px solid var(--oul-line-strong);
 }
 
