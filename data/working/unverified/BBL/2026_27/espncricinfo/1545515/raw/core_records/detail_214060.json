@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545515/competitions/1545515/details/214060",
+  "id": "214060",
+  "uid": "s:200~e:1545515~c:1545515~d:55595900",
+  "clock": "00:00",
+  "date": "2027-1-01 18:45:00",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "back of a length on middle and leg. Spoors tucks it off his pads towards deep square leg",
+  "postText": "",
+  "shortText": "McAndrew to Spoors, 1 run",
+  "homeScore": "0",
+  "awayScore": "92/5",
+  "scoreValue": 1,
+  "sequence": 201406,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/785323"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/785323"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 0,
+    "overs": 3.0,
+    "conceded": 18
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 14
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 6,
+    "faced": 7,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/557295"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 23,
+    "faced": 21,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299902",
+    "runRate": 6.13,
+    "remainingBalls": 30,
+    "byes": 0,
+    "number": 2,
+    "balls": 90,
+    "noBalls": 0,
+    "requiredRunRate": 15.2,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 168,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 76,
+    "remainingOvers": 5.0,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 92
+  },
+  "over": {
+    "ball": 6,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 15,
+    "runs": 5,
+    "wickets": 0,
+    "overs": 14.6,
+    "actual": 14.6,
+    "unique": 14.06
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/785323"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1062334"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798715023000
+}

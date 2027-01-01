@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545515/competitions/1545515/details/217040",
+  "id": "217040",
+  "uid": "s:200~e:1545515~c:1545515~d:55595917",
+  "clock": "00:00",
+  "date": "2027-1-01 18:45:00",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>leg stump goes for a toss, and the Strikers finish 2026 with a convincing win!</strong> The final wicket is as emphatic as the performance. Hard length and zoning into leg. Siddle gets caught on the crease and he cannot get his bat down in time. Leg stump left in a heap,  and the Strikers have demolished the table-toppers on New Year's Eve!",
+  "postText": "<b>9:55pm</b> Right. That will be all from us for this game. A proper pasting for the Stars, who came into the game as table-toppers. We hope you enjoyed our coverage and we look forward to your company as the calendar ticks over to 2027. Until then, from all of us here at Cricinfo, it is goodbye. Stay safe, take care, and happy new year, folks!\n\n<strong>Ben Stokes, Player of the Match:</strong> It was good. Been looking forward to this game - marquee game of the comp. Nice to get the win. I have been doing all the right things, just making sure I tick all boxes and train as well as I have done in the past. Tonight was a difficult wicket and we knew it early on. Makes a little simpler as a bowling unit, not having to change too much. We just ran in, changed our pace and tried to hit a back of a length. (On the win) Always nice to win. You always want to come into this stage building some momentum. Hopefully we can keep pushing through.\n\n<strong>9:50pm</strong> Phew. What a commanding win in the end. At the innings break, it felt the Stars were perhaps ahead of the game. Well, not quite. Allen scratched around in the powerplay, with Maxwell, promoted to open, also not troubling the scorers much. Once those two stroke-makers perished, the Stars found it hard to keep up, especially with the Strikers applying the squeeze. All of their bowlers had a day out, with Rauf perhaps most impressive due to his pace. Stokes' all-round abilities came to the fore too, and the Strikers could not have hoped for a more ruthless performance to cap off the year.",
+  "shortText": "Haris Rauf to Siddle, OUT",
+  "homeScore": "0",
+  "awayScore": "103/10",
+  "scoreValue": 0,
+  "sequence": 201704,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/7898"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 22,
+    "wickets": 4,
+    "overs": 3.4,
+    "conceded": 17
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 3,
+    "overs": 4.0,
+    "conceded": 28
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/7898"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 0,
+    "faced": 3,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/901155"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299902",
+    "runRate": 5.83,
+    "remainingBalls": 14,
+    "byes": 0,
+    "number": 2,
+    "balls": 106,
+    "noBalls": 0,
+    "requiredRunRate": 27.85,
+    "wickets": 10,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 168,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 10,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 65,
+    "remainingOvers": 2.2,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 103
+  },
+  "over": {
+    "ball": 4,
+    "balls": 4,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 18,
+    "runs": 0,
+    "wickets": 2,
+    "overs": 17.4,
+    "actual": 17.4,
+    "unique": 17.04
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "bowled",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1161606"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/7898"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "PM Siddle  b Haris Rauf 0 (2m 3b 0x4 0x6) SR: 0",
+    "minutes": 2,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798715963000
+}

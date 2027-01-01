@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545515/competitions/1545515/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545515~c:1545515~d:55595480",
+  "clock": "00:00",
+  "date": "2027-1-01 18:45:00",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>6:45pm</strong> All in readiness. Short on strike. Maxwell has the ball. Play!\n\n<a href=\"/story/2026-in-review-sambit-bal-examines-sandpapergate-gautam-gambhir-wtc-final-vaibhav-sooryavanshi-1568725\">From the Pavilion: Sambit Bal wraps up 2026</a> on Sandpapergate, Gautam Gambhir, Vaibhav Sooryavanshi, the PSL poaching and much more.\n\nThamizhachi : \"Melbourne (Stars) have achieved one of the toughest tasks under the sun- toppled Perth at The Optus ! No reason why they can't topple Adelaide at Adelaide!\"\n\nLyndon: \"Sowmya: really? Scorchers separated from first by one win... not sure that is losing your way!\" -- The manner of those defeats, though, especially at home, has been jarring.\n\nSowmya : \"Very important to maintain the winning momentum in a tournament like the BBL. Look at Perth , they started off with a bang but have lost their way. \"\n\n<strong>Adelaide Strikers:</strong> Matthew Short (capt), Ben Stokes, Mackenzie Harvey, Liam Scott, Mark Chapman, Jason Sangha (db), Jerrssis Wadia, Lachie Bangs, Nathan McAndrew, Haris Rauf, Lloyd Pope\n\n<strong>AS Designated fielder:</strong> Harry Nielsen (wk)\n\n<strong>Melbourne Stars:</strong> Finn Allen (db), Tom Rogers, Mac Wright, Hilton Cartwright, Blake Macdonald, Matthew Spoors, Glenn Maxwell, Jamie Overton, Craig Overton, Liam Hatcher, Peter Siddle (capt)\n\n<strong>MS Designated fielder:</strong> Liam Blackford (wk)\n\n<strong>Melbourne Stars have won the bat flip and they will field first.</strong>\n\n<strong>6pm</strong> Hello, hello. We are a stone's throw away from the new year but before that, we have some BBL action to tuck into, with the Adelaide Strikers hosting the Melbourne Stars. The Stars, courtesy their three wins out of four, currently occupy the top of the table, but if the Strikers were to win today, they would go level before the turn of the year. \n\nPlenty of exciting cricket coming your way, so tag along to Cricinfo's coverage!",
+  "text": "angled into the batter and Short knocks it down the ground to get off the mark",
+  "postText": "",
+  "shortText": "Maxwell to Short, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/325026"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/325026"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509672/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/311158"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509667/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299901",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 13,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/325026"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/605575"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798704944000
+}
