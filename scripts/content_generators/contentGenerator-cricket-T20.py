@@ -135,7 +135,14 @@ def build_team_views(matches: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "team_id": team_id,
                 "team_name": team_name,
                 "players": {},
+                "matches": [],
             })
+            # Record only matches in which this team participated.
+            if not any(
+                str(existing["match"]["match_id"]) == match_id
+                for existing in team["matches"]
+            ):
+                team["matches"].append(match_data)
             if team["team_name"] != team_name:
                 raise ContentGenerationError(
                     f"Team ID {team_id} has inconsistent names: "
@@ -166,9 +173,10 @@ def build_team_views(matches: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
     result = list(teams.values())
     for team in result:
-        # Every team gets the same complete match timeline. Players who did
-        # not appear in a match receive blank cells for that match.
-        team["matches"] = matches
+        # Each team gets only its own chronological match timeline.
+        team["matches"].sort(
+            key=lambda item: str(item["match"]["start_time_utc"])
+        )
         team["players"] = sorted(
             team["players"].values(),
             key=lambda player: (
