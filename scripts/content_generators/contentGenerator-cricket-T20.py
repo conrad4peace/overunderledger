@@ -103,8 +103,8 @@ def load_matches(input_dir: Path, season: str | None) -> list[dict[str, Any]]:
         qualifier = f" for season {season}" if season else ""
         raise ContentGenerationError(f"No canonical matches found{qualifier}")
 
-    # Sort by the absolute UTC start instant. The browser will convert each
-    # timestamp to its own local date for display and local-date comparisons.
+    # Sort by absolute UTC start instant; display dates are formatted in the
+    # configured competition timezone (Australia/Melbourne by default).
     matches.sort(key=lambda item: str(item["match"]["start_time_utc"]))
     return matches
 
@@ -245,32 +245,6 @@ def render_stat_cell(stats: dict[str, Any], stat_key: str) -> str:
         f'<span class="stat-value">{html.escape(display)}</span></td>'
     )
 
-
-
-def render_stat_cell(stats: dict[str, Any], stat_key: str) -> str:
-    value = stats.get(stat_key)
-    if value is None:
-        display = ""
-        value_attribute = ""
-        state = "missing"
-    elif value == "DNB":
-        display = "DNB"
-        value_attribute = ' data-value="DNB"'
-        state = "dnb"
-    elif isinstance(value, int) and not isinstance(value, bool):
-        display = str(value)
-        value_attribute = f' data-value="{value}"'
-        state = "numeric"
-    else:
-        raise ContentGenerationError(
-            f"Unsupported canonical value for {stat_key}: {value!r}"
-        )
-
-    return (
-        f'<td class="stat-cell stat-{stat_key}" data-stat="{stat_key}" '
-        f'data-state="{state}"{value_attribute}>'
-        f'<span class="stat-value">{html.escape(display)}</span></td>'
-    )
 
 
 def render_team_table(team: dict[str, Any], timezone_name: str) -> str:
