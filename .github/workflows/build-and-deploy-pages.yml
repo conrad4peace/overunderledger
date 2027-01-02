@@ -65,10 +65,24 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: Assemble and verify Pages site
+        run: |
+          mkdir -p _site
+          cp index.html afl-2027.html bbl-2026-27.html _site/
+          cp -R assets reference data _site/
+          touch _site/.nojekyll
+          test -s _site/index.html
+          test -s _site/bbl-2026-27.html
+          test -s _site/afl-2027.html
+          echo "Files staged for GitHub Pages:"
+          find _site -maxdepth 2 -type f | sort | head -80
+          echo "BBL page size: $(wc -c < _site/bbl-2026-27.html) bytes"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
+          include-hidden-files: true
 
   deploy:
     environment:
