@@ -442,3 +442,7 @@ body {
 @media(max-width:600px){.threshold-control-panel{padding:15px}.threshold-form,.threshold-input-group{align-items:stretch;flex-direction:column}.threshold-input-group input,.apply-configurations-button{width:100%}.indicator-row{align-items:flex-end}.indicator-help{flex-basis:100%}}
 
 .threshold-result-panel:has(.threshold-status:empty){display:none}
+
+/* Ensure the RC1 control groups and helper text occupy their intended rows. */
+.control-main-row{flex:1 1 100%;width:100%}
+.threshold-help,.apply-action-row{flex-basis:100%}
