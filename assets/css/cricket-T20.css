@@ -447,3 +447,15 @@ body {
 /* Ensure the RC1 control groups and helper text occupy their intended rows. */
 .control-main-row{flex:1 1 100%;width:100%}
 .threshold-help,.apply-action-row{flex-basis:100%}
+
+
+/* When the calculation message is hidden, let the indicator occupy the row
+   and right-align its toggle and helper text within the full page width. */
+.status-indicator-row:has(.threshold-result-panel .threshold-status:empty) .indicator-row{
+  width:100%;
+  align-items:flex-end;
+  margin-left:0;
+}
+.status-indicator-row:has(.threshold-result-panel .threshold-status:empty) .indicator-help{
+  text-align:right;
+}
