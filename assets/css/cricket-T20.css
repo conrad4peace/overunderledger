@@ -370,3 +370,73 @@ body {
     break-inside: avoid;
   }
 }
+
+
+
+/* Over Under Ledger RC1 controls, percentage summaries and applied states. */
+.threshold-control-panel{margin:22px 0 28px;padding:18px 20px;background:#fff;border:1px solid #d9e1e6;border-radius:12px;box-shadow:0 2px 8px rgba(24,52,70,.06)}
+.threshold-form{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin:0}
+.control-main-row{display:flex;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.threshold-input-group{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.threshold-input-group label,.prop-selection-group legend,.team-selection-group legend{color:#193548;font-size:.95rem;font-weight:700}
+.threshold-input-group input{box-sizing:border-box;width:120px;min-height:40px;padding:8px 11px;color:#263b49;background:#fff;border:1px solid #bdcbd3;border-radius:6px;font:inherit;font-variant-numeric:tabular-nums}
+.threshold-input-group input:focus{outline:3px solid rgba(34,112,151,.18);border-color:#28799d}
+.control-divider{align-self:stretch;width:1px;min-height:58px;background:#9aaab6;margin:0 2px}
+.prop-selection-group,.team-selection-group{border:0;margin:0;padding:0;min-width:0}
+.prop-selection-group legend,.team-selection-group legend{padding:0;margin:0 0 9px}
+.prop-options{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.prop-options label{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;cursor:pointer}
+.prop-options input{width:16px;height:16px;accent-color:#183b56;margin:0}
+.team-options{display:flex;flex-wrap:wrap;align-items:center;gap:7px;max-width:650px}
+.team-select-button{appearance:none;border:1px solid #9aabb7;border-radius:5px;background:#f4f7f9;color:#294354;padding:7px 10px;font:600 12px Arial,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px}
+.team-select-button[aria-pressed=true]{background:#214e6d;border-color:#214e6d;color:#fff}
+.team-select-button .team-check{font-weight:800;width:12px;display:inline-block}
+.team-select-button[aria-pressed=false] .team-check{visibility:hidden}
+.team-select-button:focus-visible{outline:3px solid #e0a52b;outline-offset:2px}
+.apply-action-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.apply-configurations-button{min-height:40px;min-width:178px;padding:9px 18px;color:#fff;background:#1b4055;border:1px solid #1b4055;border-radius:6px;font:inherit;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background-color 120ms ease,transform 120ms ease}
+.apply-configurations-button:hover{background:#24566f}
+.apply-configurations-button:active{transform:translateY(1px)}
+.apply-configurations-button:disabled{cursor:wait;opacity:.92}
+.threshold-help,.threshold-status{margin:0;color:#667783;font-size:.82rem}
+.threshold-status:empty{display:none}
+.threshold-result-panel{flex:1 1 auto;min-width:0;margin:0;padding:9px 12px;border:1px solid #a9c4d4;background:#edf5fa;color:#24465a;border-radius:6px;font-size:13px;font-weight:600}
+.status-indicator-row{display:flex;align-items:center;gap:18px;width:100%;margin:10px 0 18px}
+.indicator-row{display:flex;flex:0 0 auto;flex-direction:column;align-items:flex-end;justify-content:flex-start;gap:5px;margin:0;padding:0}
+.indicator-toggle{display:inline-flex;align-items:center;gap:9px;color:#193548;font-size:.9rem;font-weight:700;cursor:pointer;user-select:none}
+.indicator-toggle input{position:absolute;width:1px;height:1px;opacity:0}
+.switch-track{display:inline-flex;align-items:center;width:42px;height:24px;padding:3px;box-sizing:border-box;border-radius:999px;background:#687984;transition:background-color 140ms ease}
+.switch-thumb{width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transform:translateX(0);transition:transform 140ms ease}
+.indicator-toggle input:checked+.switch-track{background:#287a55}
+.indicator-toggle input:checked+.switch-track .switch-thumb{transform:translateX(18px)}
+.indicator-toggle input:focus-visible+.switch-track{outline:3px solid rgba(34,112,151,.35);outline-offset:3px}
+.indicator-help{color:#667783;font-size:.8rem;text-align:right}
+.percentage-group-heading,.percentage-heading{background:#eaf0f3;color:#193548;text-align:center;white-space:nowrap}
+.player-heading,.percentage-group-heading{background:#244f70!important;color:#fff!important}
+.percentage-group-heading{font-weight:800;letter-spacing:.02em;border-left:0}
+.percentage-heading{font-size:.78rem;font-weight:700;border-left:0}
+.percentage-cell{text-align:center;min-width:58px;border-left:0}
+.player-row:nth-child(odd) .percentage-cell{background:#fff}
+.player-row:nth-child(even) .percentage-cell{background:#f5f7f8}
+.percentage-value{display:inline-block;min-width:42px;padding:4px 5px;color:#193548;font-size:.78rem;font-weight:400;font-variant-numeric:tabular-nums}
+.stat-cell{position:relative;white-space:nowrap;text-align:center}
+.stat-cell .stat-value{display:inline-block;box-sizing:border-box;min-width:28px;padding:4px 6px;color:#344955;background:#fff;border:1px solid #d5dee4;border-radius:4px;font-size:inherit;line-height:1.25;font-weight:400;font-variant-numeric:tabular-nums;text-align:center}
+.stat-cell[data-state=dnb] .stat-value,.stat-cell[data-state=dnp] .stat-value{color:#89959d;background:#f0f3f5;border-color:#e0e6ea;font-size:.72rem;font-weight:600}
+.stat-cell.threshold-over .stat-value{color:#176b43;background:#e8f5ed;border:1px solid #a9d8ba;font-weight:700}
+.stat-cell.threshold-under .stat-value{color:#a83238;background:#fbecee;border:1px solid #e8b8bd;font-weight:700}
+.markers-mode .stat-cell.threshold-over .stat-value:before,.markers-mode .stat-cell.threshold-under .stat-value:before{display:inline-block;flex:0 0 auto;margin-right:4px;padding-right:4px;border-right:1px solid #aebbc4;font-size:.7rem;line-height:1.25;font-weight:900}
+.markers-mode .stat-cell.threshold-over .stat-value:before{content:"O";color:#176b43}
+.markers-mode .stat-cell.threshold-under .stat-value:before{content:"U";color:#a83238}
+.markers-mode .stat-cell.threshold-over .stat-value,.markers-mode .stat-cell.threshold-under .stat-value{color:#344955;background:#fff;border-color:#d5dee4;font-weight:400}
+.team-tables .match-stat-table{display:inline-table!important;width:max-content!important;min-width:0!important;max-width:none!important;table-layout:fixed!important;vertical-align:top}
+.team-tables .match-stat-table .player-heading,.team-tables .match-stat-table tbody .player-row>th{width:150px!important;min-width:150px!important;max-width:150px!important;box-sizing:border-box!important}
+.team-tables .match-stat-table .percentage-heading,.team-tables .match-stat-table .percentage-cell{width:48px!important;min-width:48px!important;max-width:48px!important;padding-left:2px!important;padding-right:2px!important;box-sizing:border-box!important;text-align:center!important}
+.team-tables .match-stat-table .stat-heading,.team-tables .match-stat-table .stat-cell{width:42px!important;min-width:42px!important;max-width:42px!important;padding-left:2px!important;padding-right:2px!important;box-sizing:border-box!important;text-align:center!important}
+.team-tables .match-stat-table .match-heading{width:68px!important;min-width:68px!important;padding-left:3px!important;padding-right:3px!important;text-align:center!important;white-space:nowrap!important;box-sizing:border-box!important}
+.team-tables .match-stat-table .percentage-value{min-width:0;padding:2px 0;font-size:.72rem;white-space:nowrap}
+.team-tables .match-stat-table .stat-cell>.stat-value{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:22px!important;min-height:22px!important;max-height:22px!important;min-width:34px!important;max-width:38px!important;padding:0 3px!important;line-height:18px!important;box-sizing:border-box!important;vertical-align:middle!important}
+.team-section.is-team-hidden{display:none!important}
+.apply-spinner{display:inline-block;width:19px;height:19px;border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:apply-spin .75s linear infinite}
+@keyframes apply-spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.control-main-row{align-items:flex-start;gap:14px}.control-divider{display:none}.prop-selection-group{flex-basis:100%}.team-options{max-width:100%}.status-indicator-row{align-items:stretch;flex-direction:column;gap:10px}.indicator-row{align-self:flex-end}.indicator-row .indicator-help{text-align:right}}
+@media(max-width:600px){.threshold-control-panel{padding:15px}.threshold-form,.threshold-input-group{align-items:stretch;flex-direction:column}.threshold-input-group input,.apply-configurations-button{width:100%}.indicator-row{align-items:flex-end}.indicator-help{flex-basis:100%}}
