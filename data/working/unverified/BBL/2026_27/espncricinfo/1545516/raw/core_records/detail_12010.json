@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/12010",
+  "id": "12010",
+  "uid": "s:200~e:1545516~c:1545516~d:55596205",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Fizz is brought into the attack. Slip in place",
+  "text": "full around off driven through the covers to the sweeper fielder",
+  "postText": "",
+  "shortText": "Mustafizur Rahman to Seifert, 1 run",
+  "homeScore": "14/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100201,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/330902"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/625964"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/330902"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 6,
+    "wickets": 0,
+    "overs": 1.0,
+    "conceded": 9
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/625964"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 4,
+    "faced": 6,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 10,
+    "faced": 7,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299911",
+    "runRate": 6.46,
+    "remainingBalls": 107,
+    "byes": 0,
+    "number": 1,
+    "balls": 13,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 17.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 14
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 3,
+    "runs": 3,
+    "wickets": 1,
+    "overs": 2.1,
+    "actual": 2.1,
+    "unique": 2.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/330902"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/625964"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798780098000
+}

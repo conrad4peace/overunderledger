@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/219010",
+  "id": "219010",
+  "uid": "s:200~e:1545516~c:1545516~d:55596777",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "2",
+    "description": "no run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "6 runs needed off 6 balls. Jordan to bowl. Can he give the Sixers another lifeline? Around the wicket\n\nmitchell: \"can any1 explain what the hell is happening?\" Only Renegades can explain.",
+  "text": "Hard length ball and punches it square, Seifert flies to his right side at backward point and collects it cleanly, cuts off a single!",
+  "postText": "",
+  "shortText": "Jordan to Rogers, no run",
+  "homeScore": "0",
+  "awayScore": "159/7",
+  "scoreValue": 0,
+  "sequence": 201901,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 19,
+    "wickets": 2,
+    "overs": 3.1,
+    "conceded": 22
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 44
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 1,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 20,
+    "faced": 18,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299912",
+    "runRate": 8.29,
+    "remainingBalls": 5,
+    "byes": 0,
+    "number": 2,
+    "balls": 115,
+    "noBalls": 0,
+    "requiredRunRate": 7.2,
+    "wickets": 7,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 165,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 6,
+    "remainingOvers": 0.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 159
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 4,
+    "wickets": 2,
+    "overs": 19.1,
+    "actual": 19.1,
+    "unique": 19.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798791833000
+}

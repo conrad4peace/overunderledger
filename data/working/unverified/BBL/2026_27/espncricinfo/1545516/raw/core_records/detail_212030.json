@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/212030",
+  "id": "212030",
+  "uid": "s:200~e:1545516~c:1545516~d:55596723",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>Catching practice for Kerr!</strong> Generously flighted fuller length ball on the off stump line, plays with the full face of the bat and lofts it half-heartedly towards long off. Kerr comes around and completes the catch diving in.",
+  "postText": "",
+  "shortText": "JD Davies to Bracewell, OUT",
+  "homeScore": "0",
+  "awayScore": "118/5",
+  "scoreValue": 0,
+  "sequence": 201203,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/326968"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 15,
+    "wickets": 1,
+    "overs": 2.3,
+    "conceded": 24
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 1,
+    "overs": 2.0,
+    "conceded": 12
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/326968"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 6,
+    "faced": 10,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076722"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 0,
+    "faced": 2,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299912",
+    "runRate": 9.44,
+    "remainingBalls": 45,
+    "byes": 0,
+    "number": 2,
+    "balls": 75,
+    "noBalls": 0,
+    "requiredRunRate": 6.26,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 165,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 5,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 47,
+    "remainingOvers": 7.3,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 118
+  },
+  "over": {
+    "ball": 3,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 13,
+    "runs": 1,
+    "wickets": 1,
+    "overs": 12.3,
+    "actual": 12.3,
+    "unique": 12.03
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/326968"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1163855"
+      },
+      "isKeeper": false
+    },
+    "text": "MG Bracewell c Kerr b JD Davies 6 (15m 10b 0x4 0x6) SR: 60",
+    "minutes": 15,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798789746000
+}

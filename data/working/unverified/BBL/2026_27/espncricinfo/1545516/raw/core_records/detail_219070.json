@@ -1,0 +1,158 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/219070",
+  "id": "219070",
+  "uid": "s:200~e:1545516~c:1545516~d:55596794",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>Super Over. Anyone?</strong> 2 runs from 1 ball. Another long discussion between skipper Edwards and Jordan. Short cover, short midwicket, mid-off and mid-on moves in too. <strong>Here we go!</strong>",
+  "text": "<strong>Chris Jordan has bowled an unplayable delivery and knocked off the stumps!</strong> Forget the dropped catch, forget all the drama. This is the Chris Jordan show, and he stuns the Melbourne crowd with a Jaffa! Cool as a cucumber, darted in a pinpoint yorker at 145.8 kph right into the blockhole on the stumps, leaving Rogers with no clue how to deal with it. <b>Jordan takes off in celebration, and his teammates can barely keep up with him!</b>",
+  "postText": "Well folks, we all live and breathe cricket, and what a way to kick off the new year - a proper cliffhanger that had us on the edge of our seats right to the end! It's time to wrap up here at the MCG, so be sure to jump over and join Shashwat and the team in Brisbane for the <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-hobart-hurricanes-20th-match-1545517/live-cricket-score\">second game</a> of today's double-header. Adios!\n\n<strong>Player of the Match, Chris Jordan:</strong> \"<strong>[Starting the year positively]</strong> It was a great game for the neutral, and a fantastic way to start the year. From our perspective as a team, we obviously made a couple of errors towards the end, but getting over the line against a good side was the most important thing. <strong>[Take us into that last over]</strong> Yeah, obviously we're tight on time. We're trying to get our plans right throughout the innings, and that probably cost us in the end. Obviously, when you put two out, you really want to make sure your lines are right. I thought at least he might back away and try to access the offside. He didn't go as far as a wide ball, and then just had to try and nail my best ball, and thankfully I did. \n\n<strong>[Does death bowling get any easier?]</strong> Definitely not easier because guys are coming up with so many different ways to access your deliveries. You just have to keep turning up every day and trying to do your job as best as possible, and that's full stop, really.\n\n<strong>[Run-out of Sutherland]</strong> A little bit of a sigh of relief, but obviously, as you know, cricket is a funny game. As you saw, we went right down to the wire, but definitely a sigh of relief. We just tried to remain nice and calm. I thought Edwards actually marshaled the troops really well tonight, juggled the bowlers well, and did really well to take the game that deep.\n\n<strong>[Three wins]</strong> Good to have three wins on the board at the beginning of the tournament. You want to win at least just over half your games, so I guess we're halfway there. We haven't played our best cricket yet, still looking for that perfect game, I guess. Good to get a win to start the year, and we keep rolling.\"\n\n<b>7:32 pm</b> Twists, turns, and plenty of momentum shifts - the new year kicked off with a banger of a game as the Sydney Sixers snatched a win from the jaws of defeat against the Renegades at the MCG. The fireworks carried on in Melbourne, this time off the bat, though they didn't last for long. The Renegades flew out of the blocks in the chase, with both openers swinging hard early. Brown set the tone by launching three sixes off Abbott's over after surviving a tough dropped chance on 3 by Joel in the first over. The opening stand reached 73 before Brown fell at long on for 41 off 19. JFM soon followed for 33 off 16, also caught at long on trying for a big heave. Runs and boundaries dried up after that, though Dixon kept things moving with a few crisp hits before departing for 25. Still regular wickets kept pulling the Renegades back. Jordan dropped Sutherland on 8 during the Power Surge, allowing Sutherland and Harry Manenti to put together a crucial 35 off 32 given the state of the game and the pitch. Once Manenti was trapped lbw for 15, the contest unexpectedly went right down to the wire. In the end, it was the Chris Jordan show; the death-bowling specialist put on a brilliant individual performance display in the final over. Sutherland could have farmed the strike and carried the responsibility himself instead of exposing the tail, only to depart in that last over for 21. Jordan finished with three wickets, Edwards grabbed two, and Kerr, Abbott, and Davies picked up one apiece.\n\nJosh: \"Without question the worst loss of the season, 11 off 12, let themselves build pressure. From 73/0 off 5 couldn't maintain a run a ball  \"\n\n<b>Fancy putting your cricket knowledge to the test while you wait for the next ball? Find the hidden connection with <a href=\"https://www.cricinfo.com/game/match-up\">Match Up</a>, crack the mystery cricket word with <a href=\"https://www.cricinfo.com/game/wordplay\">Wordplay</a>, or take on today's <a href=\"https://www.cricinfo.com/game/know-your-cricket\">Know Your Cricket</a> quiz.</b>\n\nKasinathan : \"Jordan the villain and a hero in one over\"\n\nKannadachi : \"As they say , it is not over until the last ball is bowled ! What a way to start 2027! \"\n\nAzhagee : \"Someone please convince me why Chris Jordan isn't in the England T20I team !\"\n\nThamizhachi : \"This is the perfect example of pulling defeat from the jaws of a certain victory!\"\n\n<strong>Sydney Sixers won by 1 run</strong>",
+  "shortText": "Jordan to Rogers, OUT",
+  "homeScore": "0",
+  "awayScore": "163/9",
+  "scoreValue": 0,
+  "sequence": 201907,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 3,
+    "overs": 4.0,
+    "conceded": 26
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1088610"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 2,
+    "overs": 4.0,
+    "conceded": 44
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 3,
+    "faced": 5,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1446921"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299912",
+    "runRate": 8.15,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 2,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 9,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 165,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 9,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 2,
+    "remainingOvers": 0.0,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 163
+  },
+  "over": {
+    "ball": 7,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 4,
+    "wickets": 2,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.07
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "bowled",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+      },
+      "isKeeper": false
+    },
+    "text": "TS Rogers  b Jordan 3 (10m 5b 0x4 0x6) SR: 60",
+    "minutes": 10,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798792295000
+}

@@ -1,0 +1,161 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/25010",
+  "id": "25010",
+  "uid": "s:200~e:1545516~c:1545516~d:55596594",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "9",
+    "description": "out"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "Abhimanyu Selot: \"Browns clearly having the best 2027 out of us all\"",
+  "text": "<b>Abbott finds the breakthrough!</b> A touch short and gets cramped for room, tries to tonk another six but this time miscues it in the air towards long on and picks out Jordan near the ropes. He has set the tone and foundation of the innings along with JFM, what a time to get back in form!",
+  "postText": "",
+  "shortText": "Abbott to Brown, OUT",
+  "homeScore": "0",
+  "awayScore": "73/1",
+  "scoreValue": 0,
+  "sequence": 200501,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1223047"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/398666"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/398666"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 7,
+    "wickets": 1,
+    "overs": 1.1,
+    "conceded": 21
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "maidens": 0,
+    "balls": 12,
+    "wickets": 0,
+    "overs": 2.0,
+    "conceded": 24
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1223047"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 41,
+    "faced": 19,
+    "fours": 2,
+    "runs": 0,
+    "sixes": 4
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1168049"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "totalRuns": 32,
+    "faced": 12,
+    "fours": 4,
+    "runs": 0,
+    "sixes": 2
+  },
+  "innings": {
+    "id": "299912",
+    "runRate": 14.12,
+    "remainingBalls": 89,
+    "byes": 0,
+    "number": 2,
+    "balls": 31,
+    "noBalls": 0,
+    "requiredRunRate": 6.2,
+    "wickets": 1,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 165,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 1,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": 92,
+    "remainingOvers": 14.5,
+    "totalRuns": 0,
+    "wides": 0,
+    "runs": 73
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 6,
+    "runs": 3,
+    "wickets": 1,
+    "overs": 5.1,
+    "actual": 5.1,
+    "unique": 5.01
+  },
+  "dismissal": {
+    "dismissal": true,
+    "bowled": true,
+    "type": "caught",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/398666"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1223047"
+      }
+    },
+    "fielder": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/288992"
+      },
+      "isKeeper": false
+    },
+    "text": "JSC Brown c Jordan b Abbott 41 (20m 19b 2x4 4x6) SR: 215.78",
+    "minutes": 20,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798787533000
+}

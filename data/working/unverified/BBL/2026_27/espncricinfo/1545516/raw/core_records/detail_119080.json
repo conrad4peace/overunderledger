@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/119080",
+  "id": "119080",
+  "uid": "s:200~e:1545516~c:1545516~d:55596476",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "pace on yorker ball on the pads, toe-ends the ball to the short fine leg fielder and rotates the strike.",
+  "postText": "<b>5:37 pm</b> Disciplined bowling up front from the Renegades, capped by an early strike from Fizz, put them firmly on the front foot on a pitch that looked a bit two-paced early on. Losing both openers inside the first five overs left the Sixers in a spot of bother. Shaw hit a four and a six before being trapped in front by Bracewell for 28. After the drinks break, Bracewell struck again to remove the other set batter, Philippe, for 22. The Renegades were sloppy in the field today, dropping catches and squandering chances. Edwards played a lone hand with 40 off 27, clearing the rope a few times, though he struggled to find full fluency and got little support from the other end. The Sixers did manage a strong finish thanks to a late partnership between Dwarshuis and Joel, who finished unbeaten on 23 and 15 respectively. Bracewell grabbed two wickets, while Sutherland, Hennig, and Fizz picked up one apiece. The chase is coming up after a short break.\n\nBala: \"I remember one match a long time ago, when Ben Dwarshuis hit a six off the last ball, and Punter on comms remarked that the six would be extremely important in terms of momentum. The Sixers ended up winning the match by exactly six runs\"\n\n<b><a href=\"https://www.cricinfo.com/story/2026-in-review-sambit-bal-examines-sandpapergate-gautam-gambhir-wtc-final-vaibhav-sooryavanshi-1568725\">Sambit Bal looks back at the year in cricket in his annual review</a></b>\n\n<b>Fancy putting your cricket knowledge to the test while you wait for the next ball? Find the hidden connection with <a href=\"https://www.cricinfo.com/game/match-up\">Match Up</a>, crack the mystery cricket word with <a href=\"https://www.cricinfo.com/game/wordplay\">Wordplay</a>, or take on today's <a href=\"https://www.cricinfo.com/game/know-your-cricket\">Know Your Cricket</a> quiz.</b>\n\n<b>Melbourne Renegades need 165 runs to win</b>",
+  "shortText": "Mustafizur Rahman to Dwarshuis, 1 run",
+  "homeScore": "164/5",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 101908,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/330902"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/330902"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 1,
+    "overs": 4.0,
+    "conceded": 36
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/627627"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 24,
+    "wickets": 0,
+    "overs": 4.0,
+    "conceded": 34
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 23,
+    "faced": 14,
+    "fours": 1,
+    "runs": 1,
+    "sixes": 1
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1295851"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 15,
+    "faced": 12,
+    "fours": 1,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299911",
+    "runRate": 8.2,
+    "remainingBalls": 0,
+    "byes": 0,
+    "number": 1,
+    "balls": 120,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 5,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 0.0,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 164
+  },
+  "over": {
+    "ball": 8,
+    "balls": 6,
+    "complete": true,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 20,
+    "runs": 16,
+    "wickets": 0,
+    "overs": 19.6,
+    "actual": 19.6,
+    "unique": 19.08
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/330902"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/679567"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798785401000
+}

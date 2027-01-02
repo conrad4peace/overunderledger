@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545517/competitions/1545517/details/217040",
+  "id": "217040",
+  "uid": "s:200~e:1545517~c:1545517~d:55597604",
+  "clock": "00:00",
+  "date": "2027-1-02 18:15:00",
+  "playType": {
+    "id": "3",
+    "description": "four"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668"
+  },
+  "mediaId": 0,
+  "period": 2,
+  "periodText": "2nd innings",
+  "shortPeriodText": "2nd innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "",
+  "text": "<strong>that will be that! Clinically done!</strong> Back of a length outside off. Weibgen waits on it and opens his bat face late to steer it between backward point and short third. Plenty of clarity in that stroke, and that is probably an apt summation of this contest too!",
+  "postText": "<strong>9:49pm</strong> That will be all from us for tonight. We hope you enjoyed our coverage and we will be back with more soon. Until then, this is me (Shashwat) signing off on behalf of Chetan (our scorer) and everyone else at Cricinfo. Take care, everyone, and a very happy new year again!\n\n<b>Hugh Weibgen, Player of the Match:</b> They (our bowlers) bowled really well. Nice to be out there and hit the winning runs. (On NRR coming into the thinking) I guess so but you try to win the game. Maybe take the Surge a couple overs earlier (to get the NRR boost). We got great leaders in the side - brings real calm to the group, and everyone is doing really well. \n\n<strong>9:41pm</strong> A comfortable run-chase to snap the eight-match winning streak teams had built in the BBL. Weibgen was the star of the batting show, batting through the chase and ensuring there were no hiccups. Khawaja did his bit at the top too, but it was the Robinson-Weibgen partnership that truly sucked the wind out of the Hurricanes' sails. Another evening to forget for them, who have now lost all five games this season, and might also have to contend with what looked like a serious injury to Chaudhary.",
+  "shortText": "Ellis to Weibgen, FOUR",
+  "homeScore": "0",
+  "awayScore": "159/2",
+  "scoreValue": 4,
+  "sequence": 201704,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": true,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 22,
+    "wickets": 0,
+    "overs": 3.4,
+    "conceded": 44
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1139523"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509669/"
+    },
+    "maidens": 0,
+    "balls": 18,
+    "wickets": 1,
+    "overs": 3.0,
+    "conceded": 29
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 76,
+    "faced": 47,
+    "fours": 6,
+    "runs": 4,
+    "sixes": 3
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1410577"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509668/"
+    },
+    "totalRuns": 8,
+    "faced": 4,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 1
+  },
+  "innings": {
+    "id": "299916",
+    "runRate": 9,
+    "remainingBalls": 14,
+    "byes": 0,
+    "number": 2,
+    "balls": 106,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 2,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 156,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 2.2,
+    "totalRuns": 4,
+    "wides": 0,
+    "runs": 159
+  },
+  "over": {
+    "ball": 4,
+    "balls": 4,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 18,
+    "runs": 6,
+    "wickets": 0,
+    "overs": 17.4,
+    "actual": 17.4,
+    "unique": 17.04
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/826915"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1356603"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798803627000
+}

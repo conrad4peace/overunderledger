@@ -1,0 +1,152 @@
+{
+  "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/events/1545516/competitions/1545516/details/110",
+  "id": "110",
+  "uid": "s:200~e:1545516~c:1545516~d:55596183",
+  "clock": "00:00",
+  "date": "2027-1-02 16:00:00",
+  "playType": {
+    "id": "1",
+    "description": "run"
+  },
+  "team": {
+    "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673"
+  },
+  "mediaId": 0,
+  "period": 1,
+  "periodText": "1st innings",
+  "shortPeriodText": "1st innings",
+  "xCoordinate": null,
+  "yCoordinate": null,
+  "preText": "<strong>3:59 pm</strong> Right then, folks, a lovely crowd is building here at the MCG. Ben Manenti takes the new ball against Oliver Davies. <strong>2027, here we go!</strong>\n\n<b><a href=\"https://www.cricinfo.com/story/aus-vs-nz-mitchell-starc-wants-more-test-cricket-but-might-quit-odis-after-2027-world-cup-1569990\">Mitchell Starc has said he wants more Test cricket, but might quit ODIs after 2027 World Cup</a></b>\n\n<strong>Tim Seifert:</strong> \"<strong>[How to approach JFM]</strong> Look, credit to them, obviously playing well in the last couple of years as well. It's great to see them start the tournament well. I think we probably didn't adapt quite fast enough and maybe got out of the sack a little bit early on. But credit to him. He played unbelievable and guys like that take the game away from us.\n\n<strong>[Busy T20 schedule]</strong> All up about two and a half months. I played for seven teams throughout the year. It's been busy, but I loved every minute of it. The opportunity to play around the world in different conditions with the world's best T20 players has only helped my game go forward, and it was good fun.\n\n<strong>[Finger injury against Sydney Thunder]</strong> I cracked it in half about six weeks before last year's Big Bash, so it was touch and go. That's why there was a big celebration for that hundred in the first game, just because of the preparation leading into it. Obviously when you break a bone, it comes back a bit stronger. So they say if I hadn't broken it 12 months ago, I probably would have broken it in that game. Mentally you know it's not broken, it's just a bit of bone bruising, so pop a few painkillers, get out there, and it will be good.\n\n<strong>[Support for New Zealand during the Test series]</strong> Yes, had a few mates come over from New Zealand. To play the Boxing Day Test as a Kiwi, as they talk about, is one of the biggest things you want to do. It's no surprise really with the last year the boys have had, India, England, and now here, it's no real shock for us Kiwis. They've been playing outstanding and know how they want to go about their Test cricket. To be honest, it'd be nice to see some of that support when we play back home. It's amazing that they've come out here to Australia, but it would be outstanding to get these crowds in New Zealand as well. Credit to them, and it's an exciting Test coming up in Sydney.\"\n\n<strong>Jake Fraser-McGurk:</strong> \"<strong>[Batting stance]</strong> It starts probably just a little bit wider than shoulder width and a bit open as well, keeping your shoulder a touch closed off so you can still maintain that shape. It's a lot about timing and hips, knowing your swing and what comes first. I've done a fair bit of work with my coach, Shannon Young, who's actually just behind the camera here, about timing and hips and all that stuff. <strong>[Technical work]</strong> You're facing balls and it gives you all the data, exit velocity and all that stuff. That's Cricket Performance Lab, and they also fit bats like golf clubs. Your best bat is going to be the best for you, and every one of my bats picks up the exact same.\n\n<strong>[Bat lift]</strong> I just think it's a lot easier for me because I can hold back for as long as possible, instead of having my hands down, going up, and forcing myself to go through it early. Since I feel like I pick up length quite well, I can hold back as long as I can. That allows my hips to go first, and then my hands can follow through, a bit like a golf swing. [Hip movement while batting] In some cases where I get myself in trouble is when that goes way too early and all left instead of up and through. In golf, you're going through like that, but in cricket, you want to go up and out. It's all these nuances with the swing that you've got to learn and grind yourself because everyone's got different swings.\n\n<strong>[Scoring areas]</strong> I think we saw the other night I tried that ramp. Only when it's super on. They had no fine leg and I thought they were going to go pace on and try to get me caught out there. So I'll be ready. <strong>[Hand position]</strong> It is weird because my hands are already high, so I have to go low to get back up. It's a bit harder for me to do compared to someone like Tim Seifert, who goes bang and his bat's already down there, so he can do it quite easily. I haven't really trained the ramp as much as pull shots and cover drives.\n\n<strong>[Boundary dimensions at MCG]</strong> Definitely here at the MCG, it plays more into effect than any other ground. 82 metres is a massive hit just to clear it. Today you'll see a lot of guys hunting twos and hitting flat balls. I watched the game against the Stars the other night, and what the Strikers did really well was hit gaps, run hard, and if they hit it well they get four. That's what you'll see a lot of our batters do tonight. Yeah, that's behind square. Who's that? Who bowls? I don't know. It's got a bit of pace on there. I think we've got my whole family out there. That's the shorter side, longer side out there.\"\n\n<strong>Will Sutherland:</strong> \"I think we were going to bowl. One of those ones, bit of an interesting wicket, sort of hard to tell. So I don't think it matters too much either way, hopefully. Whatever we do first, we'll try and do it well. <strong>[Pitch]</strong> I mean it looks pretty good. Always nice out here and just a great place to play cricket. Hopefully Jake can recreate what he did last time.\n\n<strong>[Current season]</strong> Well, incredibly even competition. I think we're probably much the same. We've had a few good games and a few average ones. So we're still looking to put a full game together and hopefully today's the day.\n\n<strong>[Changes today]</strong> We've got Harry Manenti, Ben's brother, coming in today. Truly exciting. I don't know too much about him to be honest. It's the first time I met him about a week ago. Ben's a great man and Harry's much the same. Brings great energy, awesome in the field, and they love their cricket. Good team guys. So very happy for him.\"\n\n<strong>Jack Edwards:</strong> \"We will bat first. Looks like a bit of a tired wicket. Hopefully put a decent score on the board and defend well later on. I feel like we've been playing really good cricket actually, even the games we lost, we scored over 200 in a losing cause. Feeling really confident. This is a dangerous side, so we're going to have to be very precise and play well.\n\n<strong>[JFM]</strong> Oh, he's always a worry. There's plenty of power in that batting lineup. We didn't execute how we wanted to last game and he played really well. So hopefully we can do that today and get him out early. <strong>[Any changes?]</strong> Yes, Hayden Kerr is in.\"\n\nKevin : \"just wondering, are there any updates regarding Chris Lynn? A supposedly minor injury seems to be keeping him out for rather a long time? \" He suffered a dislocated shoulder.\n\n<strong>Designated Fielder:</strong> Jake Scott\n<strong>Designated Batter:</strong> Oliver Davies\n\n<strong>Sydney Sixers:</strong> Tim Seifert, Oliver Davies, Josh Philippe (wk), Lachlan Shaw, Jack Edwards (capt), Jordan Silk, Hayden Kerr, Joel Davies, Ben Dwarshuis, Chris Jordan, Sean Abbott, Jake Scott\n\n<strong>Melbourne Renegades:</strong> Jake Fraser-McGurk, Josh Brown, Harry Dixon, Jonny Bairstow (wk), Michael Bracewell, Will Sutherland (capt), Harry Manenti, Ben Manenti, Thomas Stewart Rogers, Matt Hennig, Mustafizur Rahman\n\n<strong>Sydney Sixers won the bat flip and elected to bat first</strong>\n\n<strong>3:15 pm</strong> Both sides are neck and neck right now, sitting fifth and sixth on the <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/points-table-standings\">table</a> with four points apiece from four games, separated only by Net Run Rate. When these two teams last met, some serious <a href=\"https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-melbourne-renegades-9th-match-1545506/match-report\">power-hitting from JFM</a> powered the Renegades to a massive 228, leaving the Sixers 25 runs short. Today, Melbourne will be eager to make it two in a row over Sydney and move up the standings, while the Sixers will be chasing a bit of payback to build some momentum for the rest of the season. The Sixers will be without their spinner Jafer Chohan, who suffered a facial fracture following a <a href=\"https://www.cricinfo.com/story/bbl-2026-27-jafer-chohan-to-undergo-surgery-after-scg-outfield-collision-1568414\">heavy collision with Lachlan Shaw</a> during their last outing against the Brisbane Heat.\n\n<strong>3:07 pm</strong> Hello, everyone, and Happy New Year to all of you tuning in from around the globe! Welcome to Cricinfo's live ball-by-ball coverage of the Big Bash League. We are kicking off the new year with a double-header, and up first is Match 19, where the <strong>Melbourne Renegades</strong> take on the <strong>Sydney Sixers</strong> live from the iconic Melbourne Cricket Ground. The toss and team news are just around the corner, so settle in.",
+  "text": "A touch full and outside off, driven straight down the ground to long off for a single",
+  "postText": "",
+  "shortText": "BAD Manenti to OHL Davies, 1 run",
+  "homeScore": "1/0",
+  "awayScore": "0",
+  "scoreValue": 1,
+  "sequence": 100001,
+  "athletesInvolved": [
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    },
+    {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    }
+  ],
+  "hawkeyeId": null,
+  "boundary": false,
+  "speedKPH": null,
+  "speedMPH": null,
+  "bowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 1,
+    "wickets": 0,
+    "overs": 0.1,
+    "conceded": 1
+  },
+  "otherBowler": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/0"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509671/"
+    },
+    "maidens": 0,
+    "balls": 0,
+    "wickets": 0,
+    "overs": 0,
+    "conceded": 0
+  },
+  "batsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 1,
+    "faced": 1,
+    "fours": 0,
+    "runs": 1,
+    "sixes": 0
+  },
+  "otherBatsman": {
+    "athlete": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/625964"
+    },
+    "team": {
+      "$ref": "http://core.espnuk.org/v2/sports/cricket/teams/509673/"
+    },
+    "totalRuns": 0,
+    "faced": 0,
+    "fours": 0,
+    "runs": 0,
+    "sixes": 0
+  },
+  "innings": {
+    "id": "299911",
+    "runRate": 6,
+    "remainingBalls": 119,
+    "byes": 0,
+    "number": 1,
+    "balls": 1,
+    "noBalls": 0,
+    "requiredRunRate": null,
+    "wickets": 0,
+    "legByes": 0,
+    "ballLimit": 120,
+    "target": 0,
+    "session": 1,
+    "day": 1,
+    "fallOfWickets": 0,
+    "trailBy": 0,
+    "leadBy": 0,
+    "remainingRuns": null,
+    "remainingOvers": 19.5,
+    "totalRuns": 1,
+    "wides": 0,
+    "runs": 1
+  },
+  "over": {
+    "ball": 1,
+    "balls": 6,
+    "complete": false,
+    "limit": 20.0,
+    "maiden": 0,
+    "noBall": 0,
+    "wide": 0,
+    "legByes": 0,
+    "byes": 0,
+    "number": 1,
+    "runs": 4,
+    "wickets": 0,
+    "overs": 0.1,
+    "actual": 0.1,
+    "unique": 0.01
+  },
+  "dismissal": {
+    "dismissal": false,
+    "bowled": false,
+    "type": "",
+    "bowler": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1065115"
+      }
+    },
+    "batsman": {
+      "athlete": {
+        "$ref": "http://core.espnuk.org/v2/sports/cricket/leagues/1545470/athletes/1076377"
+      }
+    },
+    "text": "",
+    "minutes": 0,
+    "retiredText": ""
+  },
+  "bbbTimestamp": 1798779791000
+}
