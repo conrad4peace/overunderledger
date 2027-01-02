@@ -440,3 +440,5 @@ body {
 @keyframes apply-spin{to{transform:rotate(360deg)}}
 @media(max-width:760px){.control-main-row{align-items:flex-start;gap:14px}.control-divider{display:none}.prop-selection-group{flex-basis:100%}.team-options{max-width:100%}.status-indicator-row{align-items:stretch;flex-direction:column;gap:10px}.indicator-row{align-self:flex-end}.indicator-row .indicator-help{text-align:right}}
 @media(max-width:600px){.threshold-control-panel{padding:15px}.threshold-form,.threshold-input-group{align-items:stretch;flex-direction:column}.threshold-input-group input,.apply-configurations-button{width:100%}.indicator-row{align-items:flex-end}.indicator-help{flex-basis:100%}}
+
+.threshold-result-panel:has(.threshold-status:empty){display:none}
